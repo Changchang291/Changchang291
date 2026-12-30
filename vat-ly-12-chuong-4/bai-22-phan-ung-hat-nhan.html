@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài giảng Bài 22 Phản ứng hạt nhân</title>
+<meta name="claude:search" content="Bài giảng điện tử Bài 22 Phản ứng hạt nhân và năng lượng liên kết, Vật lí 12, dạng trình chiếu lật từng trang. Có mô phỏng bắn hạt alpha vào nitrogen, cân bằng phản ứng, lực hạt nhân, độ hụt khối, đồ thị năng lượng liên kết riêng, phân hạch dây chuyền, nhiệt hạch, infographic che từ khoá, bài mẫu, trò chơi chiếm hạt nhân uranium cho 1 đến 4 đội và 17 câu tự chấm. Nền tím mận, vàng.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--plum:#4b1147;--plum2:#6d2468;--pink:#f6e6f3;--yel:#ffd426;--ink:#26102a;--p:#d42a36;--n:#2766ba;--line:#dcc3d8;--ok:#0d7350;--no:#b8261b}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--plum);color:var(--ink);font:500 clamp(16px,min(1.45vw,2.55vh),30px)/1.45 'Be Vietnam Pro',Arial,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+main{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:#fff;display:flex}
+.s>div{margin:auto;width:100%;max-width:min(1700px,170vh);padding:clamp(18px,3.2vh,44px) max(16px,3.4vw)}
+.s.d{background:var(--plum);color:#fff}.s.k{background:var(--pink)}.s.y{background:var(--yel)}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,84px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,min(2.9vw,5.2vh),58px);line-height:1.12;font-weight:700;margin-bottom:.45em;color:var(--plum)}.d h2{color:#fff}
+h3{font-size:1.2em;line-height:1.25;color:var(--plum);margin-bottom:.3em}.d h3{color:var(--yel)}
+p{margin:0 0 .6em;text-wrap:pretty}ul{margin:0;padding-left:1.15em}li{margin-bottom:.35em}
+sup,sub{font-size:.68em;line-height:0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}.two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,32px)}
+.st{background:#2c0929;border-radius:14px;overflow:hidden}.st canvas{display:block;width:100%;touch-action:pan-x pan-y}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}.d :focus-visible,footer :focus-visible{outline-color:#fff}
+.b{min-height:46px;padding:.4em 1em;border:0;border-radius:10px;background:var(--plum);color:#fff;font-weight:700}.b:hover{background:var(--plum2)}
+.d .b,.b.y{background:var(--yel);color:var(--ink)}.d .b:hover,.b.y:hover{background:#ffe373}
+.b.o{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}.d .b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #c79fc2}
+.b[aria-pressed=true]{background:var(--p);color:#fff;box-shadow:none}.d .b[aria-pressed=true]{background:#fff;color:var(--plum);box-shadow:none}
+.b:disabled{opacity:.45;cursor:default}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:.7em}
+input[type=range]{accent-color:var(--p);height:44px;flex:1 1 180px;width:100%}.d input[type=range]{accent-color:var(--yel)}
+.n{white-space:nowrap}.az{display:inline-block;vertical-align:middle;font-size:.62em;line-height:1.08;text-align:right;margin-right:1px}.az i{display:block;font-style:normal}
+.P{color:var(--p)}.N{color:var(--n)}.nw{white-space:nowrap}
+.big{font:800 2.1em/1.15 Lexend,Arial,sans-serif;color:var(--plum);display:block}.d .big{color:var(--yel)}
+.f{font:700 1.5em/1.35 Lexend,Arial,sans-serif;color:var(--plum);background:var(--pink);border-radius:12px;padding:.4em .7em;margin:0 0 .5em}
+.k .f{background:#fff}
+table{border-collapse:collapse;width:100%}td,th{border-top:2px solid var(--line);padding:.4em .6em .4em 0;text-align:left}tr:first-child>*{border-top:0}
+small{font-size:max(14px,.78em)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.7em}.num b{display:block;font:800 1.7em/1.1 Lexend,Arial,sans-serif}.num span{font-size:max(14px,.85em)}
+/* bìa */
+.cov{position:relative}.cov>canvas{position:absolute;inset:0;width:100%;height:100%}.cov>div{position:relative;margin:auto auto 0;pointer-events:none}.cov .b{pointer-events:auto}
+.cov p{max-width:34em;font-size:1.12em}
+/* mở từng phần */
+.rv{border:0;border-radius:14px;background:var(--pink);padding:1em 1.1em;text-align:left;display:flex;flex-direction:column;gap:.5em;font-weight:500}
+.k .rv{background:#fff}.rv strong{font:700 1.2em/1.25 Lexend,Arial,sans-serif;color:var(--plum)}
+.rv .a{visibility:hidden}.rv.on .a{visibility:visible}.rv .t{font-weight:700;color:var(--p)}.rv.on .t{display:none}.rv svg{width:100%;display:block}
+.op{display:grid;gap:10px;margin-top:.6em}.op button{min-height:50px;text-align:left;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:.55em .9em;font-weight:600}
+.op button:hover:not(:disabled){border-color:var(--plum)}.op button:disabled{cursor:default}.op .g{background:var(--ok);border-color:var(--ok);color:#fff}.op .w{background:var(--no);border-color:var(--no);color:#fff}
+.fb{margin-top:.7em;padding:.6em .9em;border-radius:12px;background:var(--pink)}.fb:empty{display:none}.fb.g{background:var(--ok);color:#fff}.fb.w{background:var(--no);color:#fff}.k .fb:not(.g,.w){background:#fff}
+/* thanh khối lượng */
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:.2em .8em;align-items:center;margin-bottom:.8em}.bar>i{display:block;height:2em;border-radius:6px;min-width:2px}.bar span{grid-column:2;font-size:.9em}
+.cnt label{white-space:nowrap}.cnt{display:grid;grid-template-columns:5.8em 48px minmax(0,1fr) 48px 2.4em;gap:8px;align-items:center;font-weight:700}.cnt button{height:48px;border:0;border-radius:10px;font-size:1.4em;background:var(--yel);color:var(--ink);font-weight:700}.cnt output{font:800 1.5em Lexend,Arial,sans-serif;text-align:right}
+.sym{font:800 clamp(64px,7vw,130px)/1 Lexend,Arial,sans-serif}.sym .az{font-size:.44em;line-height:1.15}
+.iso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.iso div{background:#fff;border-radius:14px;padding:.8em;text-align:center}.iso svg{height:clamp(110px,22vh,260px);max-width:100%}
+/* infographic */
+.ig{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink)}
+.ig header{background:var(--plum);color:#fff;padding:1em 1.4em .4em}.ig header h2{color:#fff;margin:0 0 .2em}.ig header p{margin:0}.ig svg text{font:700 19px 'Be Vietnam Pro',Arial,sans-serif}
+.ig .ob{background:var(--plum2);color:#fff;padding:.8em 1.4em}.ig .ob b.h{color:var(--yel);display:block}
+.ig .bd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1em 2em;padding:1.1em 1.4em}
+.ig .wr{background:var(--yel);padding:.9em 1.4em}.ig .wr ul{columns:2;column-gap:2.4em}.ig .wr li{break-inside:avoid}.ig p{margin-bottom:.35em}
+.ig .f{font-size:1.25em}.ig .sym{font-size:4.6em}
+u{text-decoration:none}.hide u{background:#26102a;color:transparent!important;border-radius:5px;cursor:pointer}.hide u *{color:transparent!important}.hide u.on,.hide u.on *{background:none;color:inherit!important}
+/* bài mẫu, luyện tập */
+ol.sp{list-style:none;margin:0;padding:0}ol.sp li{background:#fff;border-radius:12px;padding:.6em 1em;margin-bottom:.5em}ol.sp b{color:var(--p)}
+.qn{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8em}.qn button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700}.qn button[aria-current=true]{border-color:var(--plum);box-shadow:0 0 0 2px var(--plum)}.qn .g{background:var(--ok);color:#fff}.qn .w{background:var(--no);color:#fff}.qn .h{background:var(--yel)}
+.qt{font-size:1.2em;font-weight:600;line-height:1.4}.op.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5em 1em;align-items:center;border-top:2px solid var(--line);padding:.5em 0}.ds .op{grid-template-columns:repeat(2,84px);margin:0}.ds .op button{text-align:center;padding:0}.ds small{grid-column:1/-1;font-size:.9em}
+.in{width:150px;min-height:48px;border:2px solid var(--plum);border-radius:10px;background:#fff;padding:4px 12px;font-weight:700;font-size:1.15em}
+/* trò chơi */
+.tm{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:.6em}.tm div{flex:1 1 110px;background:var(--plum2);border-radius:12px;padding:.35em .8em;border:3px solid transparent}.tm .on{border-color:var(--yel)}.tm b{display:block;font:800 1.5em/1.1 Lexend,Arial,sans-serif}
+.tb{height:10px;border-radius:9px;background:var(--plum2);overflow:hidden;margin-bottom:.6em}.tb i{display:block;height:100%;background:var(--yel)}
+.ar{position:relative;background:#2c0929;border-radius:14px;overflow:hidden;min-height:clamp(250px,42vh,520px);display:grid;padding:14px}.ar canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tg{width:58%;margin-left:auto;display:grid;gap:10px;grid-auto-rows:1fr}.tg button{border:3px solid #c79fc2;border-radius:999px;background:var(--plum);color:#fff;font-weight:700;padding:.3em 1.2em;min-height:50px;text-align:left}.tg button:hover:not(:disabled){background:var(--plum2);border-color:var(--yel)}.tg button:disabled{cursor:default}.tg .g{background:var(--ok);border-color:#8dffc0}.tg .w{background:var(--no);border-color:#ff9c9c}
+.d .fb:not(.g,.w){background:var(--plum2)}@media(max-width:820px){.tg{width:70%}.tg button{border-radius:16px;padding:.3em .8em}}
+/* thanh điều khiển */
+#nt{background:var(--yel);padding:10px max(16px,3.4vw);max-height:34vh;overflow:auto}#nt p{margin:0}
+footer{background:#2c0929;color:#fff;display:flex;gap:8px;padding:7px 12px;align-items:center;font-size:16px;border-top:4px solid var(--plum2)}
+footer button,footer select{min-height:44px;border:0;border-radius:10px;background:var(--plum2);color:#fff;font-weight:600;padding:0 14px}footer select{flex:1 1 60px;max-width:460px}#nx{background:var(--yel);color:var(--ink)}#pg{margin-right:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:inherit;font-weight:700}
+@media(max-width:820px){.s>div{margin-block:0}.cov>div{margin-top:auto}.two,.two.eq,.three,.ig .bd,.op.c2{grid-template-columns:minmax(0,1fr)}.ig .wr ul{columns:1}#fs{display:none}.iso{gap:8px}.iso div{padding:.5em .2em;font-size:14px}.iso svg{height:90px}.num b{font-size:1.4em}.rv .a{visibility:visible}.rv .t{display:none}.cnt{grid-template-columns:5.5em 44px minmax(0,1fr) 44px 2em}}
+@media(max-width:480px){#nb{font-size:0;padding:0 12px}#nb::after{content:"Gợi ý";font-size:15px}#pg{display:none}footer button{padding:0 11px}}
+.bx{background:var(--pink);border-radius:14px;padding:.8em 1.1em;margin-bottom:.8em}.bx p{margin-bottom:.3em}
+.pt{font-weight:700;font-size:1.2em}.pt .n{margin-inline:.1em}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3em .9em;align-items:center;border-top:2px solid var(--line);padding:.4em 0}.cl:first-child{border-top:0}.cl .r{margin:0;gap:6px;flex-wrap:nowrap}.cl button{min-height:44px;padding:0 .7em;border:2px solid var(--line);border-radius:10px;background:#fff;font-weight:600;font-size:max(14px,.86em)}.cl .g{background:var(--ok);border-color:var(--ok);color:#fff}.cl .w{background:var(--no);border-color:var(--no);color:#fff}
+.lv{display:grid;white-space:nowrap;grid-template-columns:4.3em minmax(0,1fr) 3.4em;gap:.3em .7em;align-items:center;margin-bottom:.5em;font-weight:700}.lv i{display:block;height:1.7em;border-radius:6px;transition:width .3s}.lv output{text-align:right}
+.uv{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,.8vw,14px);background:#2c0929;border-radius:14px;padding:clamp(8px,1vw,18px);max-width:88vh;margin-inline:auto}.uv canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.uv button{aspect-ratio:1;border:0;border-radius:50%;padding:0;font-weight:700;background:radial-gradient(circle at 34% 30%,#c79fc2,#8f5b8a 60%);color:#fff}.uv button:hover:not(:disabled){box-shadow:0 0 0 4px var(--yel)}.uv button:disabled{cursor:default}.uv .se{box-shadow:0 0 0 4px var(--yel)}.uv .x{background:#40203c;color:#8f6b8a}
+.o0{background:#ffd426!important;color:#26102a!important}.o1{background:#6fb0ff!important;color:#26102a!important}.o2{background:#ff9a8c!important;color:#26102a!important}.o3{background:#8dffc0!important;color:#26102a!important}.tm .on{box-shadow:inset 0 0 0 2px var(--yel)}.tm span{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.4em}
+@keyframes pop{from{transform:scale(.4)}}.uv .nw2{animation:pop .5s}@media(prefers-reduced-motion:reduce){.uv .nw2{animation:none}}
+#gx .op{gap:8px}#gx .op button:not(.g,.w){color:var(--ink)}
+.tm b{white-space:nowrap}@media(max-width:820px){.tm b{font-size:1em}.cl{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<main id="m" tabindex="-1">
+
+<section class="s d cov" id="mo-dau" data-t="Mở đầu"><canvas id="c0" aria-hidden="true"></canvas><div>
+<p><b>Team Vật lí cô Chang Chang</b><br>Vật lí 12, Chương IV Vật lí hạt nhân</p>
+<h1 style="font-size:clamp(32px,4.1vw,74px)">Bài 22. Phản ứng hạt nhân và năng lượng liên&nbsp;kết</h1>
+<p style="margin-top:.7em">Hạt nhân nặng vỡ ra thì toả năng lượng, hạt nhân nhẹ hợp lại cũng toả năng lượng. Vì sao?</p>
+<div class="r"><button class="b" data-go="rutherford">Vào bài học</button><button class="b o" data-go="infographic">Infographic tóm tắt</button><button class="b o" data-go="tro-choi">Trò chơi</button><button class="b o" data-go="luyen-tap">Luyện tập</button></div></div></section>
+
+<section class="s d" id="rutherford" data-t="Khởi động: bắn hạt α vào nitrogen"><div>
+<h2>Bắn hạt α vào nitrogen: hạt nhân có biến đổi được không?</h2>
+<div class="two"><div class="st"><canvas id="c1" aria-label="Hạt alpha bắn vào hạt nhân nitrogen"></canvas></div><div>
+<p>Rutherford cho hạt α bắn phá hạt nhân nitrogen và thấy có một hạt lạ bay ra. Sau đó Blackett chụp được vết của các hạt trong buồng sương.</p>
+<button class="b" id="r0">Bắn hạt α</button>
+<p style="margin-top:.8em">{4,2,He} + {14,7,N} → {17,8,O} + <b class="nw">hạt lạ</b>. Hạt lạ là gì?</p>
+<div class="op" id="pre"><button data-v="0">Neutron</button><button data-v="1">Proton</button><button data-v="0">Electron</button></div><div class="fb" role="status"></div></div></div></div></section>
+
+<section class="s" id="phan-ung" data-t="Phản ứng hạt nhân là gì?"><div>
+<h2>Phản ứng hạt nhân biến hạt nhân này thành hạt nhân khác</h2>
+<div class="two eq top"><div><div class="bx"><h3>Phản ứng kích thích</h3><p>Hạt nhân tương tác với hạt khác rồi tạo ra hạt nhân mới.</p><p class="pt">{4,2,He} + {14,7,N} → {17,8,O} + {1,1,H}</p></div>
+<div class="bx"><h3>Phản ứng tự phát</h3><p>Một hạt nhân không bền tự phân rã thành hạt nhân khác (phóng xạ, học ở Bài 23).</p><p class="pt">{210,84,Po} → {206,82,Pb} + {4,2,He}</p></div></div>
+<div><h3>Khác gì phản ứng hoá học?</h3><p>Chọn đúng loại phản ứng cho từng đặc điểm.</p><div id="so1"></div></div></div></div></section>
+
+<section class="s k" id="bao-toan" data-t="Hai định luật bảo toàn"><div>
+<h2>Hai vế luôn bằng nhau về số nucleon và điện tích</h2>
+<div class="two"><div><p class="pt" id="bq" style="font-size:clamp(22px,2.7vw,50px)"></p><div class="r" id="bh"></div><div id="bb" style="margin-top:1em"></div><div class="fb" id="bf" role="status"></div></div>
+<div><div class="f" style="font-size:1.2em">A<sub>1</sub> + A<sub>2</sub> = A<sub>3</sub> + A<sub>4</sub><br>Z<sub>1</sub> + Z<sub>2</sub> = Z<sub>3</sub> + Z<sub>4</sub></div>
+<p><b>Bảo toàn số nucleon:</b> tổng A trước bằng tổng A sau.</p><p><b>Bảo toàn điện tích:</b> tổng đại số Z trước bằng tổng Z sau. Electron có Z = −1.</p>
+<p><b>Không</b> có bảo toàn khối lượng nghỉ, bảo toàn số proton hay số neutron.</p><button class="b" id="bn">Phản ứng khác</button></div></div></div></section>
+
+<section class="s d" id="luc-hat-nhan" data-t="Lực hạt nhân"><div>
+<h2>Các proton đẩy nhau, vậy lực nào giữ chúng lại?</h2>
+<div class="two"><div class="st"><canvas id="c2" aria-label="Lực hạt nhân và lực tĩnh điện giữa hai proton"></canvas></div><div>
+<label for="fr">Khoảng cách giữa hai proton: <b id="fo"></b></label><input type="range" id="fr" min="12" max="80" value="70">
+<p id="ft" style="min-height:3em"></p>
+<h3>Lực hạt nhân</h3><ul><li>Là lực <b>hút</b> rất mạnh giữa các nucleon.</li><li>Bán kính tác dụng chỉ cỡ <b>10<sup>−15</sup> m</b>.</li><li>Không phải lực tĩnh điện, không phụ thuộc điện tích: p–p, p–n, n–n đều hút nhau.</li></ul>
+<p><small>Độ dài mũi tên chỉ để so sánh, không đúng tỉ lệ.</small></p></div></div></div></section>
+
+<section class="s" id="do-hut-khoi" data-t="Độ hụt khối, năng lượng liên kết"><div>
+<h2>Khi kết thành hạt nhân, một phần khối lượng “biến mất”</h2>
+<div class="r" id="dn" style="margin:0 0 .7em"></div>
+<div class="two eq"><div><svg id="dv" viewBox="0 0 640 330" style="width:100%;display:block" role="img" aria-label="So sánh khối lượng các nucleon riêng rẽ và hạt nhân"></svg><p id="dt" style="margin-top:.5em"></p></div>
+<div><div class="f" style="font-size:1.15em">Δm = Zm<sub>p</sub> + (A − Z)m<sub>n</sub> − m<sub>X</sub></div><div class="f" style="font-size:1.15em">E<sub>lk</sub> = Δm·c<sup>2</sup></div>
+<p><b>Hệ thức Einstein:</b> E = mc<sup>2</sup>, nên 1 amu ứng với 931,5 MeV.</p>
+<p><b>Năng lượng liên kết</b> là năng lượng tối thiểu để tách hạt nhân thành các nucleon riêng rẽ.</p>
+<p><small>m<sub>p</sub> = 1,00728 amu; m<sub>n</sub> = 1,00866 amu</small></p></div></div></div></section>
+
+<section class="s d" id="do-ben" data-t="Năng lượng liên kết riêng và độ bền"><div>
+<h2>Hạt nhân nào bền nhất? Rê trên đồ thị để xem</h2>
+<div class="two"><div class="st"><canvas id="c3" style="cursor:crosshair" aria-label="Đồ thị năng lượng liên kết riêng theo số khối"></canvas></div><div>
+<div class="f" style="font-size:1.25em">E<sub>lkr</sub> = E<sub>lk</sub> : A</div><p>Năng lượng liên kết riêng càng lớn, hạt nhân càng <b>bền</b>.</p>
+<p>Bền nhất là các hạt nhân có A từ 50 đến 80, đỉnh ở quanh sắt và nickel, khoảng 8,8 MeV/nucleon.</p>
+<div class="r" id="cp"></div><p id="ct" style="margin-top:.8em;min-height:4.4em"></p></div></div></div></section>
+
+<section class="s k" id="toa-thu" data-t="Phản ứng toả hay thu năng lượng?"><div>
+<h2>Sản phẩm bền hơn thì phản ứng toả năng lượng</h2>
+<div class="r" id="eb" style="margin:0 0 .7em"></div>
+<div class="two eq"><div><p class="pt" id="eq"></p><div id="ev"></div><div class="r" id="eg"><b>Em đoán:</b><button class="b" data-v="1">Toả năng lượng</button><button class="b" data-v="-1">Thu năng lượng</button></div><div class="fb" id="ef" role="status"></div></div>
+<div><div class="f" style="font-size:1.1em">W = (m<sub>trước</sub> − m<sub>sau</sub>)c<sup>2</sup></div><div class="f" style="font-size:1.1em">W = E<sub>lk sau</sub> − E<sub>lk trước</sub></div>
+<p><b>W &gt; 0:</b> toả năng lượng, khối lượng nghỉ giảm.<br><b>W &lt; 0:</b> thu năng lượng, khối lượng nghỉ tăng.</p><p>Proton và neutron tự do có năng lượng liên kết bằng 0.</p></div></div></div></section>
+
+<section class="s d" id="phan-hach" data-t="Phản ứng phân hạch"><div>
+<h2>Phân hạch: một hạt nhân nặng vỡ thành hai mảnh</h2>
+<div class="two"><div class="st"><canvas id="c4" aria-label="Neutron làm hạt nhân uranium phân hạch"></canvas></div><div>
+<p class="pt">{1,0,n} + {235,92,U} → {236,92,U}* → X + Y + k{1,0,n}</p>
+<p>Hai mảnh X, Y có số khối trung bình nên <b>bền hơn</b> uranium. Mỗi phân hạch toả khoảng</p><span class="big">200 MeV</span>
+<p>Phần lớn là động năng của hai mảnh. Kèm theo thường có 2 đến 3 neutron mới.</p>
+<div class="r"><button class="b" id="f0">Bắn neutron</button></div><p id="fq" style="margin-top:.7em"></p></div></div></div></section>
+
+<section class="s d" id="day-chuyen" data-t="Phản ứng dây chuyền"><div>
+<h2>Phản ứng dây chuyền: tất cả nằm ở hệ số k</h2>
+<div class="two"><div class="st"><canvas id="c5" aria-label="Số phân hạch qua các thế hệ"></canvas></div><div>
+<p><b>k</b> là số neutron trung bình còn lại sau mỗi phân hạch và gây được phân hạch mới.</p>
+<label for="kk">k = <b id="ko" style="font-size:1.6em"></b></label><input type="range" id="kk" min="5" max="20" value="10">
+<div class="r" style="margin-top:0"><button class="b" data-kk="7">k = 0,7</button><button class="b" data-kk="10">k = 1</button><button class="b" data-kk="20">k = 2</button></div>
+<p id="kt" style="margin-top:.9em;min-height:4.4em"></p><p><small>Neutron có thể bị mất vì bay ra ngoài khối nhiên liệu, bị tạp chất hoặc thanh điều khiển hấp thụ.</small></p></div></div></div></section>
+
+<section class="s d" id="nhiet-hach" data-t="Phản ứng tổng hợp hạt nhân"><div>
+<h2>Nhiệt hạch: hai hạt nhân nhẹ hợp lại, cần rất nóng</h2>
+<div class="two"><div class="st"><canvas id="c6" aria-label="Hạt nhân deuterium và tritium chuyển động ở nhiệt độ khác nhau"></canvas></div><div>
+<p class="pt">{2,1,H} + {3,1,H} → {4,2,He} + {1,0,n} + 17,6 MeV</p>
+<label for="tk">Nhiệt độ: <b id="to"></b></label><input type="range" id="tk" min="50" max="85" value="60">
+<div class="r" style="margin-top:0" id="md"><b>Mật độ:</b><button class="b o" data-m="5">Thưa</button><button class="b o" data-m="14" aria-pressed="true">Dày</button><button class="b" id="tn">Nạp lại</button></div>
+<p style="margin-top:.7em">Đã tổng hợp: <b id="tc"></b></p><p id="tt" style="min-height:3em"></p>
+<p><b>Ba điều kiện:</b> nhiệt độ rất cao (10<sup>7</sup> đến 10<sup>8</sup> K), mật độ đủ lớn, thời gian duy trì đủ dài. Mặt Trời và các ngôi sao toả sáng nhờ loại phản ứng này.</p></div></div></div></section>
+
+<section class="s" id="so-sanh" data-t="So sánh phân hạch và nhiệt hạch"><div>
+<h2>Phân hạch hay nhiệt hạch?</h2>
+<div class="two eq top"><div id="so2"></div><div><h3>Năng lượng từ 1 kg nhiên liệu</h3>
+<div class="bar"><b>Than đá</b><i style="background:var(--ink);width:2px"></i><span>khoảng 3·10<sup>7</sup> J</span></div>
+<div class="bar"><b class="P">{235,92,U}</b><i style="background:var(--p);width:24.3%"></i><span>phân hạch hết: khoảng 8,2·10<sup>13</sup> J</span></div>
+<div class="bar"><b class="N">{2,1,H} + {3,1,H}</b><i style="background:var(--n);width:100%"></i><span>tổng hợp hết: khoảng 3,4·10<sup>14</sup> J</span></div>
+<p>Tính theo cùng khối lượng, nhiệt hạch toả năng lượng gấp khoảng <b>4 lần</b> phân hạch, và gấp hàng triệu lần đốt than.</p>
+<p><small>Trên thang này, thanh của than đá ngắn hơn một điểm ảnh; hình vẽ dày lên để nhìn thấy.</small></p></div></div></div></section>
+
+<section class="s k" id="infographic" data-t="Infographic tóm tắt"><div>
+<div class="r" style="margin:0 0 .7em"><button class="b" id="hd">Che từ khoá để tự nhớ</button><span id="ht" hidden>Chạm vào từng ô đen để mở.</span></div>
+<div class="ig" id="ig"><header><h2>Phản ứng hạt nhân và năng lượng liên kết</h2><p>Hạt nhân luôn “đi” về phía bền hơn thì phản ứng <u>toả</u> năng lượng.</p><svg id="traj" viewBox="0 0 1120 250" style="width:100%;display:block" role="img" aria-label="Đồ thị năng lượng liên kết riêng, hai hướng toả năng lượng"></svg></header>
+<div class="ob three"><div><b class="h">Bảo toàn</b>Số <u>nucleon</u> (A) và <u>điện tích</u> (Z). Không bảo toàn khối lượng nghỉ.</div><div><b class="h">Lực hạt nhân</b>Lực <u>hút</u> rất mạnh, tầm cỡ <u>10<sup>−15</sup> m</u>, không phụ thuộc điện tích.</div><div><b class="h">Độ bền</b>Năng lượng liên kết <u>riêng</u> càng lớn, hạt nhân càng bền.</div></div>
+<div class="bd"><div><h3>Độ hụt khối</h3><p>Δm = <u>Zm<sub>p</sub> + (A − Z)m<sub>n</sub> − m<sub>X</sub></u></p></div>
+<div><h3>Năng lượng liên kết</h3><p>E<sub>lk</sub> = <u>Δm·c<sup>2</sup></u></p><p>E<sub>lkr</sub> = <u>E<sub>lk</sub> : A</u></p><p>1 amu = <u>931,5</u> MeV/c<sup>2</sup></p></div>
+<div><h3>Năng lượng phản ứng</h3><p>W = <u>(m<sub>trước</sub> − m<sub>sau</sub>)c<sup>2</sup></u></p><p>W &gt; 0: <u>toả</u>, W &lt; 0: <u>thu</u></p></div>
+<div><h3>Phân hạch</h3><p>Hạt nhân <u>nặng</u> vỡ thành hai hạt nhân nhẹ hơn, khoảng <u>200 MeV</u>.</p></div>
+<div><h3>Dây chuyền</h3><p>k &lt; 1: <u>tắt dần</u><br>k = 1: <u>ổn định</u> (lò phản ứng)<br>k &gt; 1: <u>tăng vọt</u> (bom)</p></div>
+<div><h3>Nhiệt hạch</h3><p>Hạt nhân <u>nhẹ</u> hợp lại, cần <u>10<sup>7</sup> đến 10<sup>8</sup> K</u>.</p><p>{2,1,H} + {3,1,H} → {4,2,He} + {1,0,n}</p></div></div>
+<div class="wr"><h3>Dễ nhầm</h3><ul><li>So độ bền phải dùng E<sub>lkr</sub>, không dùng E<sub>lk</sub>.</li><li>Nhân Δm (amu) với 931,5 là ra MeV, không nhân thêm c<sup>2</sup>.</li><li>Đề cho khối lượng nguyên tử thì phải trừ khối lượng Z electron.</li><li>Tính W bằng khối lượng: trước trừ sau. Bằng E<sub>lk</sub>: sau trừ trước.</li></ul></div></div></div></section>
+
+<section class="s k" id="bai-mau" data-t="Bài mẫu giải từng bước"><div>
+<h2>Bài mẫu: nghĩ trước, rồi mở từng bước</h2><div class="r" id="xt" style="margin:0 0 .8em"></div><p class="qt" id="xq"></p><ol class="sp" id="xs"></ol><button class="b" id="xn">Mở bước tiếp theo</button></div></section>
+
+<section class="s d" id="tro-choi" data-t="Trò chơi: Phản ứng dây chuyền"><div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;margin-bottom:.5em"><h2 style="margin:0">Phản ứng dây chuyền</h2><button class="b o" id="gs">Tắt tiếng</button></div><div id="gx"></div></div></section>
+
+<section class="s" id="luyen-tap" data-t="Luyện tập 17 câu"><div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between"><h2 style="margin-bottom:.3em">Luyện tập</h2><span><b id="sc"></b> &nbsp;<button class="b o" id="rs">Làm lại từ đầu</button></span></div>
+<div class="qn" id="qn"></div><div id="qb"></div><div class="r"><button class="b o" id="qp">Câu trước</button><button class="b" id="qx">Câu tiếp</button></div></div></section>
+
+<section class="s y" id="ve-nha" data-t="Vận dụng và về nhà"><div>
+<h2>Vận dụng: điện từ hạt nhân, nên hay không?</h2>
+<div class="two eq top"><div><p><b>Tranh biện, mỗi nhóm nhận một vai:</b></p><ul><li>Kĩ sư điện hạt nhân: giải thích vì sao 1 kg uranium-235 thay được hàng nghìn tấn than.</li><li>Người dân sống gần nhà máy: nêu những điều lo ngại và câu hỏi cần được trả lời.</li><li>Nhà khoa học nghiên cứu nhiệt hạch: vì sao Mặt Trời làm được mà trên Trái Đất lại khó?</li><li>Nhà quản lí: tổng hợp ý kiến và đưa ra quyết định có lí do.</li></ul></div>
+<div><p><b>Về nhà</b></p><ul><li>Che từ khoá trên infographic và tự nhớ lại, rồi làm lại các câu luyện tập còn sai.</li><li>Chơi thêm hai trò của Bài 22 ở <a href="https://claude.ai/artifact/DNkFzRYGWKyuMJ7UfdBVkv" target="_blank" rel="noopener">Sân chơi Hạt nhân</a>: Hạt còn thiếu và Sạc pin hạt nhân.</li></ul>
+<p style="margin-top:1em"><b>Nghĩ trước cho Bài 23:</b> có những hạt nhân không cần bắn phá vẫn tự biến đổi. Nếu ban đầu có 1 000 hạt nhân như vậy, có đoán được hạt nào sẽ biến đổi trước không?</p></div></div></div></section>
+</main>
+<div id="nt" hidden></div>
+<footer><button id="pv" aria-label="Trang trước">Trước</button><button id="nx">Tiếp</button><select id="sl" aria-label="Chọn trang"></select><span id="pg"></span><button id="nb" aria-pressed="false">Gợi ý giáo viên</button><button id="fs">Toàn màn hình</button></footer>
+<script>{
+"use strict";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const nu=s=>s.replace(/\{([^,{}]+),([^,{}]+),([^{}]+)\}/g,'<span class="n"><span class="az"><i>$1</i><i>$2</i></span>$3</span>').replace(/\^\(([^)]*)\)/g,'<sup>$1</sup>');
+const m=$('#m');$$('.s>div',m).forEach(d=>d.innerHTML=nu(d.innerHTML));
+const fmt=(v,d=1)=>{const[a,b]=v.toFixed(d).split('.');return a.replace(/\B(?=(\d{3})+$)/g,' ')+(b?','+b:'');};
+const sup=n=>String(n).replace(/[-\d]/g,c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const SY='n H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U'.split(' ');
+const C={p:'#f0525c',n:'#5b98ea',y:'#ffd426',w:'#fff',m:'#d9a9d3',bg:'#2c0929',mid:'#6d2468',a:'#ff9c9c'};
+/* ===== điều khiển trang ===== */
+const S=$$('.s'),TICK={};let cur=0;
+const NOTE=['Gợi ý chia 3 tiết: tiết 1 tới trang “Hai định luật bảo toàn”, tiết 2 tới “Phản ứng toả hay thu năng lượng?”, tiết 3 là phần còn lại. Chuyển trang bằng phím mũi tên hoặc bút trình chiếu.',
+'7 phút. Bắn hai lần, cho lớp cộng số khối và điện tích trên bảng trước khi chọn.',
+'8 phút. Gọi từng em lên phân loại. Hỏi thêm: đốt than thì nguyên tử carbon có biến mất không?',
+'12 phút. Mỗi tổ giải một phản ứng ra bảng con, sau đó mới chọn hạt để đối chiếu.',
+'7 phút. Kéo chậm từ xa lại gần. Hỏi: vì sao hạt nhân càng nhiều proton lại càng cần nhiều neutron?',
+'12 phút. Cho học sinh bấm máy tính với heli trước, rồi mở heli để so kết quả. Sau đó xem uranium: năng lượng liên kết rất lớn nhưng chia cho A lại nhỏ hơn sắt.',
+'8 phút. Hỏi trước: uranium có năng lượng liên kết lớn hơn sắt nhiều, vậy uranium có bền hơn không?',
+'10 phút. Cho lớp giơ tay đoán toả hay thu trước khi bấm. Phản ứng Rutherford là phản ứng thu năng lượng, học sinh hay đoán sai.',
+'6 phút. Dừng ở lúc hạt nhân rung mạnh, hỏi vì sao hai mảnh lại bay ra xa nhau rất nhanh.',
+'8 phút. Cho học sinh dự đoán số phân hạch ở thế hệ 8 khi k = 2 rồi mới kéo thanh.',
+'8 phút. Bắt đầu ở nhiệt độ thấp, tăng dần tới khi có phản ứng đầu tiên. Đổi mật độ để thấy điều kiện thứ hai.',
+'6 phút. Mỗi em một dòng, lớp nhận xét.',
+'5 phút. Bật chế độ che từ khoá, gọi lần lượt từng em mở một ô.',
+'10 phút. Cho học sinh làm nháp mỗi bài khoảng 2 phút trước khi mở bước đầu.',
+'15 phút. Chia lớp 2 đến 4 đội. Câu khó phá được nhiều hạt nhân hơn nên các đội phải cân nhắc. Phím 1 đến 4 để chọn đáp án.',
+'Câu 1 đến 10 trắc nghiệm, câu 11 và 12 đúng sai, câu 13 đến 17 trả lời ngắn. Câu 17 dành cho học sinh khá giỏi. Kết quả mất khi tải lại trang.',
+'5 phút giao nhiệm vụ. Câu hỏi cuối dẫn sang tính ngẫu nhiên của phóng xạ ở Bài 23.'];
+$('#sl').innerHTML=S.map((s,i)=>`<option value="${i}">${i+1}. ${s.dataset.t}</option>`).join('');
+const ui=()=>{$('#sl').value=cur;$('#pg').textContent=`${cur+1} / ${S.length}`;$('#pv').disabled=!cur;$('#nx').disabled=cur===S.length-1;$('#nt').innerHTML=`<p>${NOTE[cur]}</p>`;try{history.replaceState(null,'','#'+S[cur].id);}catch{}};
+const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const f=q||calm||Math.abs(i-cur)>1;cur=i;m.scrollTo({left:i*m.clientWidth,behavior:f?'instant':'smooth'});ui();};
+let st;m.addEventListener('scroll',e=>{if(e.target!==m)return;clearTimeout(st);st=setTimeout(()=>{const i=Math.round(m.scrollLeft/m.clientWidth);if(i!==cur){cur=i;ui();}},140);});
+const roM=new ResizeObserver(()=>m.scrollTo({left:cur*m.clientWidth,behavior:'instant'}));roM.observe(m);
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#sl').onchange=e=>go(+e.target.value);
+$$('[data-go]').forEach(b=>b.onclick=()=>go(S.findIndex(s=>s.id===b.dataset.go)));
+$('#nb').onclick=()=>{const n=$('#nt');n.hidden=!n.hidden;$('#nb').setAttribute('aria-pressed',!n.hidden);};
+$('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen())?.catch?.(()=>{});};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d);}});
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)go(i,1);};addEventListener('hashchange',byHash);
+/* ===== hỗ trợ vẽ ===== */
+const mk=(id,w,h,vh)=>{const c=$(id),x=c.getContext('2d');c.style.aspectRatio=w+'/'+h;c.parentElement.style.cssText+=`;max-width:${(vh*w/h).toFixed(1)}vh;width:100%;margin-inline:auto`;x.fit=()=>{const cw=c.clientWidth,k=Math.min(2,devicePixelRatio||1),W=Math.round(cw*k);if(c.width!==W){c.width=W;c.height=Math.round(W*h/w);}x.setTransform(c.width/w,0,0,c.height/h,0,0);x.s=Math.min(1,cw/w);x.fillStyle=C.bg;x.fillRect(0,0,w,h);};x.pos=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height];};return x;};
+const T=(x,s,a,b,o={})=>{const z=Math.min((o.z||17)*1.7,(o.z||17)/(x.s||1));x.font=`600 ${z}px "Be Vietnam Pro",Arial,sans-serif`;x.fillStyle=o.c||C.w;x.textAlign=o.al||'left';x.textBaseline='middle';x.fillText(s,a,b);};
+const dot=(x,a,b,r,c)=>{x.beginPath();x.arc(a,b,r,0,7);x.fillStyle=c;x.fill();};
+const ball=(x,a,b,r,c)=>{dot(x,a,b,r,c);if(r>4)dot(x,a-r*.3,b-r*.32,r*.28,'#ffffff90');};
+const ln=(x,p,c,w=2)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.strokeStyle=c;x.lineWidth=w;x.stroke();};
+/* xếp nucleon: từ ngoài vào trong để hạt giữa nằm trên */
+const hs=i=>{const v=Math.sin(i*127.1+11.7)*43758.5453;return v-Math.floor(v);},ORD={},ord=A=>ORD[A]??=(()=>{const o=[];[...Array(A).keys()].sort((a,b)=>hs(a)-hs(b)).forEach((v,i)=>o[v]=i);return o;})();
+const pack=(z,A,f)=>{const o=ord(A);for(let i=A-1;i>=0;i--){const d=A<2?0:Math.sqrt(i+(A<5?.6:.2)),t=i*2.39996;f(d*Math.cos(t),d*Math.sin(t),o[i]<z);}};
+const sNuc=(cx,cy,z,A,r)=>{let s='';pack(z,A,(a,b,p)=>{const X=(cx+a*r*1.05).toFixed(1),Y=(cy+b*r*1.05).toFixed(1);s+=`<circle cx="${X}" cy="${Y}" r="${r}" fill="${p?'#e2343f':'#4b8be0'}" stroke="#fff" stroke-width="${Math.min(1.5,r*.12)}"/>`;});return s;};
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+/* ===== hạt nhân dạng khối và phân hạch ===== */
+const blob=(x,cx,cy,z,A,r)=>pack(z,A,(a,b,p)=>ball(x,cx+a*r*1.05,cy+b*r*1.05,r,p?C.p:C.n));
+/* t: 0–1 neutron bay tới, 1–2 hạt nhân U-236 dao động, 2–2.6 kéo dài, sau đó hai mảnh tách ra */
+const fission=(x,cx,cy,r,t,far)=>{const R=r*16;
+ if(t<1){blob(x,cx,cy,92,235,r);ball(x,cx-far*(1-t)-R*t,cy,r*1.5,C.n);return;}
+ if(t<2){const w=calm?0:Math.sin(t*28)*.05*(t-.8);x.save();x.translate(cx,cy);x.scale(1+w+.12*(t-1),1-w-.1*(t-1));blob(x,0,0,92,236,r);x.restore();return;}
+ const d=t<2.6?R*.62*(t-2)/.6:R*.62+far*.75*(t-2.6);if(t>2.55&&t<3.3){x.globalAlpha=(3.3-t);dot(x,cx,cy,R*(1+(t-2.55)*2.4),'#ffd42655');x.globalAlpha=1;}
+ blob(x,cx-d*.8,cy+d*.12,56,141,r);blob(x,cx+d*1.05,cy-d*.14,36,92,r);
+ if(t>2.55)for(const[a,b]of[[.35,-1],[-.75,.42],[.75,.8]])ball(x,cx+a*far*1.3*(t-2.55),cy+b*far*1.3*(t-2.55),r*1.5,C.n);};
+{const c=$('#c0'),x=c.getContext('2d');let t=0;
+TICK[0]=dt=>{const k=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight;if(c.width!==Math.round(W*k)||c.height!==Math.round(H*k)){c.width=Math.round(W*k);c.height=Math.round(H*k);}x.restore();x.save();x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.beginPath();x.rect(0,0,W,H*(W<821?.42:.47));x.clip();
+ t=calm?2.9:(t+dt*.75)%4.6;fission(x,W*(W<821?.5:.62),H*(W<821?.2:.235),Math.min(W*.0125,H*.0112),t,W*.45);};}
+/* ===== Rutherford: α + N ===== */
+{const x=mk('#c1',760,470,62);let t=-1;$('#r0').onclick=()=>{t=0;};
+TICK[1]=dt=>{x.fit();if(t>=0)t+=dt*(calm?4:1);const cx=360,cy=245,R=15;
+ if(t<0||t<1){blob(x,cx,cy,7,14,R);T(x,'Nitrogen-14',cx,cy+98,{al:'center'});const a=t<0?90:90+(cx-70-90)*t;if(t>0)ln(x,[[60,cy],[a,cy]],'#fff6',3);blob(x,a,cy,2,4,R);T(x,'Hạt α',a,cy-50,{al:'center',c:C.y});}
+ else if(t<1.7){x.save();x.translate(cx,cy);const s=1+(calm?0:.06*Math.sin(t*40));x.scale(s,2-s);blob(x,0,0,9,18,R);x.restore();}
+ else{const u=Math.min(2,t-1.7),px=cx+u*150,py=cy-u*95,ox=cx+u*62,oy=cy+u*34;ln(x,[[60,cy],[cx,cy]],'#fff6',3);ln(x,[[cx,cy],[px,py]],C.a,3);ln(x,[[cx,cy],[ox,oy]],'#fff9',6);blob(x,ox,oy,8,17,R);ball(x,px,py,R,C.p);T(x,'Oxygen-17',ox,oy+90,{al:'center'});if(u>.6)T(x,'hạt lạ: A = ?, Z = ?',Math.min(px+14,600),py-32,{al:'center',c:C.a});}
+ T(x,'Hình vẽ phóng to, không đúng tỉ lệ',14,450,{c:C.m,z:15});};}
+$('#pre').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v==='1';$$('#pre button').forEach(q=>q.className=q===b?(v?'g':'w'):'');$('#pre+.fb').innerHTML=nu(v?'Đúng. Số nucleon: 4 + 14 = 17 + <b>1</b>; điện tích: 2 + 7 = 8 + <b>1</b>. Hạt lạ là proton {1,1,H}. Nitrogen đã biến thành oxygen.':'Thử cộng số khối và điện tích hai vế: 4 + 14 = 17 + ?, 2 + 7 = 8 + ?');};
+/* ===== phân loại ===== */
+const clas=(id,opt,L)=>{const b=$(id);b.innerHTML=L.map((q,i)=>`<div class="cl"><span>${nu(q[0])}</span><div class="r">${opt.map((o,j)=>`<button data-i="${i}" data-j="${j}">${o}</button>`).join('')}</div></div>`).join('');b.onclick=e=>{const c=e.target.closest('button');if(!c)return;$$('button',c.parentNode).forEach(q=>q.className='');c.className=L[c.dataset.i][1]===+c.dataset.j?'g':'w';};};
+clas('#so1',['Hoá học','Hạt nhân'],[['Chỉ có electron lớp vỏ sắp xếp lại',0],['Nguyên tố này có thể biến thành nguyên tố khác',1],['Số nguyên tử mỗi nguyên tố được giữ nguyên',0],['Năng lượng mỗi phản ứng cỡ MeV',1],['Năng lượng mỗi phản ứng cỡ eV',0]]);
+clas('#so2',['Phân hạch','Nhiệt hạch','Cả hai'],[['Hạt nhân nặng vỡ thành hai mảnh',0],['Các hạt nhân nhẹ hợp lại',1],['Toả năng lượng vì sản phẩm bền hơn',2],['Cần nhiệt độ 10^(7) đến 10^(8) K',1],['Bắt đầu khi hấp thụ một neutron',0],['Là nguồn năng lượng của Mặt Trời',1],['Đang chạy trong các nhà máy điện hạt nhân',0]]);
+/* ===== cân bằng phản ứng ===== */
+const HAT=[[1,1,'H','proton'],[1,0,'n','neutron'],[4,2,'He','hạt α'],[2,1,'H','deuteri'],[0,-1,'e','electron'],[0,1,'e','positron']];
+const RX=[[[[4,2,'He'],[27,13,'Al']],[[30,15,'P']]],[[[4,2,'He'],[14,7,'N']],[[17,8,'O']]],[[[1,0,'n'],[6,3,'Li']],[[3,1,'H']]],[[[14,6,'C']],[[14,7,'N']]],[[[4,2,'He'],[9,4,'Be']],[[12,6,'C']]],[[[1,1,'H'],[9,4,'Be']],[[8,4,'Be']]],[[[30,15,'P']],[[30,14,'Si']]],[[[226,88,'Ra']],[[222,86,'Rn']]],[[[1,0,'n'],[14,7,'N']],[[14,6,'C']]],[[[1,1,'H'],[18,8,'O']],[[18,9,'F']]]];
+const sum=(a,k)=>a.reduce((t,q)=>t+q[k],0),KH=q=>`{${q[0]},${String(q[1]).replace('-','−')},${q[2]}}`,JS=a=>a.map(KH).join(' + '),MI=r=>HAT.findIndex(h=>h[0]===sum(r[0],0)-sum(r[1],0)&&h[1]===sum(r[0],1)-sum(r[1],1));
+{let i=0,h=-1;const d=()=>{const r=RX[i],H=HAT[h],ok=h===MI(r);$('#bq').innerHTML=nu(JS(r[0])+' → '+JS(r[1])+' + '+(H?KH(H):'<b class="P">?</b>'));$('#bh').innerHTML=HAT.map((q,j)=>`<button class="b o" data-j="${j}" aria-pressed="${j===h}">${nu(KH(q))} ${q[3]}</button>`).join('');
+ const row=(nm,k,col)=>{const a=sum(r[0],k),b=sum(r[1],k)+(H?H[k]:0),M=Math.max(a,b)*1.02;return [['trước',a],['sau',b]].map(([t,v])=>`<div class="lv"><span>${nm} <small>${t}</small></span><i style="width:${Math.max(0,v/M*100)}%;background:${col}"></i><output>${String(v).replace('-','−')}</output></div>`).join('');};
+ $('#bb').innerHTML=row('A',0,'var(--plum2)')+row('Z',1,'var(--p)');const f=$('#bf');f.className='fb'+(h<0?'':ok?' g':' w');f.textContent=h<0?'Chọn hạt để hai cặp thanh dài bằng nhau.':ok?`Cân bằng cả hai vế. Hạt còn thiếu là ${H[3]}.`:'Hai vế chưa bằng nhau, thử hạt khác.';};
+$('#bh').onclick=e=>{const b=e.target.closest('button');if(b){h=+b.dataset.j;d();}};$('#bn').onclick=()=>{i=(i+1)%RX.length;h=-1;d();};d();}
+/* ===== lực hạt nhân ===== */
+{const x=mk('#c2',760,440,62),F=$('#fr');const ar=(a,y,L,c,w)=>{const s=Math.sign(L);ln(x,[[a,y],[a+L-s*12,y]],c,w);x.beginPath();x.moveTo(a+L,y);x.lineTo(a+L-s*20,y-13);x.lineTo(a+L-s*20,y+13);x.fillStyle=c;x.fill();};
+TICK[4]=()=>{const r=F.value/10,on=r<2.7;x.fit();$('#fo').innerHTML=`${fmt(r)}·10<sup>−15</sup> m`;$('#ft').innerHTML=on?'Ở gần thế này, <b>lực hạt nhân hút mạnh hơn hẳn</b> lực đẩy tĩnh điện, giữ hai proton ở lại với nhau.':'Lực hạt nhân gần như bằng 0, chỉ còn <b>lực đẩy tĩnh điện</b>: hai proton đẩy nhau ra xa.';
+ const d=r*66,a=380-d/2,b=380+d/2,y=205,R=33,n=on?Math.min(140,34+210*Math.exp(-(r-1)/.9)):0,e=Math.min(75,17+70/r/r);
+ ln(x,[[a,y],[b,y]],'#fff4',2);if(on){x.globalAlpha=.25;dot(x,a,y,R+34,C.y);dot(x,b,y,R+34,C.y);x.globalAlpha=1;}ball(x,a,y,R,C.p);ball(x,b,y,R,C.p);T(x,'p',a,y,{al:'center',z:26});T(x,'p',b,y,{al:'center',z:26});
+ ar(a-R,y,-e,C.a,5);ar(b+R,y,e,C.a,5);T(x,'lực đẩy tĩnh điện',380,y+96,{al:'center',c:C.a});
+ if(n){ar(a-14,y-62,n,C.y,11);ar(b+14,y-88,-n,C.y,11);T(x,'lực hạt nhân: hút',380,y-122,{al:'center',c:C.y,z:20});}else T(x,'ngoài tầm tác dụng của lực hạt nhân',380,y-112,{al:'center',c:C.m,z:19});
+ ln(x,[[60,400],[60,410],[126,410],[126,400]],C.w,3);T(x,'10⁻¹⁵ m',138,408);};}
+/* ===== độ hụt khối ===== */
+{const D=[[2,1,'H',2.01355],[4,2,'He',4.0015],[7,3,'Li',7.01435],[12,6,'C',11.99671],[56,26,'Fe',55.9207],[235,92,'U',234.99346]];$('#dn').innerHTML=D.map((q,i)=>`<button class="b o" data-i="${i}" style="font-size:1.1em">${nu(KH(q))}</button>`).join('');
+const d=i=>{const[A,Z,s,M]=D[i],sm=Z*1.00728+(A-Z)*1.00866,dm=sm-M,E=dm*931.5;$$('#dn button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));const can=(X,v,t,c)=>`<rect x="${X-140}" y="222" width="280" height="62" rx="12" fill="#26102a"/><text x="${X}" y="264" text-anchor="middle" font-size="31" font-weight="700" fill="${c}">${fmt(v,5)} amu</text><path d="M${X-120} 218h240" stroke="#6d2468" stroke-width="8"/><text x="${X}" y="316" text-anchor="middle" font-size="21" font-weight="600" fill="#26102a">${t}</text>`;
+ let a='';const r=A<13?17:A<60?9:4.4,cols=Math.ceil(Math.sqrt(A*1.6)),st=r*2.3,pr=ord(A);for(let j=0;j<A;j++){const rw=Math.floor(j/cols);a+=`<circle cx="${(165+(j%cols-(Math.min(cols,A)-1)/2)*st).toFixed(1)}" cy="${(208-r-rw*st).toFixed(1)}" r="${r}" fill="${pr[j]<Z?'#d42a36':'#2766ba'}"/>`;}
+ const R=A<3?r*2:r*(Math.sqrt(A)*1.05+1);$('#dv').innerHTML=a+sNuc(475,208-Math.min(R,100),Z,A,r)+can(165,sm,'các nucleon riêng rẽ','#ffd426')+can(475,M,'hạt nhân','#fff')+'<text x="320" y="262" text-anchor="middle" font-size="36" font-weight="800" fill="#d42a36">&gt;</text>';
+ $('#dt').innerHTML=nu(`Δm = <b>${fmt(dm,5)} amu</b><br>E<sub>lk</sub> = ${fmt(dm,5)}·931,5 ≈ <b>${fmt(E,E<100?1:0)} MeV</b><br>Chia cho ${A} nucleon: khoảng <b class="P">${fmt(E/A,2)} MeV/nucleon</b>`);};
+$('#dn').onclick=e=>{const b=e.target.closest('button');if(b)d(+b.dataset.i);};d(1);}
+/* ===== đường cong năng lượng liên kết riêng ===== */
+const CV=[[2,1.11,'H'],[3,2.83,'H'],[4,7.07,'He'],[6,5.33,'Li'],[7,5.61,'Li'],[9,6.46,'Be'],[12,7.68,'C'],[16,7.98,'O'],[20,8.03,'Ne'],[27,8.33,'Al'],[32,8.49,'S'],[40,8.55,'Ca'],[56,8.79,'Fe'],[62,8.79,'Ni'],[84,8.72,'Kr'],[98,8.64,'Mo'],[107,8.55,'Ag'],[120,8.5,'Sn'],[138,8.39,'Ba'],[158,8.2,'Gd'],[174,8.08,'Yb'],[184,8.01,'W'],[197,7.92,'Au'],[208,7.87,'Pb'],[232,7.62,'Th'],[235,7.59,'U'],[238,7.57,'U']];
+{const x=mk('#c3',760,470,62),X=a=>62+a*2.8,Y=e=>415-e*41;let s=12;const c=$('#c3'),near=e=>{const p=x.pos(e);s=CV.reduce((b,q,i)=>Math.abs(X(q[0])-p[0])<Math.abs(X(CV[b][0])-p[0])?i:b,0);info();};
+const info=()=>{const q=CV[s];$('#ct').innerHTML=`<b class="big">${q[2]}-${q[0]}: ${fmt(q[1],2)}</b>MeV/nucleon. ${q[0]<20?'Hạt nhân nhẹ: hợp lại thì tới vùng bền hơn, toả năng lượng.':q[0]<=90?'Vùng bền vững nhất.':q[0]>200?'Hạt nhân nặng: vỡ ra thì tới vùng bền hơn, toả năng lượng.':'Khá bền, năng lượng liên kết riêng giảm dần khi A tăng.'}`;};
+c.addEventListener('pointermove',near);c.addEventListener('pointerdown',near);$('#cp').innerHTML=[2,12,25].map(i=>`<button class="b o" data-i="${i}">${CV[i][2]}-${CV[i][0]}</button>`).join('');$('#cp').onclick=e=>{const b=e.target.closest('button');if(b){s=+b.dataset.i;info();}};info();
+TICK[6]=()=>{x.fit();x.fillStyle='#ffffff1c';x.fillRect(X(50),30,X(80)-X(50),385);for(const e of[2,4,6,8]){ln(x,[[62,Y(e)],[740,Y(e)]],'#ffffff22',1.5);T(x,e,52,Y(e),{al:'right',c:C.m});}for(const a of[50,100,150,200])T(x,a,X(a),434,{al:'center',c:C.m});ln(x,[[62,24],[62,415],[745,415]],C.w,2.5);T(x,'Số khối A',742,398,{al:'right',c:C.m,z:16});T(x,'MeV/nucleon',72,20,{c:C.m,z:16});T(x,'Bền nhất',X(65),395,{al:'center',c:C.y,z:16});
+ ln(x,CV.map(q=>[X(q[0]),Y(q[1])]),C.y,4.5);CV.forEach(q=>dot(x,X(q[0]),Y(q[1]),4,C.w));const q=CV[s];ln(x,[[X(q[0]),Y(q[1])],[X(q[0]),415]],C.a,2);dot(x,X(q[0]),Y(q[1]),11,C.a);T(x,q[2]+'-'+q[0],Math.min(690,X(q[0])+14),Y(q[1])+26,{z:19});};}
+/* ===== toả / thu ===== */
+{const R=[['Tổng hợp heli','{2,1,H} + {3,1,H} → {4,2,He} + {1,0,n}','2,2 + 8,5','28,3',10.7,28.3],['Rutherford','{4,2,He} + {14,7,N} → {17,8,O} + {1,1,H}','28,3 + 104,7','131,8',133,131.8],['Phân hạch','{1,0,n} + {235,92,U} → {141,56,Ba} + {92,36,Kr} + 3{1,0,n}','1 783,9','1 174,0 + 783,2',1783.9,1957.2],['Proton bắn lithium','{1,1,H} + {7,3,Li} → 2{4,2,He}','39,2','2·28,3',39.2,56.6]];
+$('#eb').innerHTML=R.map((q,i)=>`<button class="b o" data-i="${i}">${q[0]}</button>`).join('');let c=0;const d=i=>{c=i;const q=R[i],M=Math.max(q[4],q[5]);$$('#eb button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('#eq').innerHTML=nu(q[1]);$('#ev').innerHTML=`<p style="margin:0">Tổng năng lượng liên kết (MeV)</p>`+[['trước',2,4,'var(--plum2)'],['sau',3,5,'var(--p)']].map(([t,s,v,k])=>`<p style="margin:.4em 0 .1em"><b>${cap(t)}:</b> ${q[s]}${/[+]|2·/.test(q[s])?' = '+fmt(q[v]):''}</p><i style="display:block;height:1.8em;border-radius:6px;background:${k};width:${q[v]/M*100}%"></i>`).join('');$('#ef').className='fb';$('#ef').textContent='';};
+$('#eb').onclick=e=>{const b=e.target.closest('button');if(b)d(+b.dataset.i);};$('#eg').onclick=e=>{const v=e.target.dataset.v;if(!v)return;const q=R[c],w=q[5]-q[4],ok=Math.sign(w)===+v;$('#ef').className='fb '+(ok?'g':'w');$('#ef').innerHTML=`<b>${ok?'Đúng.':'Chưa đúng.'}</b> W = ${fmt(q[5])} − ${fmt(q[4])} = <b>${w<0?'−':''}${fmt(Math.abs(w))} MeV</b>: phản ứng ${w>0?'toả':'thu'} năng lượng.`+(c===1?' Vì vậy hạt α phải có động năng đủ lớn.':'');};d(0);}
+/* ===== phân hạch ===== */
+{const x=mk('#c4',760,460,62);let t=0;const E=['{141,56,Ba} + {92,36,Kr} + 3{1,0,n}'];$('#f0').onclick=()=>{t=.001;};$('#fq').innerHTML=nu('Trong hình: {1,0,n} + {235,92,U} → '+E[0]);
+TICK[8]=dt=>{x.fit();if(t>0&&t<4)t+=dt*(calm?3:.8);const u=Math.min(t,3.55);fission(x,370,225,5.6,u,230);const s=t<1?'Neutron chậm bay tới uranium-235':t<2?'Uranium-236 kích thích, rung mạnh':t<2.6?'Hạt nhân bị kéo dài ra':'Vỡ thành hai mảnh và 3 neutron';T(x,s,380,435,{al:'center',c:C.y});if(t>3.1){T(x,'Ba-141',200,120,{al:'center'});T(x,'Kr-92',560,85,{al:'center'});}};}
+/* ===== dây chuyền ===== */
+{const x=mk('#c5',760,470,62),K=$('#kk');let g=0;const up=()=>{const k=K.value/10;g=0;$('#ko').textContent=fmt(k);$('#kt').innerHTML=k<.95?'<b>k &lt; 1:</b> mỗi thế hệ có ít phân hạch hơn thế hệ trước, phản ứng <b>tắt dần</b>.':k<1.05?'<b>k = 1:</b> số phân hạch không đổi, phản ứng <b>tự duy trì ổn định</b>. Lò phản ứng hạt nhân chạy ở chế độ này.':`<b>k &gt; 1:</b> số phân hạch <b>tăng rất nhanh</b>${k>1.95?', sau 7 thế hệ đã gấp 128 lần':''}. Không kiểm soát thì thành vụ nổ, như trong bom nguyên tử.`;};K.oninput=up;$$('[data-kk]').forEach(b=>b.onclick=()=>{K.value=b.dataset.kk;up();});up();
+TICK[9]=dt=>{x.fit();g=calm?8:Math.min(9.5,g+dt*1.6);if(g>=9.5)g=0;const k=K.value/10;for(let i=0;i<8;i++){const N=8*k**i,X=56+i*93,v=i<g,sh=Math.min(120,Math.round(N)),nc=6;T(x,i+1,X,454,{al:'center',z:15,c:C.m});if(!v)continue;const a=Math.min(1,(g-i)*2);x.globalAlpha=a;for(let j=0;j<sh;j++){const rw=j/nc|0;dot(x,X+(j%nc-2.5)*13,396-rw*17,5.3,i%2?C.a:C.y);}x.globalAlpha=1;T(x,fmt(N,N<10&&N%1>.04?1:0),X,424,{al:'center',z:18});if(N>120)T(x,'…',X,48,{al:'center',z:24});}
+ T(x,'Số phân hạch của thế hệ 1, 2, 3, …',14,20,{c:C.m,z:16});};}
+/* ===== nhiệt hạch ===== */
+{const x=mk('#c6',760,480,64),K=$('#tk');let P=[],E=[],n=0,md=14;const fill=()=>{P=[];E=[];n=0;for(let i=0;i<md*2;i++){const a=Math.random()*6.283;P.push({x:40+Math.random()*680,y:40+Math.random()*400,a,k:i%2?3:2,w:0});}};fill();$('#tn').onclick=fill;$('#md').onclick=e=>{const v=e.target.dataset.m;if(!v)return;md=+v;$$('#md [data-m]').forEach(b=>b.setAttribute('aria-pressed',b===e.target));fill();};
+TICK[10]=dt=>{const L=K.value/10,m=10**(L%1),pf=L<6.6?0:Math.min(.9,(L-6.6)*.55),v=35+(L-5)*(L-5)*24;x.fit();x.fillStyle=`rgba(255,${170-(L-5)*20|0},60,${(L-5)*.055})`;x.fillRect(0,0,760,480);$('#to').innerHTML=`${fmt(m)}·10<sup>${L|0}</sup> K`;
+ for(const p of P){p.x+=Math.cos(p.a)*v*dt;p.y+=Math.sin(p.a)*v*dt;p.w-=dt;if(p.x<18||p.x>742){p.a=Math.PI-p.a;p.x=Math.max(18,Math.min(742,p.x));}if(p.y<18||p.y>436){p.a=-p.a;p.y=Math.max(18,Math.min(436,p.y));}}
+ for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j];if(a.z||b.z)continue;const dx=b.x-a.x,dy=b.y-a.y,r=Math.hypot(dx,dy);if(r>46||(a.w>0&&b.w>0))continue;if(a.k!==b.k&&Math.random()<pf){a.z=b.z=1;n++;const q=Math.random()*6.283,X=(a.x+b.x)/2,Y=(a.y+b.y)/2;E.push({x:X,y:Y,a:q,t:0});}else{const q=Math.atan2(dy,dx);b.a=q+(Math.random()-.5);a.a=q+Math.PI+(Math.random()-.5);a.w=b.w=.35;}}
+ P=P.filter(p=>!p.z);for(const e of E){e.t+=dt;if(e.t<.5){x.globalAlpha=1-e.t*2;dot(x,e.x,e.y,24+e.t*110,C.y);x.globalAlpha=1;}const d=e.t*50;blob(x,Math.max(20,Math.min(740,e.x-Math.cos(e.a)*Math.min(d,30))),Math.max(20,Math.min(460,e.y-Math.sin(e.a)*Math.min(d,30))),2,4,8);ball(x,e.x+Math.cos(e.a)*e.t*420,e.y+Math.sin(e.a)*e.t*420,8,C.n);}
+ for(const p of P)blob(x,p.x,p.y,1,p.k,9);$('#tc').textContent=`${n} hạt nhân heli, toả ${fmt(n*17.6)} MeV`;$('#tt').innerHTML=!P.length?'Đã hết nhiên liệu. Bấm Nạp lại.':pf?'Các hạt nhân bay đủ nhanh để <b>thắng lực đẩy tĩnh điện</b>, tới gần nhau và hợp lại.':'Chưa đủ nóng: các hạt nhân <b>đẩy nhau ra</b> trước khi kịp tới gần.';T(x,'Hạt đỏ: proton, hạt xanh: neutron. Mô phỏng định tính',14,464,{c:C.m,z:14});};}
+/* ===== infographic ===== */
+{const X=a=>70+a*4.3,Y=e=>222-e*23,ph=matchMedia('(max-width:820px)').matches,z=ph?30:19;let s=`<rect x="${X(50)}" y="8" width="${30*4.3}" height="214" fill="#ffffff20"/><path d="M70 6V222H1115" fill="none" stroke="#fff" stroke-width="2.5"/><path d="${CV.map((q,i)=>(i?'L':'M')+X(q[0]).toFixed(0)+' '+Y(q[1]).toFixed(1)).join('')}" fill="none" stroke="#ffd426" stroke-width="5"/>`;const L=(x,y,t,c='#fff',a='start')=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" style="font-size:${z}px">${t}</text>`;
+const ar=(d,x,y,r,c)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="7" stroke-linecap="round"/><path d="M0 0L-22 -12V12Z" fill="${c}" transform="translate(${x} ${y}) rotate(${r})"/>`;
+s+=ar(`M${X(10)} 150Q${X(18)} 88 ${X(38)} 72`,X(43),68,-14,'#ff9c9c')+ar(`M${X(228)} 88Q${X(170)} 78 ${X(98)} 56`,X(92),53,195,'#9cc6ff');
+s+=L(X(12),180,'Nhẹ: hợp lại','#ff9c9c')+L(X(228),125,'Nặng: vỡ ra','#9cc6ff','end')+L(X(84),205,'Bền nhất: A từ 50 đến 80','#ffd426')+(ph?'':L(X(65),52,'Fe, Ni','#fff','middle')+L(1112,244,'Số khối A','#d9a9d3','end')+L(80,24,'E riêng','#d9a9d3'));$('#traj').innerHTML=s;
+$('#hd').onclick=()=>{const h=$('#ig').classList.toggle('hide');$$('#ig u').forEach(u=>{u.classList.remove('on');h?u.tabIndex=0:u.removeAttribute('tabindex');h?u.setAttribute('role','button'):u.removeAttribute('role');});$('#hd').textContent=h?'Hiện lại tất cả':'Che từ khoá để tự nhớ';$('#ht').hidden=!h;};
+const op=e=>{const u=e.target.closest('u');if(u&&$('#ig').classList.contains('hide')&&(e.type==='click'||e.key==='Enter'))u.classList.toggle('on');};$('#ig').addEventListener('click',op);$('#ig').addEventListener('keydown',op);}
+{const X=[['Tìm hạt còn thiếu','Cho phản ứng {1,0,n} + {235,92,U} → {95,42,Mo} + {139,57,La} + x{1,0,n} + y{0,−1,e}. Tìm x và y.',['<b>Bảo toàn số nucleon:</b> 1 + 235 = 95 + 139 + x·1 + y·0.','<b>Suy ra:</b> x = 236 − 234 = 2.','<b>Bảo toàn điện tích:</b> 0 + 92 = 42 + 57 + x·0 + y·(−1).','<b>Suy ra:</b> y = 99 − 92 = 7. Vậy x = 2, y = 7.']],
+['Năng lượng liên kết','Khối lượng hạt nhân {4,2,He} là 4,0015 amu. Tính năng lượng liên kết riêng. Lấy m<sub>p</sub> = 1,00728 amu, m<sub>n</sub> = 1,00866 amu, 1 amu = 931,5 MeV/c<sup>2</sup>.',['<b>Đếm hạt:</b> 2 proton, 2 neutron.','<b>Độ hụt khối:</b> Δm = 2·1,00728 + 2·1,00866 − 4,0015 = 0,03038 amu.','<b>Năng lượng liên kết:</b> E<sub>lk</sub> = 0,03038·931,5 ≈ 28,3 MeV.','<b>Năng lượng liên kết riêng:</b> 28,3 : 4 ≈ 7,1 MeV/nucleon.']],
+['Toả hay thu','Cho {2,1,H} + {3,1,H} → {4,2,He} + {1,0,n}. Khối lượng hạt nhân lần lượt là 2,01355; 3,01550; 4,00150; 1,00866 amu. Phản ứng toả hay thu bao nhiêu MeV?',['<b>Tổng khối lượng trước:</b> 2,01355 + 3,01550 = 5,02905 amu.','<b>Tổng khối lượng sau:</b> 4,00150 + 1,00866 = 5,01016 amu.','<b>So sánh:</b> trước lớn hơn sau 0,01889 amu, nên phản ứng toả năng lượng.','<b>Tính:</b> W = 0,01889·931,5 ≈ 17,6 MeV.']],
+['Năng lượng từ 1 kg','Mỗi hạt nhân {235,92,U} phân hạch toả 200 MeV. Tính năng lượng toả ra khi 1 kg {235,92,U} phân hạch hết. Lấy N<sub>A</sub> = 6,02·10^(23) mol^(−1), 1 MeV = 1,6·10^(−13) J.',['<b>Số mol:</b> n = 1 000 : 235 ≈ 4,255 mol. Nhớ đổi kg ra g.','<b>Số hạt nhân:</b> N = 4,255·6,02·10^(23) ≈ 2,56·10^(24).','<b>Theo MeV:</b> 2,56·10^(24)·200 = 5,12·10^(26) MeV.','<b>Đổi ra jun:</b> 5,12·10^(26)·1,6·10^(−13) ≈ 8,2·10^(13) J, bằng đốt khoảng 2 700 tấn than loại 30 MJ/kg.']]];
+let i=0,k=0;$('#xt').innerHTML=X.map((q,j)=>`<button class="b o" data-j="${j}">${q[0]}</button>`).join('');
+const d=()=>{$$('#xt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#xq').innerHTML=nu(X[i][1]);$('#xs').innerHTML=X[i][2].slice(0,k).map(t=>`<li>${nu(t)}</li>`).join('');const e=k>=X[i][2].length;$('#xn').hidden=e&&i===X.length-1;$('#xn').textContent=e?'Sang bài mẫu tiếp theo':k?'Mở bước tiếp theo':'Mở bước đầu tiên';};
+$('#xt').onclick=e=>{const b=e.target.closest('button');if(b){i=+b.dataset.j;k=0;d();}};$('#xn').onclick=()=>{if(k<X[i][2].length)k++;else{i++;k=0;}d();$('#xn').scrollIntoView({block:'nearest'});};d();}
+/* ===== trò chơi Phản ứng dây chuyền ===== */
+let G=null;const GI=S.findIndex(s=>s.id==='tro-choi');
+const rn=a=>a[Math.random()*a.length|0],shf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const mk4=(ok,w,fb)=>{const s=[ok];let i=1;for(const v of w)if(s.length<4&&!s.includes(v))s.push(v);while(s.length<4){const v=fb(i++);if(!s.includes(v))s.push(v);}return s;};
+const EL={'2H':[2,1,'H',2.2],'3H':[3,1,'H',8.5],'4He':[4,2,'He',28.3],'7Li':[7,3,'Li',39.2],'9Be':[9,4,'Be',58.2],'12C':[12,6,'C',92.2],'14N':[14,7,'N',104.7],'17O':[17,8,'O',131.8],'56Fe':[56,26,'Fe',492.2],'141Ba':[141,56,'Ba',1174],'197Au':[197,79,'Au',1559.4],'206Pb':[206,82,'Pb',1622.3],'210Po':[210,84,'Po',1645.2],'235U':[235,92,'U',1783.9]},mev=v=>fmt(v)+' MeV';
+const PF=[[95,39,'Y',138,53,'I'],[141,56,'Ba',92,36,'Kr'],[139,54,'Xe',95,38,'Sr'],[144,56,'Ba',89,36,'Kr'],[140,54,'Xe',94,38,'Sr'],[102,42,'Mo',131,50,'Sn']];
+const pool=(L,g)=>()=>{const q=rn(L);return{q:q[0],c:q.slice(1,5),e:q[5],g};};
+const MK=[[
+()=>{const r=rn(RX),k=MI(r),H=HAT[k];return{q:`Hạt còn thiếu: ${JS(r[0])} → ${JS(r[1])} + ?`,c:mk4(H[3],shf(HAT.filter(h=>h!==H).map(h=>h[3])),()=>''),e:`A = ${H[0]}, Z = ${String(H[1]).replace('-','−')}.`,g:'bao-toan'};},
+pool([['Đại lượng nào cho biết hạt nhân bền hay kém bền?','Năng lượng liên kết riêng','Năng lượng liên kết','Số khối','Điện tích','Năng lượng liên kết riêng càng lớn thì càng bền.'],['Lực hạt nhân là lực','hút, tầm rất ngắn','đẩy, tầm rất ngắn','hút, tầm rất xa','hấp dẫn giữa các nucleon','Lực hạt nhân hút rất mạnh, chỉ trong khoảng cỡ 10^(−15) m.']],'luc-hat-nhan'),
+pool([['Lò phản ứng chạy ổn định khi','k = 1','k < 1','k > 1','k = 0','k = 1 thì số phân hạch mỗi thế hệ không đổi.'],['Khi k < 1, phản ứng dây chuyền','tắt dần','ổn định','tăng vọt','thành nhiệt hạch','Mỗi thế hệ có ít phân hạch hơn thế hệ trước.']],'day-chuyen'),
+pool([['Mặt Trời toả năng lượng nhờ','phản ứng tổng hợp hạt nhân','phản ứng phân hạch','phản ứng cháy hydrogen với oxygen','phóng xạ α','Hydrogen tổng hợp thành helium.'],['Đại lượng nào không được bảo toàn trong phản ứng hạt nhân?','Khối lượng nghỉ','Số nucleon','Điện tích','Động lượng','Khối lượng nghỉ thay đổi ứng với năng lượng toả ra hay thu vào.']],'so-sanh')],
+[()=>{const q=EL[rn(['4He','7Li','12C','17O','56Fe','235U'])],v=q[3]/q[0],f=t=>fmt(t,2);return{q:`${KH(q)} có E<sub>lk</sub> = ${mev(q[3])}. Năng lượng liên kết riêng (MeV/nucleon)?`,c:mk4(f(v),shf([f(q[3]/q[1]),f(q[3]/(q[0]-q[1])),f(q[3]/(q[0]+q[1]))]),i=>f(v+i)),e:`${fmt(q[3])} : ${q[0]} ≈ ${f(v)}.`,g:'do-ben'};},
+()=>{const p=rn(PF),x=236-p[0]-p[3];return{q:`{1,0,n} + {235,92,U} → {${p[0]},${p[1]},${p[2]}} + {${p[3]},${p[4]},${p[5]}} + x{1,0,n}. Tìm x.`,c:mk4('x = '+x,shf([1,2,3,4,5]).filter(v=>v!==x).map(v=>'x = '+v),()=>''),e:`x = 236 − ${p[0]} − ${p[3]} = ${x}.`,g:'bao-toan'};},
+()=>{const L=shf(['2H','4He','7Li','9Be','14N','56Fe','197Au','235U']).slice(0,4).map(k=>EL[k]).sort((a,b)=>b[3]/b[0]-a[3]/a[0]);return{q:'Hạt nhân nào bền vững nhất?',c:L.map(q=>`${KH(q)}: E<sub>lk</sub> = ${mev(q[3])}`),e:`Chia E<sub>lk</sub> cho A: ${KH(L[0])} được khoảng ${fmt(L[0][3]/L[0][0],2)} MeV/nucleon, lớn nhất.`,g:'do-ben'};},
+()=>{const d=rn([.01,.02,.1,.2,.5]),up=Math.random()<.5,v=d*931.5,f=(s,t)=>s+' '+fmt(t,2)+' MeV',a=up?'thu':'toả',b=up?'toả':'thu';return{q:`Tổng khối lượng nghỉ sau phản ứng ${up?'lớn':'nhỏ'} hơn trước ${fmt(d,2)} amu. Phản ứng này`,c:mk4(f(a,v),[f(b,v),f(a,v/10),f(b,v/10)],i=>f(a,v+i)),e:`${fmt(d,2)}·931,5 = ${fmt(v,2)} MeV; khối lượng nghỉ ${up?'tăng nên phải thu':'giảm nên toả'} năng lượng.`,g:'toa-thu'};}],
+[()=>{const R=rn([[['2H','3H'],['4He'],'{2,1,H} + {3,1,H} → {4,2,He} + {1,0,n}'],[['7Li'],['4He','4He'],'{1,1,H} + {7,3,Li} → 2{4,2,He}'],[['4He','14N'],['17O'],'{4,2,He} + {14,7,N} → {17,8,O} + {1,1,H}'],[['4He','9Be'],['12C'],'{4,2,He} + {9,4,Be} → {12,6,C} + {1,0,n}'],[['210Po'],['206Pb','4He'],'{210,84,Po} → {206,82,Pb} + {4,2,He}']]),E=a=>a.reduce((t,k)=>t+EL[k][3],0),w=E(R[1])-E(R[0]),f=v=>(v>0?'toả ':'thu ')+mev(Math.abs(v)),ks=[...new Set([...R[0],...R[1]])];return{q:`${R[2]}. E<sub>lk</sub>: ${ks.map(k=>KH(EL[k])+' '+fmt(EL[k][3])).join('; ')} MeV. Phản ứng`,c:mk4(f(w),[f(-w),f(E(R[1])+E(R[0])),f(w*2)],i=>f(w+(w>0?i:-i)*3)),e:`Sau trừ trước: ${fmt(E(R[1]))} − ${fmt(E(R[0]))} = ${w<0?'−':''}${mev(Math.abs(w))}.`,g:'toa-thu'};},
+()=>{const q=rn([[2,1,'H',2.01355],[4,2,'He',4.0015],[7,3,'Li',7.01435],[12,6,'C',11.99671]]),s=q[1]*1.00728+(q[0]-q[1])*1.00866,d=s-q[3],v=d*931.5;return{q:`${KH(q)} có khối lượng ${fmt(q[3],5)} amu, tổng khối lượng các nucleon riêng rẽ là ${fmt(s,5)} amu. Năng lượng liên kết?`,c:mk4(mev(v),[mev(v/q[0]),mev(v*2),mev(v/2)],i=>mev(v+i*3)),e:`Δm = ${fmt(d,5)} amu; nhân 931,5 được ${mev(v)}.`,g:'do-hut-khoi'};},
+()=>{const m=rn([1,2,5,10]),v=m*.082,f=t=>fmt(t,2)+'·10^(12) J';return{q:`Mỗi phân hạch {235,92,U} toả 200 MeV. ${m} g {235,92,U} phân hạch hết toả khoảng (N<sub>A</sub> = 6,02·10^(23) mol^(−1))`,c:mk4(f(v),[f(v*10),f(v/2),f(v*2.35)],i=>f(v*(i+2))),e:`N = ${m}/235·6,02·10^(23) hạt nhân, mỗi hạt nhân toả 200·1,6·10^(−13) J.`,g:'bai-mau'};}]];
+{const gx=$('#gx'),NM=['Đội Alpha','Đội Bêta','Đội Gamma','Đội Neutron'],LV=['Dễ','Vừa','Khó'];let AC,fx=[],cv=null;
+const beep=(f,d=.13)=>{if(G?.mute)return;try{AC??=new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.13;g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch{}};
+const init=()=>G={on:0,np:1,tm:45,mute:G?.mute||false};
+const opt=(v,cur,k,t)=>`<button class="b o" data-${k}="${v}" aria-pressed="${v===cur}">${t}</button>`;
+window.HNgame=()=>G;
+const sco=i=>G.own.filter(v=>v===i).length*200,free=()=>G.own.filter(v=>v===-1).length;
+const teams=()=>`<div class="tm">${G.T.map((t,i)=>`<div class="${G.on===1&&i===G.k?'on':''}"><span class="o${i}"></span>${t.n}<b>${fmt(sco(i),0)} MeV</b></div>`).join('')}</div>`;
+const board=()=>`<div class="uv">${G.own.map((v,i)=>`<button data-c="${i}" class="${v>=0?'o'+v:v===-2?'x':''} ${G.fresh.includes(i)?'nw2':''} ${i===G.cell&&G.pick===null?'se':''}" ${v!==-1||G.q||G.on===2?'disabled':''} aria-label="Hạt nhân ${i+1}${v>=0?', của '+G.T[v].n:v===-2?', đã mất':''}">${v===-2?'✕':v>=0?'200':'U'}</button>`).join('')}<canvas id="gc" aria-hidden="true"></canvas></div>`;
+const draw=()=>{cv=null;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';
+ if(!G.on){gx.innerHTML=`<div class="two eq"><div><p style="font-size:1.15em">Bàn có 24 hạt nhân uranium. Chọn một hạt nhân và trả lời câu hỏi để làm nó <b>phân hạch</b>, thu 200 MeV.</p><ul><li>Neutron bay ra kích nổ thêm các hạt nhân còn nguyên ở bên cạnh: câu dễ 1 hạt nhân, câu vừa 2, câu khó 3.</li><li>Trả lời sai thì hạt nhân đó bị mất, không ai thu được năng lượng.</li><li>Hết hạt nhân thì hết trận. Ai thu nhiều MeV nhất sẽ thắng.</li></ul></div><div><h3>Ai chơi?</h3><div class="r" style="margin:0 0 .8em">${[1,2,3,4].map(n=>opt(n,G.np,'np',n===1?'Một mình':n+' đội')).join('')}</div><h3>Thời gian mỗi câu</h3><div class="r" style="margin:0 0 1.2em">${[30,45,90,0].map(n=>opt(n,G.tm,'tm',n?n+' giây':'Không giới hạn')).join('')}</div><button class="b" id="g0" style="font-size:1.2em;padding-inline:1.6em">Vào trận</button></div></div>`;return;}
+ if(G.on===2){const s=G.T.map((t,i)=>sco(i)),mx=Math.max(...s),w=G.T.filter((t,i)=>s[i]===mx),ms=[...new Set(G.miss)];
+  gx.innerHTML=`<div class="two eq"><div>${board()}</div><div><p class="big">${G.np===1?`${fmt(mx,0)}/4 800 MeV`:w.length>1?'Đồng hạng nhất: '+w.map(t=>t.n).join(', '):w[0].n+' thắng!'}</p>`+(G.np>1?teams():'')+`<p>Đúng ${G.ok}/${G.n} câu.${G.ok===G.n?' Không để mất hạt nhân nào!':''}</p>`+(ms.length?`<h3>Nên xem lại</h3><div class="r" style="margin:0 0 1em">${ms.map(g=>`<button class="b o" data-g="${g}">${S.find(s=>s.id===g).dataset.t}</button>`).join('')}</div>`:'')+`<div class="r"><button class="b" id="g0">Chơi lại</button><button class="b o" id="g1">Đổi cách chơi</button><button class="b o" data-g="luyen-tap">Sang phần luyện tập</button></div></div></div>`;return;}
+ const q=G.q,d=G.pick!==null;
+ gx.innerHTML=teams()+`<div class="two eq top"><div>${board()}</div><div id="gp">`+(!q?`<h3>${G.np>1?'Lượt của '+G.T[G.k].n:'Chọn mức câu hỏi'}</h3><div class="r" style="margin:0 0 .8em">${LV.map((t,i)=>opt(i,G.lv,'lv',`${t}: ${i+1} neutron`)).join('')}</div><p style="font-size:1.15em">Sau đó chạm vào một hạt nhân U. Nên chọn chỗ còn nhiều hạt nhân xung quanh.</p><p>Còn ${free()} hạt nhân.</p>`:`<div class="tb" ${G.tm?'':'hidden'}><i id="gt" style="width:${G.tm?G.left/G.tm*100:0}%"></i></div><p class="qt"><small style="color:var(--yel)">Câu ${LV[q.l].toLowerCase()}, ${q.l+1} neutron</small><br>${nu(q.q)}</p><div class="op">${q.o.map((j,i)=>`<button data-i="${i}" ${d?'disabled':''} class="${d?(j===0?'g':G.pick===i?'w':''):''}">${i+1}. ${nu(q.c[j].replace(/<(?!\/?su)/g,'&lt;'))}</button>`).join('')}</div>`+(d?`<div class="fb ${G.got?'g':'w'}" role="status"><b>${G.got?`Phân hạch ${G.got} hạt nhân, +${fmt(G.got*200,0)} MeV.`:G.pick<0?'Hết giờ, mất hạt nhân này.':'Chưa đúng, mất hạt nhân này.'}</b> ${nu(q.e)}</div><div class="r"><button class="b" id="gn">${free()?'Lượt tiếp theo':'Xem kết quả'}</button></div>`:''))+'</div></div>';cv=$('#gc');};
+const start=()=>{fx=[];G={...G,on:1,k:0,n:0,ok:0,lv:0,T:Array.from({length:G.np},(_,i)=>({n:G.np===1?'Năng lượng thu được':NM[i]})),own:Array(24).fill(-1),fresh:[],cell:-1,q:null,pick:null,bag:[[],[],[]],miss:[]};draw();};
+const ask=c=>{const l=G.lv;if(!G.bag[l].length)G.bag[l]=shf(MK[l].map((_,i)=>i));G.q={...MK[l][G.bag[l].pop()](),l,o:shf([0,1,2,3])};G.cell=c;G.pick=null;G.left=G.tm;G.fresh=[];beep(420,.08);draw();if(innerWidth<821)$('#gp').scrollIntoView({block:'start'});};
+const ans2=i=>{if(!G.q||G.pick!==null)return;const c=G.cell,ok=i>=0&&G.q.o[i]===0;G.pick=i;G.n++;G.got=0;G.fresh=[c];if(ok){G.ok++;G.own[c]=G.k;const nb=shf(G.own.map((v,j)=>j).filter(j=>G.own[j]===-1&&Math.abs(j%6-c%6)<2&&Math.abs((j/6|0)-(c/6|0))<2)).slice(0,G.q.l+1);nb.forEach(j=>{G.own[j]=G.k;G.fresh.push(j);});G.got=1+nb.length;G.fresh.forEach((j,n)=>setTimeout(()=>beep(500+n*150,.2),n*110));fx=nb.map(j=>({a:c,b:j,t:0}));}else{G.own[c]=-2;G.miss.push(G.q.g);beep(160,.35);}draw();const n=$('#gn');n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});};
+gx.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;if(D.np){G.np=+D.np;draw();}else if(D.tm){G.tm=+D.tm;draw();}else if(D.lv){G.lv=+D.lv;draw();}else if(D.g)go(S.findIndex(s=>s.id===D.g));else if(D.c)ask(+D.c);else if(D.i)ans2(+D.i);else if(b.id==='g0')start();else if(b.id==='g1'){init();draw();}else if(b.id==='gn'){G.q=null;G.pick=null;G.cell=-1;G.fresh=[];if(!free())G.on=2;else G.k=(G.k+1)%G.np;draw();gx.closest('.s').scrollTop=0;}};
+$('#gs').onclick=()=>{G.mute=!G.mute;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';};
+addEventListener('keydown',e=>{if(cur===GI&&G.on===1&&/^[1-4]$/.test(e.key)&&!/INPUT|SELECT/.test(e.target.tagName))ans2(e.key-1);});
+TICK[GI]=dt=>{if(!cv)return;if(G.q&&G.tm&&G.pick===null){G.left=Math.max(0,G.left-dt);$('#gt').style.width=G.left/G.tm*100+'%';if(!G.left)return ans2(-1);}
+ const k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight,x=cv.getContext('2d');if(cv.width!==Math.round(W*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k);}x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);const B=$$('.uv button',gx),P=i=>[B[i].offsetLeft+B[i].offsetWidth/2,B[i].offsetTop+B[i].offsetHeight/2];
+ for(const f of fx){f.t+=dt*1.5;const a=P(f.a),b=P(f.b),u=Math.min(1,f.t);x.globalAlpha=Math.max(0,Math.min(1,2-f.t));ln(x,[a,[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u]],'#fff',3);ball(x,a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u,W*.014+3,C.n);x.globalAlpha=1;}fx=fx.filter(f=>f.t<2);};
+window.HNset=g=>{if(g)G=g;else init();draw();};HNset();}
+/* ===== luyện tập ===== */
+const Q=[
+{l:'Nhận biết',q:'Phản ứng hạt nhân là quá trình',o:['nguyên tử nhường hoặc nhận electron','biến đổi hạt nhân này thành hạt nhân khác','phân tử tách ra thành các nguyên tử','nguyên tử hấp thụ rồi phát ra ánh sáng'],a:1,e:'Ba quá trình còn lại chỉ liên quan tới lớp vỏ electron.'},
+{l:'Nhận biết',q:'Để so sánh độ bền vững của hai hạt nhân, ta so sánh',o:['số khối','năng lượng liên kết','độ hụt khối','năng lượng liên kết riêng'],a:3,e:'Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền.'},
+{l:'Nhận biết',q:'Phản ứng nào là phản ứng nhiệt hạch?',o:['{2,1,H} + {3,1,H} → {4,2,He} + {1,0,n}','{210,84,Po} → {206,82,Pb} + {4,2,He}','{4,2,He} + {14,7,N} → {17,8,O} + {1,1,H}','{1,0,n} + {235,92,U} → {141,56,Ba} + {92,36,Kr} + 3{1,0,n}'],a:0,e:'Hai hạt nhân rất nhẹ tổng hợp thành hạt nhân nặng hơn.'},
+{l:'Thông hiểu',q:'Phát biểu nào <b>sai</b> về lực hạt nhân?',o:['Là lực hút rất mạnh','Có bán kính tác dụng cỡ 10^(−15) m','Chỉ tác dụng giữa các proton với nhau','Không phải là lực tĩnh điện'],a:2,e:'Lực hạt nhân tác dụng giữa mọi nucleon: p–p, p–n, n–n.'},
+{l:'Thông hiểu',q:'Cho phản ứng {1,1,H} + {9,4,Be} → {4,2,He} + X. Hạt nhân X là',o:['{7,3,Li}','{6,3,Li}','{6,2,He}','{5,3,Li}'],a:1,e:'A = 10 − 4 = 6; Z = 5 − 2 = 3.'},
+{l:'Thông hiểu',q:'{235,92,U} có năng lượng liên kết 1 784 MeV, {56,26,Fe} có năng lượng liên kết 492 MeV. Kết luận nào đúng?',o:['Uranium bền hơn vì có năng lượng liên kết lớn hơn','Hai hạt nhân bền như nhau','Không so sánh được vì khác số khối','Sắt bền hơn vì có năng lượng liên kết riêng lớn hơn'],a:3,e:'Uranium: 1 784 : 235 ≈ 7,6; sắt: 492 : 56 ≈ 8,8 MeV/nucleon.'},
+{l:'Thông hiểu',q:'Phản ứng phân hạch dây chuyền tự duy trì với công suất không đổi khi',o:['k = 1','k < 1','k > 1','k = 0'],a:0,e:'Mỗi phân hạch gây ra trung bình đúng một phân hạch mới.'},
+{l:'Vận dụng',q:'Hạt nhân {2,1,H} có khối lượng 2,01355 amu. Lấy m<sub>p</sub> = 1,00728 amu, m<sub>n</sub> = 1,00866 amu, 1 amu = 931,5 MeV/c<sup>2</sup>. Năng lượng liên kết của nó khoảng',o:['1,11 MeV','4,45 MeV','2,23 MeV','0,24 MeV'],a:2,e:'Δm = 2,01594 − 2,01355 = 0,00239 amu; 0,00239·931,5 ≈ 2,23 MeV.'},
+{l:'Vận dụng',q:'Tổng khối lượng nghỉ trước phản ứng lớn hơn sau phản ứng 0,0189 amu. Phản ứng này',o:['thu 17,6 MeV','toả 17,6 MeV','toả 1,76 MeV','thu 1,76 MeV'],a:1,e:'0,0189·931,5 ≈ 17,6 MeV; khối lượng nghỉ giảm nên toả năng lượng.'},
+{l:'Vận dụng',q:'Cho {1,0,n} + {235,92,U} → {95,39,Y} + {138,53,I} + x{1,0,n}. Giá trị của x là',o:['2','4','1','3'],a:3,e:'x = 236 − 95 − 138 = 3.'},
+{l:'Đúng sai',q:'Cho phản ứng {2,1,H} + {3,1,H} → {4,2,He} + {1,0,n}. Năng lượng liên kết của {2,1,H}, {3,1,H}, {4,2,He} lần lượt là 2,2; 8,5; 28,3 MeV.',d:[['Đây là phản ứng tổng hợp hạt nhân.',1,'Hai hạt nhân nhẹ hợp thành hạt nhân nặng hơn.'],['Phản ứng toả 17,6 MeV.',1,'28,3 − 2,2 − 8,5 = 17,6 MeV.'],['Tổng khối lượng nghỉ sau phản ứng lớn hơn trước phản ứng.',0,'Phản ứng toả năng lượng nên khối lượng nghỉ giảm.'],['Năng lượng liên kết riêng của {4,2,He} là 28,3 MeV/nucleon.',0,'Phải chia cho 4: khoảng 7,1 MeV/nucleon.']]},
+{l:'Đúng sai',q:'Trong lò phản ứng xảy ra {1,0,n} + {235,92,U} → {95,38,Sr} + {139,54,Xe} + x{1,0,n}, mỗi phân hạch toả 200 MeV.',d:[['Mỗi phản ứng giải phóng 2 neutron.',1,'x = 236 − 95 − 139 = 2.'],['Hai hạt nhân sản phẩm có năng lượng liên kết riêng lớn hơn {235,92,U}.',1,'Vì vậy phản ứng toả năng lượng.'],['Muốn lò chạy ổn định phải giữ k > 1.',0,'k > 1 thì công suất tăng mãi. Phải giữ k = 1.'],['1 g {235,92,U} phân hạch hết toả khoảng 8,2·10^(10) J.',1,'1/235·6,02·10^(23)·200·1,6·10^(−13) ≈ 8,2·10^(10) J.']]},
+{l:'Trả lời ngắn',q:'Cho phản ứng {4,2,He} + {27,13,Al} → X + {1,0,n}. Số khối của hạt nhân X là bao nhiêu?',v:30,t:.01,u:'',e:'4 + 27 − 1 = 30; Z = 15, đó là {30,15,P}.'},
+{l:'Trả lời ngắn',q:'Hạt nhân {56,26,Fe} có khối lượng 55,9207 amu. Lấy m<sub>p</sub> = 1,00728 amu, m<sub>n</sub> = 1,00866 amu, 1 amu = 931,5 MeV/c<sup>2</sup>. Năng lượng liên kết riêng là bao nhiêu MeV/nucleon, làm tròn đến một chữ số thập phân?',v:8.8,t:.03,u:'MeV/nucleon',e:'Δm ≈ 0,5284 amu; E<sub>lk</sub> ≈ 492 MeV; 492 : 56 ≈ 8,8.'},
+{l:'Trả lời ngắn',q:'Phản ứng {1,1,H} + {7,3,Li} → 2{4,2,He} toả bao nhiêu MeV? Năng lượng liên kết của {7,3,Li} và {4,2,He} là 39,2 MeV và 28,3 MeV.',v:17.4,t:.05,u:'MeV',e:'2·28,3 − 39,2 = 17,4 MeV. Proton tự do có năng lượng liên kết bằng 0.'},
+{l:'Trả lời ngắn',q:'Mỗi phân hạch {235,92,U} toả 200 MeV. 1 kg {235,92,U} phân hạch hết toả x·10^(13) J. Tìm x, làm tròn đến một chữ số thập phân. Lấy N<sub>A</sub> = 6,02·10^(23) mol^(−1), 1 MeV = 1,6·10^(−13) J.',v:8.2,t:.03,u:'',e:'N ≈ 2,56·10^(24) hạt nhân; N·200·1,6·10^(−13) ≈ 8,2·10^(13) J.'},
+{l:'Trả lời ngắn, vận dụng cao',q:'Tổng hợp một hạt nhân {4,2,He} từ {2,1,H} và {3,1,H} toả 17,6 MeV. Năng lượng toả ra khi tạo thành 1 g {4,2,He} bằng năng lượng khi đốt hết bao nhiêu tấn than loại 30 MJ/kg? Làm tròn đến phần nguyên. Lấy M = 4 g/mol, N<sub>A</sub> = 6,02·10^(23) mol^(−1), 1 MeV = 1,6·10^(−13) J.',v:14,t:.25,u:'tấn',e:'N = 1,505·10^(23) hạt nhân; W ≈ 4,24·10^(11) J; chia cho 3·10^(7) J/kg được khoảng 14 100 kg, tức 14 tấn.'}];
+let ans=Q.map(q=>q.d?[null,null,null,null]:null),qi=0;
+const okN=i=>{const q=Q[i],a=ans[i];if(q.o)return a===q.a?1:0;if(q.d)return a.filter((v,j)=>v!==null&&v===q.d[j][1]).length;return a!==null&&Math.abs(a-q.v)<=q.t?1:0;},mx=q=>q.d?4:1,done=i=>Q[i].d?ans[i].every(v=>v!==null):ans[i]!==null;
+const nav=()=>{$('#qn').innerHTML=Q.map((q,i)=>{const c=!done(i)?'':okN(i)===mx(q)?'g':okN(i)?'h':'w';return `<button class="${c}" aria-current="${i===qi}" data-i="${i}" aria-label="Câu ${i+1}${c==='g'?', đúng':c==='w'?', sai':c==='h'?', đúng một phần':''}">${i+1}</button>`;}).join('');$('#sc').textContent=`Đúng ${Q.reduce((t,q,i)=>t+okN(i),0)}/${Q.reduce((t,q)=>t+mx(q),0)} ý`;$('#qp').disabled=!qi;$('#qx').disabled=qi===Q.length-1;};
+const show=()=>{const q=Q[qi],a=ans[qi];let h=`<p class="qt"><b style="color:var(--p)">Câu ${qi+1}.</b> ${nu(q.q)} <small style="color:var(--plum2)">(${q.l})</small></p>`;
+ if(q.o)h+=`<div class="op c2">${q.o.map((t,j)=>`<button data-j="${j}" ${a!==null?'disabled':''} class="${a===null?'':j===q.a?'g':j===a?'w':''}">${'ABCD'[j]}. ${nu(t)}</button>`).join('')}</div>`+(a!==null?`<div class="fb" role="status">${a===q.a?'<b>Đúng.</b> ':'<b>Chưa đúng.</b> '}${nu(q.e)}</div>`:'');
+ else if(q.d)h+=q.d.map((t,j)=>`<div class="ds"><span>${'abcd'[j]}) ${nu(t[0])}</span><div class="op">${[1,0].map(v=>`<button data-r="${j}" data-v="${v}" ${a[j]!==null?'disabled':''} class="${a[j]===null?'':v===t[1]?'g':v===a[j]?'w':''}">${v?'Đúng':'Sai'}</button>`).join('')}</div>${a[j]!==null?`<small>${nu(t[2])}</small>`:''}</div>`).join('');
+ else h+=`<form class="r" id="sf"><label for="iv">Đáp số</label><input class="in" id="iv" inputmode="decimal" autocomplete="off" ${a!==null?`disabled value="${String(a).replace('.',',')}"`:''}><span>${q.u}</span><button class="b" ${a!==null?'disabled':''}>Kiểm tra</button></form>`+(a!==null?`<div class="fb ${okN(qi)?'g':'w'}" role="status"><b>${okN(qi)?'Đúng.':'Chưa đúng, đáp số '+String(q.v).replace('.',',')+'.'}</b> ${nu(q.e)}</div>`:'');
+ $('#qb').innerHTML=h;const f=$('#sf');if(f)f.onsubmit=e=>{e.preventDefault();const v=parseFloat($('#iv').value.replace(/\s/g,'').replace(',','.'));if(!isNaN(v)){ans[qi]=v;show();}};nav();};
+$('#qb').onclick=e=>{const b=e.target.closest('.op button');if(!b||b.disabled)return;if(b.dataset.r)ans[qi][b.dataset.r]=+b.dataset.v;else ans[qi]=+b.dataset.j;show();};
+$('#qn').onclick=e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.i;show();}};$('#qp').onclick=()=>{qi--;show();};$('#qx').onclick=()=>{qi++;show();};$('#rs').onclick=()=>{ans=Q.map(q=>q.d?[null,null,null,null]:null);qi=0;show();};show();
+/* ===== chạy ===== */
+let last=performance.now();const loop=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;TICK[cur]?.(dt);requestAnimationFrame(loop);};
+const hot=window.claude?.hot,boot=d=>{if(d?.ans?.length===Q.length){ans=d.ans;qi=d.qi|0;show();}if(d?.G)HNset(d.G);ui0();},ui0=()=>{if(location.hash)byHash();ui();requestAnimationFrame(loop);};
+hot?.snapshot?.(()=>({ans,qi,G}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
