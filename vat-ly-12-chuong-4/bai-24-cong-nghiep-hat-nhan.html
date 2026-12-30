@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài giảng Bài 24 Công nghiệp hạt nhân</title>
+<meta name="claude:search" content="Bài giảng điện tử Bài 24 Công nghiệp hạt nhân, Vật lí 12, dạng trình chiếu lật từng trang. Có mô phỏng vận hành nhà máy điện hạt nhân, so sánh uranium và than, chụp PET, chọn đồng vị, xạ trị nhiều hướng, đánh dấu phóng xạ, chiếu xạ thực phẩm, infographic che từ khoá, bài mẫu, trò chơi Thắp sáng thành phố cho 1 đến 4 đội và 17 câu tự chấm. Nền tím mận, vàng.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--plum:#4b1147;--plum2:#6d2468;--pink:#f6e6f3;--yel:#ffd426;--ink:#26102a;--p:#d42a36;--n:#2766ba;--line:#dcc3d8;--ok:#0d7350;--no:#b8261b}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--plum);color:var(--ink);font:500 clamp(16px,min(1.45vw,2.55vh),30px)/1.45 'Be Vietnam Pro',Arial,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+main{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:#fff;display:flex}
+.s>div{margin:auto;width:100%;max-width:min(1700px,170vh);padding:clamp(18px,3.2vh,44px) max(16px,3.4vw)}
+.s.d{background:var(--plum);color:#fff}.s.k{background:var(--pink)}.s.y{background:var(--yel)}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,84px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,min(2.9vw,5.2vh),58px);line-height:1.12;font-weight:700;margin-bottom:.45em;color:var(--plum)}.d h2{color:#fff}
+h3{font-size:1.2em;line-height:1.25;color:var(--plum);margin-bottom:.3em}.d h3{color:var(--yel)}
+p{margin:0 0 .6em;text-wrap:pretty}ul{margin:0;padding-left:1.15em}li{margin-bottom:.35em}
+sup,sub{font-size:.68em;line-height:0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}.two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,32px)}
+.st{background:#2c0929;border-radius:14px;overflow:hidden}.st canvas{display:block;width:100%;touch-action:pan-x pan-y}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}.d :focus-visible,footer :focus-visible{outline-color:#fff}
+.b{min-height:46px;padding:.4em 1em;border:0;border-radius:10px;background:var(--plum);color:#fff;font-weight:700}.b:hover{background:var(--plum2)}
+.d .b,.b.y{background:var(--yel);color:var(--ink)}.d .b:hover,.b.y:hover{background:#ffe373}
+.b.o{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}.d .b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #c79fc2}
+.b[aria-pressed=true]{background:var(--p);color:#fff;box-shadow:none}.d .b[aria-pressed=true]{background:#fff;color:var(--plum);box-shadow:none}
+.b:disabled{opacity:.45;cursor:default}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:.7em}
+input[type=range]{accent-color:var(--p);height:44px;flex:1 1 180px;width:100%}.d input[type=range]{accent-color:var(--yel)}
+.n{white-space:nowrap}.az{display:inline-block;vertical-align:middle;font-size:.62em;line-height:1.08;text-align:right;margin-right:1px}.az i{display:block;font-style:normal}
+.P{color:var(--p)}.N{color:var(--n)}.nw{white-space:nowrap}
+.big{font:800 2.1em/1.15 Lexend,Arial,sans-serif;color:var(--plum);display:block}.d .big{color:var(--yel)}
+.f{font:700 1.5em/1.35 Lexend,Arial,sans-serif;color:var(--plum);background:var(--pink);border-radius:12px;padding:.4em .7em;margin:0 0 .5em}
+.k .f{background:#fff}
+table{border-collapse:collapse;width:100%}td,th{border-top:2px solid var(--line);padding:.4em .6em .4em 0;text-align:left}tr:first-child>*{border-top:0}
+small{font-size:max(14px,.78em)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.7em}.num b{display:block;font:800 1.7em/1.1 Lexend,Arial,sans-serif}.num span{font-size:max(14px,.85em)}
+/* bìa */
+.cov{position:relative}.cov>canvas{position:absolute;inset:0;width:100%;height:100%}.cov>div{position:relative;margin:auto auto 0;pointer-events:none}.cov .b{pointer-events:auto}
+.cov p{max-width:34em;font-size:1.12em}
+/* mở từng phần */
+.rv{border:0;border-radius:14px;background:var(--pink);padding:1em 1.1em;text-align:left;display:flex;flex-direction:column;gap:.5em;font-weight:500}
+.k .rv{background:#fff}.rv strong{font:700 1.2em/1.25 Lexend,Arial,sans-serif;color:var(--plum)}
+.rv .a{visibility:hidden}.rv.on .a{visibility:visible}.rv .t{font-weight:700;color:var(--p)}.rv.on .t{display:none}.rv svg{width:100%;display:block}
+.op{display:grid;gap:10px;margin-top:.6em}.op button{min-height:50px;text-align:left;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:.55em .9em;font-weight:600}
+.op button:hover:not(:disabled){border-color:var(--plum)}.op button:disabled{cursor:default}.op .g{background:var(--ok);border-color:var(--ok);color:#fff}.op .w{background:var(--no);border-color:var(--no);color:#fff}
+.fb{margin-top:.7em;padding:.6em .9em;border-radius:12px;background:var(--pink)}.fb:empty{display:none}.fb.g{background:var(--ok);color:#fff}.fb.w{background:var(--no);color:#fff}.k .fb:not(.g,.w){background:#fff}
+/* thanh khối lượng */
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:.2em .8em;align-items:center;margin-bottom:.8em}.bar>i{display:block;height:2em;border-radius:6px;min-width:2px}.bar span{grid-column:2;font-size:.9em}
+.cnt label{white-space:nowrap}.cnt{display:grid;grid-template-columns:5.8em 48px minmax(0,1fr) 48px 2.4em;gap:8px;align-items:center;font-weight:700}.cnt button{height:48px;border:0;border-radius:10px;font-size:1.4em;background:var(--yel);color:var(--ink);font-weight:700}.cnt output{font:800 1.5em Lexend,Arial,sans-serif;text-align:right}
+.sym{font:800 clamp(64px,7vw,130px)/1 Lexend,Arial,sans-serif}.sym .az{font-size:.44em;line-height:1.15}
+.iso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.iso div{background:#fff;border-radius:14px;padding:.8em;text-align:center}.iso svg{height:clamp(110px,22vh,260px);max-width:100%}
+/* infographic */
+.ig{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink)}
+.ig header{background:var(--plum);color:#fff;padding:1em 1.4em .4em}.ig header h2{color:#fff;margin:0 0 .2em}.ig header p{margin:0}.ig svg text{font:700 19px 'Be Vietnam Pro',Arial,sans-serif}
+.ig .ob{background:var(--plum2);color:#fff;padding:.8em 1.4em}.ig .ob b.h{color:var(--yel);display:block}
+.ig .bd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1em 2em;padding:1.1em 1.4em}
+.ig .wr{background:var(--yel);padding:.9em 1.4em}.ig .wr ul{columns:2;column-gap:2.4em}.ig .wr li{break-inside:avoid}.ig p{margin-bottom:.35em}
+.ig .f{font-size:1.25em}.ig .sym{font-size:4.6em}
+u{text-decoration:none}.hide u{background:#26102a;color:transparent!important;border-radius:5px;cursor:pointer}.hide u *{color:transparent!important}.hide u.on,.hide u.on *{background:none;color:inherit!important}
+/* bài mẫu, luyện tập */
+ol.sp{list-style:none;margin:0;padding:0}ol.sp li{background:#fff;border-radius:12px;padding:.6em 1em;margin-bottom:.5em}ol.sp b{color:var(--p)}
+.qn{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8em}.qn button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700}.qn button[aria-current=true]{border-color:var(--plum);box-shadow:0 0 0 2px var(--plum)}.qn .g{background:var(--ok);color:#fff}.qn .w{background:var(--no);color:#fff}.qn .h{background:var(--yel)}
+.qt{font-size:1.2em;font-weight:600;line-height:1.4}.op.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5em 1em;align-items:center;border-top:2px solid var(--line);padding:.5em 0}.ds .op{grid-template-columns:repeat(2,84px);margin:0}.ds .op button{text-align:center;padding:0}.ds small{grid-column:1/-1;font-size:.9em}
+.in{width:150px;min-height:48px;border:2px solid var(--plum);border-radius:10px;background:#fff;padding:4px 12px;font-weight:700;font-size:1.15em}
+/* trò chơi */
+.tm{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:.6em}.tm div{flex:1 1 110px;background:var(--plum2);border-radius:12px;padding:.35em .8em;border:3px solid transparent}.tm .on{border-color:var(--yel)}.tm b{display:block;font:800 1.5em/1.1 Lexend,Arial,sans-serif}
+.tb{height:10px;border-radius:9px;background:var(--plum2);overflow:hidden;margin-bottom:.6em}.tb i{display:block;height:100%;background:var(--yel)}
+.ar{position:relative;background:#2c0929;border-radius:14px;overflow:hidden;min-height:clamp(250px,42vh,520px);display:grid;padding:14px}.ar canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tg{width:58%;margin-left:auto;display:grid;gap:10px;grid-auto-rows:1fr}.tg button{border:3px solid #c79fc2;border-radius:999px;background:var(--plum);color:#fff;font-weight:700;padding:.3em 1.2em;min-height:50px;text-align:left}.tg button:hover:not(:disabled){background:var(--plum2);border-color:var(--yel)}.tg button:disabled{cursor:default}.tg .g{background:var(--ok);border-color:#8dffc0}.tg .w{background:var(--no);border-color:#ff9c9c}
+.d .fb:not(.g,.w){background:var(--plum2)}@media(max-width:820px){.tg{width:70%}.tg button{border-radius:16px;padding:.3em .8em}}
+/* thanh điều khiển */
+#nt{background:var(--yel);padding:10px max(16px,3.4vw);max-height:34vh;overflow:auto}#nt p{margin:0}
+footer{background:#2c0929;color:#fff;display:flex;gap:8px;padding:7px 12px;align-items:center;font-size:16px;border-top:4px solid var(--plum2)}
+footer button,footer select{min-height:44px;border:0;border-radius:10px;background:var(--plum2);color:#fff;font-weight:600;padding:0 14px}footer select{flex:1 1 60px;max-width:460px}#nx{background:var(--yel);color:var(--ink)}#pg{margin-right:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:inherit;font-weight:700}
+@media(max-width:820px){.s>div{margin-block:0}.cov>div{margin-top:auto}.two,.two.eq,.three,.ig .bd,.op.c2{grid-template-columns:minmax(0,1fr)}.ig .wr ul{columns:1}#fs{display:none}.iso{gap:8px}.iso div{padding:.5em .2em;font-size:14px}.iso svg{height:90px}.num b{font-size:1.4em}.rv .a{visibility:visible}.rv .t{display:none}.cnt{grid-template-columns:5.5em 44px minmax(0,1fr) 44px 2em}}
+@media(max-width:480px){#nb{font-size:0;padding:0 12px}#nb::after{content:"Gợi ý";font-size:15px}#pg{display:none}footer button{padding:0 11px}}
+.bx{background:var(--pink);border-radius:14px;padding:.8em 1.1em;margin-bottom:.8em}.bx p{margin-bottom:.3em}
+.pt{font-weight:700;font-size:1.2em}.pt .n{margin-inline:.1em}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3em .9em;align-items:center;border-top:2px solid var(--line);padding:.4em 0}.cl:first-child{border-top:0}.cl .r{margin:0;gap:6px;flex-wrap:nowrap}.cl button{min-height:44px;padding:0 .7em;border:2px solid var(--line);border-radius:10px;background:#fff;font-weight:600;font-size:max(14px,.86em)}.cl .g{background:var(--ok);border-color:var(--ok);color:#fff}.cl .w{background:var(--no);border-color:var(--no);color:#fff}
+.lv{display:grid;white-space:nowrap;grid-template-columns:4.3em minmax(0,1fr) 3.4em;gap:.3em .7em;align-items:center;margin-bottom:.5em;font-weight:700}.lv i{display:block;height:1.7em;border-radius:6px;transition:width .3s}.lv output{text-align:right}
+.uv{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,.8vw,14px);background:#2c0929;border-radius:14px;padding:clamp(8px,1vw,18px);max-width:88vh;margin-inline:auto}.uv canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.uv button{aspect-ratio:1;border:0;border-radius:50%;padding:0;font-weight:700;background:radial-gradient(circle at 34% 30%,#c79fc2,#8f5b8a 60%);color:#fff}.uv button:hover:not(:disabled){box-shadow:0 0 0 4px var(--yel)}.uv button:disabled{cursor:default}.uv .se{box-shadow:0 0 0 4px var(--yel)}.uv .x{background:#40203c;color:#8f6b8a}
+.o0{background:#ffd426!important;color:#26102a!important}.o1{background:#6fb0ff!important;color:#26102a!important}.o2{background:#ff9a8c!important;color:#26102a!important}.o3{background:#8dffc0!important;color:#26102a!important}.tm .on{box-shadow:inset 0 0 0 2px var(--yel)}.tm span{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.4em}
+@keyframes pop{from{transform:scale(.4)}}.uv .nw2{animation:pop .5s}@media(prefers-reduced-motion:reduce){.uv .nw2{animation:none}}
+#gx .op{gap:8px}#gx .op button:not(.g,.w){color:var(--ink)}
+.tm b{white-space:nowrap}@media(max-width:820px){.tm b{font-size:1em}.cl{grid-template-columns:minmax(0,1fr)}}
+.ge{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin:.7em 0;text-align:center}.ge span{background:var(--plum2);border-radius:8px;padding:.3em 0;font-weight:700;min-height:2em}
+.sp2{display:flex;height:4em;border-radius:12px;overflow:hidden}.sp2 i{display:block;height:100%}#l1{background:var(--p)}#l2{background:var(--line)}
+.hb{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:.1em .8em;align-items:center;width:100%;border:2px solid transparent;border-radius:12px;background:none;text-align:left;padding:.35em .5em;font-weight:600}.hb:hover{background:#fff}.hb[aria-pressed=true]{background:#fff;border-color:var(--plum)}.hb i{display:block;height:1.5em;border-radius:6px;background:var(--p)}.hb small{display:block;font-weight:500}.hb .n i{all:unset;display:block}
+.s.y .cl{border-color:#26102a55}
+.smp{background:#2c0929;border-radius:14px;overflow:hidden;max-width:58vh;margin-inline:auto}.smp canvas{display:block;width:100%;aspect-ratio:1.12}
+.tm b{white-space:nowrap}#gx .op{gap:8px}#gx .op button:not(.g,.w){color:var(--ink)}#gx .op .w{text-decoration:line-through}
+@media(max-width:820px){#gx .smp canvas{aspect-ratio:2.3}.smp{max-width:none}#gx .two{gap:10px}.tm b{font-size:1em}.sp2{height:3em}.two[style]{grid-template-columns:minmax(0,1fr)!important}#bien{max-height:22vh!important}}
+.od{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.od button{min-height:4.4em;border:2px solid var(--line);border-radius:12px;background:#fff;font-weight:700;padding:.4em .5em}.od .g{background:var(--ok);border-color:var(--ok);color:#fff}.od .w{border-color:var(--no);color:var(--no)}.od b{display:block;font:800 1.2em Lexend,Arial,sans-serif;min-height:1.3em}
+.num .bx{margin:0}.toa{display:flex;flex-wrap:wrap;gap:3px;margin-top:.3em}.toa i{width:12px;height:8px;border-radius:2px;background:var(--ink)}
+.en{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;margin:.9em 0 .7em}.en>div{position:relative;background:var(--plum2);border-radius:12px;padding:.5em .4em;text-align:center;font-weight:700}.en>div+div::before{content:"";position:absolute;left:-19px;top:50%;margin-top:-9px;border:9px solid transparent;border-left:12px solid var(--yel);border-right:0}.en svg{display:block;width:3.4em;height:3em;margin:0 auto .2em}
+.gv{background:#2c0929;border-radius:14px;overflow:hidden;margin-bottom:.8em}.gv canvas{display:block;width:100%;height:clamp(120px,27vh,300px)}
+#mb td b,#xh{font-size:1.15em}#mc{grid-template-columns:repeat(3,minmax(0,1fr))}#mc button{text-align:center;padding-inline:.3em}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.lv button{border:0;border-radius:14px;background:var(--plum2);color:#fff;padding:.8em 1em;text-align:left;font-weight:500}.lv button:hover{background:#7f3479}.lv b{display:block;font:800 1.25em Lexend,Arial,sans-serif;color:var(--yel)}
+#gx .op.c2 button{min-height:54px}
+@media(max-width:820px){.od{grid-template-columns:minmax(0,1fr)}.od button{min-height:48px;display:flex;gap:.6em;align-items:center;text-align:left}.od b{min-width:1.2em}.en{grid-template-columns:minmax(0,1fr);gap:20px}.en>div{display:flex;align-items:center;gap:.8em;text-align:left;padding:.2em .8em}.en svg{margin:0;width:2.6em;height:2.4em}.en>div+div::before{left:50%;top:-15px;margin:0 0 0 -9px;border:9px solid transparent;border-top:11px solid var(--yel);border-bottom:0}.lv{grid-template-columns:minmax(0,1fr)}.lv button{padding:.5em .9em}.toa i{width:8px;height:6px}}
+</style></head><body>
+<main id="m" tabindex="-1">
+
+<section class="s d cov" id="mo-dau" data-t="Mở đầu"><canvas id="c0" aria-hidden="true"></canvas><div>
+<p><b>Team Vật lí cô Chang Chang</b><br>Vật lí 12, Chương IV Vật lí hạt nhân</p>
+<h1>Bài 24. Công nghiệp hạt nhân</h1>
+<p style="margin-top:.7em">Cùng là hạt nhân, có nơi dùng để thắp sáng thành phố, có nơi dùng để tìm khối u, có nơi dùng để giữ trái cây tươi lâu.</p>
+<div class="r"><button class="b" data-go="vien-nhien-lieu">Vào bài học</button><button class="b o" data-go="infographic">Infographic tóm tắt</button><button class="b o" data-go="tro-choi">Trò chơi</button><button class="b o" data-go="luyen-tap">Luyện tập</button></div></div></section>
+
+<section class="s d" id="vien-nhien-lieu" data-t="Khởi động: viên nhiên liệu tí hon"><div>
+<h2>Một viên uranium nhỏ như đầu ngón tay thay được bao nhiêu than?</h2>
+<div class="two"><div class="st"><canvas id="c1" aria-label="Viên nhiên liệu uranium đặt cạnh đống than đá"></canvas></div><div>
+<p>Viên nhiên liệu trong lò phản ứng nặng khoảng 7 g, chỉ vài phần trăm uranium trong đó là {235,92,U}.</p>
+<p>Em đoán xem, muốn có cùng nhiệt lượng thì phải đốt:</p>
+<div class="op" id="pre"><button data-v="0">khoảng 1 kg than</button><button data-v="1">khoảng 50 kg than</button><button data-v="2">gần 1 tấn than</button></div><div class="fb" role="status"></div></div></div></div></section>
+
+<section class="s d" id="nha-may" data-t="Vận hành nhà máy điện hạt nhân"><div>
+<h2>Em là trưởng ca: hãy đưa lò tới 1 000 MW điện</h2>
+<div class="two"><div class="st"><canvas id="c2" aria-label="Sơ đồ nhà máy điện hạt nhân: lò phản ứng, lò sinh hơi, tua bin, máy phát điện, bình ngưng"></canvas></div><div>
+<label for="rd">Rút thanh điều khiển ra khỏi lò: <b id="ro"></b></label><input type="range" id="rd" min="0" max="100" value="0">
+<div class="r" style="margin-top:0"><button class="b o" id="pu" aria-pressed="true">Bơm nước đang chạy</button><button class="b o" id="sm">Dừng khẩn cấp</button></div>
+<table style="margin-top:.5em"><tr><th>Công suất nhiệt</th><td><b id="qa"></b></td></tr><tr><th>Nhiệt độ lò</th><td><b id="qb1"></b></td></tr><tr><th>Công suất điện</th><td><b id="qc" style="color:var(--yel)"></b></td></tr></table>
+<p id="qs" role="status" style="margin-top:.6em;min-height:4.6em"></p></div></div></div></section>
+
+<section class="s k" id="cau-tao" data-t="Cấu tạo và chuỗi năng lượng"><div>
+<h2>Từ hạt nhân tới ổ điện: chạm theo đúng thứ tự</h2>
+<div class="od" id="od"></div><div class="fb" id="of" role="status"></div>
+<div class="two eq top" style="margin-top:1em"><div><h3>Bộ phận nào làm việc này?</h3><div id="so1"></div></div><div>
+<p><b>Lò phản ứng</b> là bộ phận chính, nơi xảy ra phản ứng phân hạch dây chuyền có điều khiển.</p>
+<p>Phần sau của nhà máy giống nhà máy nhiệt điện: hơi nước quay tua bin, tua bin kéo máy phát điện.</p>
+<div class="f" style="font-size:1.25em">P<sub>điện</sub> = H·P<sub>nhiệt</sub></div>
+<p>Hiệu suất H chỉ khoảng 33% đến 37%. Phần nhiệt còn lại thải ra nước làm mát, nên nhà máy thường ở gần sông, hồ, biển.</p></div></div></div></section>
+
+<section class="s" id="nhien-lieu" data-t="Uranium và than: so sánh một năm"><div>
+<h2>Chạy một năm thì hết bao nhiêu nhiên liệu?</h2>
+<div class="two eq"><div><label for="fp">Công suất phát điện: <b id="fo" class="P" style="font-size:1.3em"></b></label><input type="range" id="fp" min="200" max="2000" step="100" value="1000">
+<div class="num" style="grid-template-columns:repeat(2,minmax(0,1fr))"><span class="bx"><b class="P" id="f1"></b>{235,92,U} phân hạch</span><span class="bx"><b id="f2"></b>than đá</span></div>
+<p style="margin-top:.6em"><b>Toa tàu chở than, mỗi toa 60 tấn:</b> <span id="f3"></span></p><div class="toa" id="f4" aria-hidden="true"></div></div>
+<div><p>Cách tính với hiệu suất 36%:</p><ul><li>Điện năng: E = P·t, với t = 3,15·10<sup>7</sup> s.</li><li>Nhiệt lượng cần có: Q = E : H.</li><li>1 kg {235,92,U} toả 8,2·10<sup>13</sup> J.</li><li>1 kg than toả 3·10<sup>7</sup> J.</li></ul><div class="f" style="font-size:1.25em">m = P·t : (H·q)</div><p>q là nhiệt lượng do 1 kg nhiên liệu toả ra. Cùng một nhiệt lượng, khối lượng than lớn gấp khoảng <b>2,7 triệu lần</b> khối lượng {235,92,U}.</p></div></div></div></section>
+
+<section class="s k" id="uu-nhuoc" data-t="Điện hạt nhân: được gì, lo gì?"><div>
+<h2>Có nên xây nhà máy điện hạt nhân?</h2><div class="two eq top"><div id="so2"></div><div>
+<h3>Tranh luận 5 phút</h3><p>Nửa lớp ủng hộ, nửa lớp phản đối. Mỗi bên nêu ba lí do, sau đó <b>đổi vai</b>.</p>
+<ul><li>Lấy gì thay thế khi trời không nắng, không có gió?</li><li>Chất thải phóng xạ cất ở đâu, ai trông giữ hàng nghìn năm?</li><li>Bài học an toàn nào rút ra từ Chernobyl (1986) và Fukushima (2011)?</li></ul>
+<div class="r" id="vt"><button class="b o" aria-pressed="false">Ủng hộ <span>0</span></button><button class="b o" aria-pressed="false">Phản đối <span>0</span></button><button class="b o" aria-pressed="false">Còn phân vân <span>0</span></button></div><p style="margin-top:.5em"><small>Mỗi lần chạm cộng một phiếu. Đếm trước và sau tranh luận để xem ai đổi ý.</small></p><button class="b o" id="vr">Đếm lại</button></div></div></div></section>
+
+<section class="s d" id="chan-doan" data-t="Y học: chụp PET tìm khối u"><div>
+<h2>Làm sao thấy khối u mà không cần mổ?</h2>
+<div class="two"><div class="st"><canvas id="c6" aria-label="Vòng đầu thu quanh cơ thể ghi các cặp tia gamma và dựng ảnh"></canvas></div><div>
+<ul><li>Tiêm <b>dược chất phóng xạ</b> chứa {18,9,F}. Khối u hấp thụ nhiều hơn mô lành.</li><li>{18,9,F} phát positron. Positron gặp electron thì cả hai biến mất, sinh ra <b>hai tia γ ngược chiều</b>.</li><li>Vòng đầu thu ghi từng cặp tia, máy tính dựng lại ảnh.</li></ul>
+<div class="r"><button class="b" id="pi">Tiêm dược chất</button><button class="b o" id="pr">Làm lại</button></div><p id="pt" role="status" style="margin-top:.7em;min-height:4.4em"></p></div></div></div></section>
+
+<section class="s d" id="chon-dong-vi" data-t="Chọn đồng vị nào để chẩn đoán?"><div>
+<h2>Vì sao bác sĩ chọn đồng vị “chóng tàn”?</h2>
+<div class="two"><div class="st"><canvas id="c7" aria-label="Độ phóng xạ còn lại của ba đồng vị theo thời gian"></canvas></div><div>
+<label for="mt">Sau khi tiêm: <b id="mo"></b></label><input type="range" id="mt" min="0" max="48" value="6"><table id="mb"></table>
+<p style="margin-top:.7em">Để chụp ảnh trong ngày, em chọn đồng vị có chu kì bán rã:</p><div class="op" id="mc"><button data-v="0">vài giây</button><button data-v="1">vài giờ</button><button data-v="2">vài tháng</button></div><div class="fb" role="status"></div></div></div></div></section>
+
+<section class="s d" id="xa-tri" data-t="Xạ trị: diệt khối u, giữ mô lành"><div>
+<h2>Chiếu từ nhiều hướng để làm gì?</h2>
+<div class="two"><div class="st"><canvas id="c8" aria-label="Các chùm tia chiếu vào khối u từ nhiều hướng"></canvas></div><div>
+<label for="xb">Số hướng chiếu: <b id="xo"></b></label><input type="range" id="xb" min="1" max="9" value="1">
+<table><tr><th>Khối u nhận</th><td><b style="color:var(--yel)">100%</b></td></tr><tr><th>Mô lành trên đường đi của một chùm</th><td><b id="xh"></b></td></tr></table>
+<p id="xx" style="margin-top:.7em;min-height:4.4em"></p>
+<p>Ngoài máy xạ trị, có thể đưa dược chất phóng xạ vào cơ thể: {131,53,I} tập trung ở tuyến giáp và diệt tế bào ung thư tại đó.</p><p><small>Mô hình đơn giản, bỏ qua sự yếu dần của tia trong cơ thể.</small></p></div></div></div></section>
+
+<section class="s d" id="danh-dau" data-t="Sinh học: đánh dấu và tạo giống"><div>
+<h2>Cây đưa phân bón đi đâu trước?</h2>
+<div class="two"><div class="st"><canvas id="c9" aria-label="Cây trồng hấp thụ phân bón có đánh dấu phóng xạ"></canvas></div><div>
+<p><b>Đánh dấu phóng xạ:</b> trộn một ít {32,15,P} vào phân lân. Cây dùng nó như phosphorus thường, còn máy đếm thì “nhìn thấy” nó nhờ tia β<sup>−</sup>.</p>
+<div class="r"><button class="b" id="pb">Bón phân đánh dấu</button></div><p id="pp" role="status" style="margin-top:.7em;min-height:4.4em"></p>
+<p><b>Tạo giống đột biến:</b> chiếu xạ hạt giống để gây đột biến gen, rồi chọn cây cho năng suất cao, kháng bệnh, chịu hạn mặn.</p></div></div></div></section>
+
+<section class="s d" id="thuc-pham" data-t="Chiếu xạ thực phẩm"><div>
+<h2>Hộp dâu nào mốc trước?</h2>
+<div class="two"><div class="st"><canvas id="c10" aria-label="Hai hộp dâu tây, một hộp đã chiếu xạ"></canvas></div><div>
+<label for="dn">Ngày thứ <b id="do"></b></label><input type="range" id="dn" min="0" max="12" value="0">
+<p><small>Hình minh hoạ, tốc độ hỏng thật phụ thuộc cách bảo quản.</small></p><p>Tia γ hoặc chùm electron diệt vi khuẩn, nấm mốc, côn trùng, kìm hãm nảy mầm. Nhờ đó trái cây xuất khẩu giữ được lâu hơn.</p>
+<p><b>Ăn thực phẩm chiếu xạ có bị nhiễm phóng xạ không?</b></p><div class="op" id="an"><button data-v="0">Có, vì nó đã bị tia γ chiếu vào</button><button data-v="1">Không, nếu chiếu xạ đúng quy định</button></div><div class="fb" role="status"></div></div></div></div></section>
+
+<section class="s k" id="tinh-chat" data-t="Ứng dụng dựa vào tính chất nào?"><div>
+<h2>Mỗi ứng dụng dựa vào tính chất nào của tia phóng xạ?</h2><div class="two eq top"><div id="so3"></div><div id="so4"></div></div></div></section>
+
+<section class="s k" id="infographic" data-t="Infographic tóm tắt"><div>
+<div class="r" style="margin:0 0 .7em"><button class="b" id="hd">Che từ khoá để tự nhớ</button><span id="ht" hidden>Chạm vào từng ô đen để mở.</span></div>
+<div class="ig" id="ig"><header><h2>Công nghiệp hạt nhân</h2><p>Dùng năng lượng hạt nhân để phát điện, dùng tia phóng xạ trong y học, sinh học và bảo quản thực phẩm.</p><div class="en" id="en"></div></header>
+<div class="ob three"><div><b class="h">Thanh nhiên liệu</b>chứa uranium, nơi xảy ra <u>phân hạch</u></div><div><b class="h">Chất làm chậm</b><u>giảm tốc</u> neutron để dễ gây phân hạch</div><div><b class="h">Thanh điều khiển</b><u>hấp thụ</u> bớt neutron, giữ <u>k = 1</u></div></div>
+<div class="bd"><div><h3>Công suất</h3><p>P<sub>điện</sub> = <u>H·P<sub>nhiệt</sub></u></p><p>m = <u>P·t : (H·q)</u></p></div>
+<div><h3>Ưu điểm</h3><p>Ít nhiên liệu, phát điện <u>ổn định</u><br>Không trực tiếp thải <u>CO<sub>2</sub></u></p></div>
+<div><h3>Thách thức</h3><p><u>Chất thải phóng xạ</u> tồn tại rất lâu<br>Sự cố gây hậu quả nặng, chi phí cao</p></div>
+<div><h3>Chẩn đoán</h3><p>Đưa <u>dược chất phóng xạ</u> vào cơ thể<br>Đầu thu ghi tia <u>γ</u>, dựng ảnh</p></div>
+<div><h3>Điều trị</h3><p>Tia phóng xạ <u>diệt tế bào ung thư</u><br>Chiếu <u>nhiều hướng</u> để giữ mô lành</p></div>
+<div><h3>Sinh học, thực phẩm</h3><p><u>Đánh dấu</u> phóng xạ, tạo giống <u>đột biến</u><br>Chiếu xạ <u>diệt khuẩn</u>, giữ tươi lâu</p></div></div>
+<div class="wr"><h3>Dễ nhầm</h3><ul><li>Cột trắng trên tháp làm mát là hơi nước, không phải khói phóng xạ.</li><li>Thanh điều khiển hấp thụ neutron, chất làm chậm chỉ giảm tốc neutron.</li><li>Đề cho công suất điện thì phải chia hiệu suất mới ra công suất nhiệt.</li><li>Tính năng lượng ra J thì thời gian phải đổi ra giây.</li><li>Lò phản ứng không nổ như bom nguyên tử vì nhiên liệu chứa rất ít {235,92,U}.</li><li>Thực phẩm chiếu xạ đúng quy định không trở thành nguồn phóng xạ.</li></ul></div></div></div></section>
+
+<section class="s k" id="bai-mau" data-t="Bài mẫu giải từng bước"><div>
+<h2>Bài mẫu: nghĩ trước, rồi mở từng bước</h2><div class="r" id="xt" style="margin:0 0 .8em"></div><p class="qt" id="xq"></p><ol class="sp" id="xs"></ol><button class="b" id="xn">Mở bước tiếp theo</button></div></section>
+
+<section class="s d" id="tro-choi" data-t="Trò chơi: Thắp sáng thành phố"><div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;margin-bottom:.5em"><h2 style="margin:0">Thắp sáng thành phố</h2><button class="b o" id="gs">Tắt tiếng</button></div><div id="gx"></div></div></section>
+
+<section class="s" id="luyen-tap" data-t="Luyện tập 17 câu"><div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between"><h2 style="margin-bottom:.3em">Luyện tập</h2><span><b id="sc"></b> &nbsp;<button class="b o" id="rs">Làm lại từ đầu</button></span></div>
+<div class="qn" id="qn"></div><div id="qb"></div><div class="r"><button class="b o" id="qp">Câu trước</button><button class="b" id="qx">Câu tiếp</button></div></div></section>
+
+<section class="s y" id="ve-nha" data-t="Vận dụng và về nhà"><div>
+<h2>Dự án nhỏ: hạt nhân ở quanh em</h2>
+<div class="two eq top"><div><p>Mỗi nhóm chọn một việc, làm poster hoặc video 2 phút:</p><ul><li>Tìm một bệnh viện có khoa y học hạt nhân: ở đó dùng đồng vị nào, để làm gì?</li><li>Lò phản ứng hạt nhân Đà Lạt được dùng vào việc gì? Nó khác nhà máy điện hạt nhân ở điểm nào?</li><li>Tìm biểu tượng Radura (thực phẩm chiếu xạ) trên một bao bì và giải thích ý nghĩa.</li><li>So sánh nguyên nhân của hai sự cố Chernobyl và Fukushima, rút ra bài học an toàn.</li></ul></div>
+<div><p><b>Về nhà</b></p><ul><li>Che từ khoá trên infographic và tự nhớ lại, rồi làm lại các câu luyện tập còn sai.</li><li>Chơi thêm ở <a href="https://claude.ai/artifact/DNkFzRYGWKyuMJ7UfdBVkv" target="_blank" rel="noopener">Sân chơi Hạt nhân</a>.</li></ul>
+<p style="margin-top:1em"><b>Chuẩn bị cho Bài 25:</b> ôn bốn công thức: bán kính hạt nhân, năng lượng liên kết, định luật phóng xạ, độ phóng xạ. Công thức nào em hay quên nhất?</p></div></div></div></section>
+</main>
+<div id="nt" hidden></div>
+<footer><button id="pv" aria-label="Trang trước">Trước</button><button id="nx">Tiếp</button><select id="sl" aria-label="Chọn trang"></select><span id="pg"></span><button id="nb" aria-pressed="false">Gợi ý giáo viên</button><button id="fs">Toàn màn hình</button></footer>
+<script>{
+"use strict";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const nu=s=>s.replace(/\{([^,{}]+),([^,{}]+),([^{}]+)\}/g,'<span class="n"><span class="az"><i>$1</i><i>$2</i></span>$3</span>').replace(/\^\(([^)]*)\)/g,'<sup>$1</sup>');
+const m=$('#m');$$('.s>div',m).forEach(d=>d.innerHTML=nu(d.innerHTML));
+const fmt=(v,d=1)=>{const[a,b]=v.toFixed(d).split('.');return a.replace(/\B(?=(\d{3})+$)/g,' ')+(b?','+b:'');};
+const sup=n=>String(n).replace(/[-\d]/g,c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const SY='n H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U'.split(' ');
+const C={p:'#f0525c',n:'#5b98ea',y:'#ffd426',w:'#fff',m:'#d9a9d3',bg:'#2c0929',mid:'#6d2468',a:'#ff9c9c'};
+/* ===== điều khiển trang ===== */
+const S=$$('.s'),TICK={};let cur=0;
+const NOTE=['Gợi ý chia 2 tiết: tiết 1 tới trang “Điện hạt nhân: được gì, lo gì?”, tiết 2 là phần còn lại. Luyện tập có thể giao về nhà. Chuyển trang bằng phím mũi tên hoặc bút trình chiếu.',
+'5 phút. Cho lớp giơ tay chọn trước khi bấm. Con số đã tính cả phần năng lượng chỉ lấy được từ uranium-235 trong viên nhiên liệu.',
+'10 phút. Gọi một em làm trưởng ca, cả lớp nhắc khi nào rút thêm, khi nào hạ xuống. Đạt 1 000 MW rồi thì cho tắt bơm để thấy vai trò của nước làm mát.',
+'8 phút. Cho học sinh nói thứ tự trước khi chạm. Nhấn mạnh sự khác nhau giữa làm chậm và hấp thụ neutron.',
+'6 phút. Cho học sinh tự tính với 1 000 MW ra vở rồi đối chiếu.',
+'12 phút. Bỏ phiếu trước, tranh luận có đổi vai, rồi bỏ phiếu lại. Giáo viên giữ vai trò trung lập.',
+'7 phút. Trước khi tiêm, hỏi: nếu dùng tia α thì đầu thu bên ngoài có ghi được không?',
+'6 phút. Kéo tới 24 giờ rồi hỏi: người bệnh nên được tiêm đồng vị nào để tối về nhà?',
+'6 phút. Dừng ở 1 hướng để học sinh thấy vấn đề, sau đó mới tăng dần.',
+'5 phút. Mức tín hiệu trong hình chỉ để minh hoạ. Có thể hỏi: vì sao không dùng phosphorus thường để theo dõi?',
+'6 phút. Kéo từng ngày. Phân biệt lại chiếu xạ và nhiễm bẩn phóng xạ đã học ở Bài 23.',
+'4 phút. Có thể dùng thẻ ba màu để cả lớp cùng giơ.',
+'5 phút. Bật chế độ che từ khoá, gọi lần lượt từng em mở một ô.',
+'8 phút. Cho học sinh làm nháp mỗi bài khoảng 2 phút trước khi mở bước đầu.',
+'12 phút. Mỗi đội 4 câu. Phím 1 đến 3 để chọn mức công suất, phím 1 đến 4 để chọn đáp án. Đội dẫn điểm nên cân nhắc giữ chuỗi đúng bằng câu dễ.',
+'Câu 1 đến 10 trắc nghiệm, câu 11 và 12 đúng sai, câu 13 đến 17 trả lời ngắn. Câu 17 dành cho học sinh khá giỏi. Kết quả mất khi tải lại trang.',
+'4 phút giao dự án theo nhóm. Có thể trình bày ở đầu Bài 25.'];
+$('#sl').innerHTML=S.map((s,i)=>`<option value="${i}">${i+1}. ${s.dataset.t}</option>`).join('');
+const ui=()=>{$('#sl').value=cur;$('#pg').textContent=`${cur+1} / ${S.length}`;$('#pv').disabled=!cur;$('#nx').disabled=cur===S.length-1;$('#nt').innerHTML=`<p>${NOTE[cur]}</p>`;try{history.replaceState(null,'','#'+S[cur].id);}catch{}};
+const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const f=q||calm||Math.abs(i-cur)>1;cur=i;m.scrollTo({left:i*m.clientWidth,behavior:f?'instant':'smooth'});ui();};
+let st;m.addEventListener('scroll',e=>{if(e.target!==m)return;clearTimeout(st);st=setTimeout(()=>{const i=Math.round(m.scrollLeft/m.clientWidth);if(i!==cur){cur=i;ui();}},140);});
+const roM=new ResizeObserver(()=>m.scrollTo({left:cur*m.clientWidth,behavior:'instant'}));roM.observe(m);
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#sl').onchange=e=>go(+e.target.value);
+$$('[data-go]').forEach(b=>b.onclick=()=>go(S.findIndex(s=>s.id===b.dataset.go)));
+$('#nb').onclick=()=>{const n=$('#nt');n.hidden=!n.hidden;$('#nb').setAttribute('aria-pressed',!n.hidden);};
+$('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen())?.catch?.(()=>{});};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d);}});
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)go(i,1);};addEventListener('hashchange',byHash);
+/* ===== hỗ trợ vẽ ===== */
+const mk=(id,w,h,vh)=>{const c=$(id),x=c.getContext('2d');c.style.aspectRatio=w+'/'+h;c.parentElement.style.cssText+=`;max-width:${(vh*w/h).toFixed(1)}vh;width:100%;margin-inline:auto`;x.fit=()=>{const cw=c.clientWidth,k=Math.min(2,devicePixelRatio||1),W=Math.round(cw*k);if(c.width!==W){c.width=W;c.height=Math.round(W*h/w);}x.setTransform(c.width/w,0,0,c.height/h,0,0);x.s=Math.min(1,cw/w);x.fillStyle=C.bg;x.fillRect(0,0,w,h);};x.pos=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height];};return x;};
+const T=(x,s,a,b,o={})=>{const z=Math.min((o.z||17)*1.7,(o.z||17)/(x.s||1));x.font=`600 ${z}px "Be Vietnam Pro",Arial,sans-serif`;x.fillStyle=o.c||C.w;x.textAlign=o.al||'left';x.textBaseline='middle';x.fillText(s,a,b);};
+const dot=(x,a,b,r,c)=>{x.beginPath();x.arc(a,b,r,0,7);x.fillStyle=c;x.fill();};
+const ball=(x,a,b,r,c)=>{dot(x,a,b,r,c);if(r>4)dot(x,a-r*.3,b-r*.32,r*.28,'#ffffff90');};
+const ln=(x,p,c,w=2)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.strokeStyle=c;x.lineWidth=w;x.stroke();};
+/* xếp nucleon: từ ngoài vào trong để hạt giữa nằm trên */
+const hs=i=>{const v=Math.sin(i*127.1+11.7)*43758.5453;return v-Math.floor(v);},ORD={},ord=A=>ORD[A]??=(()=>{const o=[];[...Array(A).keys()].sort((a,b)=>hs(a)-hs(b)).forEach((v,i)=>o[v]=i);return o;})();
+const pack=(z,A,f)=>{const o=ord(A);for(let i=A-1;i>=0;i--){const d=A<2?0:Math.sqrt(i+(A<5?.6:.2)),t=i*2.39996;f(d*Math.cos(t),d*Math.sin(t),o[i]<z);}};
+const sNuc=(cx,cy,z,A,r)=>{let s='';pack(z,A,(a,b,p)=>{const X=(cx+a*r*1.05).toFixed(1),Y=(cy+b*r*1.05).toFixed(1);s+=`<circle cx="${X}" cy="${Y}" r="${r}" fill="${p?'#e2343f':'#4b8be0'}" stroke="#fff" stroke-width="${Math.min(1.5,r*.12)}"/>`;});return s;};
+const blob=(x,cx,cy,z,A,r)=>pack(z,A,(a,b,p)=>ball(x,cx+a*r*1.05,cy+b*r*1.05,r,p?C.p:C.n));
+const wav=(x,a,b,L,ang,c,w=3,am=6)=>{x.save();x.translate(a,b);x.rotate(ang);x.beginPath();for(let i=0;i<=L;i+=2){const y=am*Math.sin(i/4)*Math.min(1,i/8,(L-i)/8);i?x.lineTo(i,y):x.moveTo(i,y);}x.strokeStyle=c;x.lineWidth=w;x.stroke();x.restore();};
+const clas=(id,opt,L)=>{const b=$(id);b.innerHTML=L.map((q,i)=>`<div class="cl"><span>${nu(q[0])}</span><div class="r">${opt.map((o,j)=>`<button data-i="${i}" data-j="${j}">${o}</button>`).join('')}</div></div>`).join('');b.onclick=e=>{const c=e.target.closest('button');if(!c)return;$$('button',c.parentNode).forEach(q=>q.className='');c.className=L[c.dataset.i][1]===+c.dataset.j?'g':'w';};};
+const press=(sel,b)=>$$(sel).forEach(q=>q.setAttribute('aria-pressed',q===b));
+const ask=(id,ok,M)=>{$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v;$$(id+' button').forEach(q=>q.className=q===b?(v===ok?'g':'w'):'');const f=$(id+'+.fb');f.className='fb '+(v===ok?'g':'w');f.innerHTML=nu(M[v]);};};
+const hc=(c,h)=>{const k=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight,x=c.getContext('2d');if(c.width!==Math.round(W*k)||c.height!==Math.round(H*k)){c.width=Math.round(W*k);c.height=Math.round(H*k);}x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);return[x,W,H];};
+/* dãy nhà: n ngôi, lit ngôi đã sáng */
+const city=(x,X,W,base,h,n,lit,sd=0)=>{const w=W/n;for(let i=0;i<n;i++){const H=h*(.45+.55*hs(i+sd*17+3)),on=i<lit,a=X+i*w;x.fillStyle=on?'#5a2a63':'#3b1238';x.fillRect(a+w*.06,base-H,w*.88,H);const c=Math.max(2,Math.floor(w/13)),r=Math.max(2,Math.floor(H/15)),cw=w*.88/c,rh=H/r;for(let p=0;p<c;p++)for(let q=0;q<r;q++){x.fillStyle=on&&hs(i*91+p*13+q*7+sd)>.18?'#ffd426':'#ffffff14';x.fillRect(a+w*.06+cw*(p+.22),base-H+rh*(q+.25),cw*.56,rh*.5);}}};
+const tower=(x,X,b,h,t)=>{x.beginPath();x.moveTo(X-h*.42,b);x.quadraticCurveTo(X-h*.16,b-h*.6,X-h*.27,b-h);x.lineTo(X+h*.27,b-h);x.quadraticCurveTo(X+h*.16,b-h*.6,X+h*.42,b);x.closePath();x.fillStyle='#cbb3c9';x.fill();for(let i=0;i<7;i++){const u=(t*.12+i/7)%1;x.globalAlpha=.42*(1-u);dot(x,X+Math.sin(i*2+u*3)*h*.12+u*h*.35,b-h-u*h*.75,h*(.12+u*.2),'#fff');}x.globalAlpha=1;};
+/* ===== bìa ===== */
+{let t=0;TICK[0]=dt=>{const[x,W,H]=hc($('#c0'));t+=calm?0:dt;const s=W<821,b=H*(s?.4:.46),h=b*(s?.5:.62),n=s?9:18,L=s?W*.36:W*.24;x.fillStyle='#371034';x.fillRect(0,b,W,3);tower(x,L*.36,b,h*.8,calm?3:t);tower(x,L*.8,b,h*.6,calm?5:t+3);const u=calm?1:Math.min(1,(t%16)/7);city(x,L*1.15,W-L*1.15,b,h,n,Math.round(u*n));};}
+/* ===== viên nhiên liệu ===== */
+{const x=mk('#c1',760,450,60);let t=-1;ask('#pre',2,['Ít hơn thực tế rất nhiều. Thử lại nhé.','Vẫn còn ít. Mỗi phân hạch toả năng lượng gấp hàng chục triệu lần một phản ứng cháy.','Đúng. Mỗi phân hạch toả khoảng 200 MeV, còn đốt một nguyên tử carbon chỉ toả vài eV.']);const o=$('#pre').onclick;$('#pre').onclick=e=>{o(e);if(e.target.closest('button'))t=0;};
+const P=[];for(let r=0;r<11;r++)for(let i=0;i<22-2*r;i++)P.push([330+(i+r)*19+(hs(r*31+i)-.5)*9,368-r*22+(hs(r*7+i*3)-.5)*8,9+hs(i+r*5)*6]);
+TICK[1]=dt=>{x.fit();if(t>=0)t+=dt*(calm?9:1);x.fillStyle='#7a4a75';x.fillRect(0,0,760,384);x.fillStyle='#4a1f46';x.fillRect(0,384,760,66);
+ const g=x.createLinearGradient(105,0,155,0);g.addColorStop(0,'#3d4148');g.addColorStop(.4,'#8b919b');g.addColorStop(1,'#33363c');x.fillStyle=g;x.fillRect(105,330,50,52);x.beginPath();x.ellipse(130,330,25,8,0,0,7);x.fillStyle='#a3a9b3';x.fill();T(x,'viên nhiên liệu, 7 g',130,412,{al:'center'});T(x,'(vẽ phóng to)',130,436,{al:'center',c:C.m,z:15});
+ if(t<0){T(x,'?',540,220,{al:'center',z:120,c:C.y});T(x,'bao nhiêu than?',540,412,{al:'center'});return;}const n=Math.min(P.length,Math.floor(t*70));for(let i=0;i<n;i++){const[a,b,r]=P[i],f=Math.min(1,(t*70-i)/14),Y=b-(1-f)*160;dot(x,a,Y,r+2,'#0f0a10');dot(x,a-r*.3,Y-r*.3,r*.35,'#6d6570');}if(n>=P.length)T(x,'gần 1 tấn than',540,412,{al:'center',c:C.y,z:21});};}
+/* ===== nhà máy ===== */
+{const x=mk('#c2',800,500,66),R=$('#rd');let P=0,tp=290,pump=1,sc=0,t=0,sp=0,an=0,N=[],goal=0;
+$('#pu').onclick=()=>{pump^=1;const b=$('#pu');b.setAttribute('aria-pressed',!!pump);b.textContent=pump?'Bơm nước đang chạy':'Bơm nước đã tắt';};$('#sm').onclick=()=>{R.value=0;sc=1;};R.oninput=()=>{sc=0;};
+const fl=(p,c)=>{ln(x,p,c+'55',11);x.setLineDash([9,15]);x.lineDashOffset=-sp;ln(x,p,c,4);x.setLineDash([]);},box=(a,b,w,h,c,s)=>{x.beginPath();x.roundRect(a,b,w,h,12);x.fillStyle=c;x.fill();x.strokeStyle=s||'#cbb3c9';x.lineWidth=3;x.stroke();};
+TICK[2]=dt=>{x.fit();t+=dt;const pull=R.value/100,oP=P;P+=(pull-P)*(1-Math.exp(-dt/1.3));if(pull===0&&P<.004)P=0;const tg=pump?290+P*40:Math.max(tp,290+P*640);tp+=(tg-tp)*(1-Math.exp(-dt/(tg<tp?2.2:pump?1.5:4)));if(tp>500&&!sc){R.value=0;sc=1;}
+ const Pe=pump?P*3700*.36:0;$('#ro').textContent=R.value+'%';$('#qa').textContent=fmt(P*3700,0)+' MW';$('#qb1').textContent=fmt(tp,0)+' °C';$('#qc').textContent=fmt(Pe,0)+' MW';
+ const d=pull-P;let s;if((sc||!pump)&&tp>335&&(P<.03||sc))s='<b>Dừng khẩn cấp.</b> Toàn bộ thanh điều khiển rơi vào lò, hấp thụ neutron, phản ứng dây chuyền tắt. '+(pump?'Bơm nước đang đưa nhiệt còn lại ra ngoài.':'Nhưng nhiên liệu vẫn còn toả nhiệt: <b>phải bật lại bơm nước</b> thì lò mới nguội.');else if(!pump&&P>.03)s='<b>Mất làm mát!</b> Nhiệt không được đưa ra ngoài, nhiệt độ lò tăng nhanh. Lò sẽ tự dừng.';else if(P<.02&&pull<.02)s='Lò đang dừng: các thanh điều khiển nằm sâu trong lò và hấp thụ gần hết neutron. Kéo thanh trượt để rút chúng ra.';else if(d>.02)s='<b>k &gt; 1:</b> số phân hạch đang tăng.';else if(d<-.02)s='<b>k &lt; 1:</b> số phân hạch đang giảm.';else{goal=Math.abs(Pe-1000)<21;s=goal?'<b>Đạt 1 000 MW!</b> Phản ứng dây chuyền được giữ ở k = 1. Giờ thử tắt bơm nước xem điều gì xảy ra.':'<b>k = 1:</b> công suất giữ không đổi. '+(Pe<1000?'Cần rút thanh điều khiển thêm một chút.':'Cần hạ thanh điều khiển xuống một chút.');}if($('#qs').innerHTML!==s&&$('#qs').dataset.s!==s){$('#qs').dataset.s=s;$('#qs').innerHTML=s;}
+ if(pump&&!calm)sp+=dt*(20+P*110);if(!calm)an+=dt*(pump?P*11:0);const H='#ff7a6b',L='#7fb4ff',V='#e9dfe8';
+ fl([[165,150],[262,150],[262,200]],H);fl([[262,320],[262,385],[165,385]],L);fl([[305,180],[440,180]],V);fl([[480,235],[480,330]],V);fl([[430,375],[330,375],[330,300],[305,300]],L);fl([[720,480],[720,395],[530,395]],L);fl([[530,365],[770,365],[770,480]],L);
+ box(35,100,130,310,'#4a1f46');const q=Math.min(1,P*.85+Math.max(0,tp-340)/250);x.fillStyle=`rgba(255,${200-110*Math.min(1,Math.max(0,tp-330)/170)|0},50,${.12+q*.6})`;x.fillRect(50,205,100,185);for(let i=0;i<5;i++){x.fillStyle=C.y;x.fillRect(54+i*20.5,215,9,165);}for(let i=0;i<4;i++){const b=215+165*(1-P*.92);x.fillStyle='#17040f';x.fillRect(65.5+i*20.5,55,7,b-55);x.strokeStyle='#cbb3c9';x.lineWidth=1.2;x.strokeRect(65.5+i*20.5,55,7,b-55);}
+ if(Math.random()<dt*(P*60))N.push([55+Math.random()*90,215+Math.random()*165,Math.random()*6.28,0]);for(const n of N){n[3]+=dt;n[0]+=Math.cos(n[2])*70*dt;n[1]+=Math.sin(n[2])*70*dt;if(n[0]>52&&n[0]<148&&n[1]>207&&n[1]<388)dot(x,n[0],n[1],3.4,'#fff');}N=N.filter(n=>n[3]<.7);
+ T(x,'thanh điều khiển',20,30,{z:16});T(x,'Lò phản ứng',100,435,{al:'center',c:C.y});box(220,200,84,120,'#4a1f46');T(x,'Lò sinh hơi',262,468,{al:'center',c:C.y});ln(x,[[240,215],[240,300],[262,300],[262,215],[284,215],[284,300]],H,5);T(x,'hơi nước',372,157,{al:'center',z:15,c:V});
+ box(440,130,82,105,'#4a1f46');x.save();x.translate(481,183);x.rotate(an);for(let i=0;i<6;i++){x.rotate(Math.PI/3);x.fillStyle='#cbb3c9';x.fillRect(-5,-34,10,30);}x.restore();dot(x,481,183,7,C.y);T(x,'Tua bin',481,107,{al:'center',c:C.y});x.fillStyle='#cbb3c9';x.fillRect(522,177,40,12);box(562,145,92,76,'#4a1f46');T(x,'~',608,183,{al:'center',z:40,c:C.y});T(x,'Máy phát',622,107,{al:'center',c:C.y});box(430,330,100,85,'#4a1f46','#7fb4ff');T(x,'Bình ngưng',480,435,{al:'center',c:C.y});
+ ln(x,[[654,183],[690,183],[690,120]],C.y,3);const e=Math.min(1,Pe/1000);x.globalAlpha=.15+.35*e;dot(x,718,72,46*(.6+.4*e),e>.02?C.y:'#4a1f46');x.globalAlpha=1;dot(x,718,72,22,e>.02?C.y:'#6d3f68');x.fillStyle='#cbb3c9';x.fillRect(709,94,18,15);ln(x,[[690,120],[718,120],[718,109]],C.y,3);
+ x.fillStyle='#2f6fc4';x.fillRect(560,472,240,28);T(x,'sông, biển',640,455,{al:'center',z:16,c:'#a9ccff'});};}
+/* ===== thứ tự năng lượng ===== */
+{const A=['Uranium phân hạch, toả nhiệt','Nước trong lò mang nhiệt ra','Nước ở lò sinh hơi hoá hơi','Hơi nước làm quay tua bin','Máy phát tạo ra điện'],O=[2,4,0,3,1];let k=0;const f=$('#of');$('#od').innerHTML=O.map(i=>`<button data-i="${i}"><b></b>${A[i]}</button>`).join('');f.textContent='Bắt đầu từ nơi năng lượng sinh ra.';
+$('#od').onclick=e=>{const b=e.target.closest('button');if(!b||b.classList.contains('g'))return;$$('#od button').forEach(q=>q.classList.remove('w'));if(+b.dataset.i===k){k++;b.classList.add('g');$('b',b).textContent=k;f.innerHTML=k===5?'<b>Chính xác.</b> Năng lượng hạt nhân → nhiệt năng → cơ năng của tua bin → điện năng.':'Đúng. Tiếp theo là gì?';}else{b.classList.add('w');f.textContent='Chưa tới bước này, nghĩ lại nhé.';}};}
+clas('#so1',['Nhiên liệu','Làm chậm','Điều khiển'],[['Hấp thụ bớt neutron',2],['Chứa uranium',0],['Giảm tốc neutron, thường là nước',1],['Thả hết vào lò khi cần dừng khẩn cấp',2]]);
+/* ===== nhiên liệu một năm ===== */
+{const I=$('#fp'),u=()=>{const P=+I.value,Q=P*1e6*3.15e7/.36,m=Q/8.2e13,c=Q/3e7/1000,w=Math.round(c/60);$('#fo').textContent=fmt(P,0)+' MW';$('#f1').textContent=m>=1000?fmt(m/1000,2)+' tấn':fmt(m,0)+' kg';$('#f2').textContent=fmt(c/1e6,2)+' triệu tấn';$('#f3').textContent=`khoảng ${fmt(Math.round(w/100)*100,0)} toa, mỗi ngày ${fmt(w/365,0)} toa`;$('#f4').innerHTML='<i></i>'.repeat(Math.round(w/365));};I.oninput=u;u();}
+clas('#so2',['Ưu điểm','Thách thức'],[['Không trực tiếp thải CO<sub>2</sub> khi phát điện',0],['Cần rất ít nhiên liệu',0],['Chất thải phóng xạ phải cất giữ rất lâu',1],['Phát điện ổn định, không phụ thuộc thời tiết',0],['Chi phí xây dựng lớn, thời gian dài',1],['Sự cố có thể gây hậu quả nặng trên diện rộng',1]]);
+{const V=$$('#vt span');$('#vt').onclick=e=>{const b=e.target.closest('button');if(b){const s=$('span',b);s.textContent=+s.textContent+1;}};$('#vr').onclick=()=>V.forEach(s=>s.textContent=0);}
+/* ===== PET ===== */
+{const x=mk('#c6',800,470,64),cx=235,cy=235,R=195;let on=0,t=0,E=[],I=[],n=0,ac=0,D=Array(32).fill(0);const HX=48,HY=-32,gs=()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(6.283*Math.random());
+const rs=()=>{on=0;t=0;E=[];I=[];n=0;D.fill(0);$('#pi').disabled=false;$('#pt').textContent='Bên phải là ảnh máy tính dựng lại. Khi chưa tiêm, đầu thu không ghi được gì.';};$('#pr').onclick=rs;rs();$('#pi').onclick=()=>{on=1;$('#pi').disabled=true;};
+const hit=(a,b,an)=>{const c=Math.cos(an),s=Math.sin(an),p=a*c+b*s;return -p+Math.sqrt(p*p+R*R-a*a-b*b);};
+TICK[6]=dt=>{x.fit();if(on){t+=dt;ac+=dt*Math.min(1,t/2)*(n>900?6:70);while(ac>1){ac--;const u=Math.random()<.45;let a,b;if(u){a=HX+gs()*8;b=HY+gs()*8;}else{const r=Math.sqrt(Math.random()),q=Math.random()*6.283;a=r*122*Math.cos(q);b=r*82*Math.sin(q);}const an=Math.random()*6.283;n++;if(n<=900)I.push([a,b]);if(n%5===0)E.push({a,b,an,t:0});}}
+ if(on){const s=n<150?`Đã ghi <b>${n}</b> cặp tia γ. Ảnh còn rời rạc.`:n<700?`Đã ghi <b>${n}</b> cặp tia γ. Một vùng bắt đầu sáng rõ hơn xung quanh.`:'<b>Đã thấy khối u:</b> vùng sáng nhất là nơi hấp thụ nhiều dược chất nhất. Tia γ dùng được vì đâm xuyên mạnh, ra khỏi cơ thể tới đầu thu.';if($('#pt').dataset.s!==s){$('#pt').dataset.s=s;$('#pt').innerHTML=s;}}
+ for(let i=0;i<32;i++){const a=i*Math.PI/16;D[i]=Math.max(0,D[i]-dt*4);x.save();x.translate(cx+Math.cos(a)*(R+12),cy+Math.sin(a)*(R+12));x.rotate(a);x.fillStyle=D[i]>0?C.y:'#8f5b8a';x.fillRect(-10,-17,20,34);x.restore();}
+ x.beginPath();x.ellipse(cx,cy,132,92,0,0,7);x.fillStyle='#7a4a63';x.fill();if(on){x.globalAlpha=Math.min(.35,t*.1);x.fillStyle=C.y;x.fill();x.globalAlpha=1;}dot(x,cx+HX,cy+HY,20,on?'#ff9c9c':'#92576f');
+ for(const e of E){e.t+=dt;const l=Math.min(1,e.t/.28);for(const k of[0,1]){const an=e.an+k*Math.PI,h=hit(e.a,e.b,an),r=h*l,X=cx+e.a,Y=cy+e.b;ln(x,[[X,Y],[X+Math.cos(an)*r,Y+Math.sin(an)*r]],'#ffd426'+(e.t<.3?'cc':'44'),2.2);if(l>=1&&!e['h'+k]){e['h'+k]=1;const g=Math.atan2(e.b+Math.sin(an)*h,e.a+Math.cos(an)*h);D[(Math.round(g/Math.PI*16)+32)%32]=1;}}if(e.t<.2)dot(x,cx+e.a,cy+e.b,4,'#fff');}E=E.filter(e=>e.t<.6);
+ T(x,'khối u',cx+HX,cy+HY-34,{al:'center',z:15});x.fillStyle='#0f020d';x.beginPath();x.roundRect(480,95,300,280,12);x.fill();x.globalCompositeOperation='lighter';x.globalAlpha=.13;for(const[a,b]of I)dot(x,630+a,235+b,9,'#ff9d1e');x.globalAlpha=1;x.globalCompositeOperation='source-over';if(!I.length)T(x,'chưa có tín hiệu',630,235,{al:'center',c:C.m});T(x,'ảnh dựng lại',630,72,{al:'center'});T(x,`${fmt(Math.min(n,900),0)} cặp tia γ`,630,402,{al:'center',c:C.y});T(x,'vòng đầu thu',20,20,{z:15});};}
+/* ===== chọn đồng vị ===== */
+{const x=mk('#c7',760,450,62),I=$('#mt'),D=[['{18,9,F}','F-18',110/60,'110 phút',C.a],['{99m,43,Tc}','Tc-99m',6,'6 giờ',C.y],['{131,53,I}','I-131',192,'8 ngày','#9cc6ff']],pc=v=>v<.01?'gần 0%':fmt(v,v<1?2:v>=99.95?0:1)+'%',u=()=>{const t=+I.value;$('#mo').textContent=t+' giờ';$('#mb').innerHTML='<tr><th>Đồng vị</th><th>T</th><th>Còn lại</th></tr>'+D.map(d=>`<tr><td style="color:${d[4]}">${nu(d[0])}</td><td>${d[3]}</td><td><b>${pc(100*2**(-t/d[2]))}</b></td></tr>`).join('');};I.oninput=u;u();
+ask('#mc',1,['Quá ngắn: dược chất phân rã gần hết trước khi kịp tới cơ quan cần chụp.','Đúng. Đủ lâu để chụp, đủ ngắn để sau đó người bệnh không phải mang chất phóng xạ lâu.','Quá dài: chụp xong rồi mà cơ thể vẫn còn bị chiếu xạ suốt nhiều tháng.']);
+TICK[7]=()=>{x.fit();const X=t=>80+t*13.6,Y=p=>385-p*3.3;ln(x,[[80,35],[80,385],[745,385]],C.w,2.5);for(const p of[25,50,75,100])T(x,p+'%',70,Y(p),{al:'right',z:15,c:C.m});for(let t=0;t<=48;t+=12)T(x,t+' h',X(t),408,{al:'center',z:15,c:C.m});const t=+I.value;ln(x,[[X(t),385],[X(t),50]],'#ffffff70',2);D.forEach((d,i)=>{const L=[];for(let v=0;v<=48;v+=.25)L.push([X(v),Y(100*2**(-v/d[2]))]);ln(x,L,d[4],4.5);dot(x,X(t),Y(100*2**(-t/d[2])),9,d[4]);T(x,d[1],[172,215,560][i],[300,235,82][i],{c:d[4],z:18});});T(x,'thời gian sau khi tiêm',745,18,{al:'right',c:C.m,z:15});};}
+/* ===== xạ trị ===== */
+{const x=mk('#c8',760,480,66),I=$('#xb');let t=0;const u=()=>{const n=+I.value;$('#xo').textContent=n;$('#xh').textContent=n===1?'100%':fmt(100/n,100%n?1:0)+'%';$('#xx').innerHTML=n===1?'Chỉ một hướng: mô lành phía trước khối u nhận liều lớn như chính khối u, có thể bị tổn thương nặng.':n<5?'Các chùm tia yếu hơn, <b>cộng lại tại khối u</b>. Mô lành ở mỗi hướng chỉ nhận một phần.':'Liều <b>tập trung vào khối u</b>, mô lành nhận ít hơn nhiều. Vẫn có thể gây mệt mỏi, viêm da, rụng tóc nên phải chia thành nhiều lần chiếu.';};I.oninput=u;u();
+TICK[8]=dt=>{x.fit();t+=dt;const n=+I.value,cx=380,cy=240,a0=-Math.PI/2+.35*(n>1);x.beginPath();x.ellipse(cx,cy,230,165,0,0,7);x.fillStyle='#5d3354';x.fill();x.strokeStyle='#cbb3c9';x.lineWidth=3;x.stroke();x.save();x.beginPath();x.rect(0,0,760,480);x.clip();x.globalCompositeOperation='lighter';for(let i=0;i<n;i++){x.save();x.translate(cx,cy);x.rotate(a0+i*Math.PI/n);x.globalAlpha=.75/n+.03;x.fillStyle='#ffc21a';x.fillRect(-500,-26,1000,52);x.restore();}x.restore();x.globalAlpha=1;x.globalCompositeOperation='source-over';
+ for(let i=0;i<n;i++){const a=a0+i*Math.PI/n,c=Math.cos(a),s=Math.sin(a);if(!calm){x.save();x.beginPath();x.rect(0,0,760,480);x.clip();for(let k=0;k<4;k++){const r=-430+((t*240+k*215)%860);wav(x,cx+c*r,cy+s*r,26,a,'#fff',2,4);}x.restore();}}dot(x,cx,cy,25,'#ff5a4f');x.strokeStyle='#fff';x.lineWidth=2.5;x.stroke();T(x,'u',cx,cy,{al:'center',z:22});T(x,'mô lành',cx+165,cy+62,{al:'center',z:17});T(x,n+' hướng chiếu',18,458,{c:C.y,z:20});};}
+/* ===== đánh dấu P-32 ===== */
+{const x=mk('#c9',760,480,66);let t=-1,ac=0,P=[];$('#pp').textContent='Bên phải là số chỉ của máy đếm đặt ở từng bộ phận của cây.';$('#pb').onclick=()=>{t=0;P=[];$('#pb').textContent='Bón lại từ đầu';};
+const G0=[[215,392],[215,300],[215,215],[215,120]],LF=[[215,300,95,290],[215,275,335,262],[215,215,120,175],[215,195,318,150],[215,130,165,70],[215,125,272,62]],lv=[()=>f(0,2,1),()=>f(2,3,.75),()=>f(4,5,.45),()=>f(3.4,4,.95)],f=(a,d,m)=>t<a?0:m*Math.min(1,(t-a)/d),NM=['rễ','thân','lá già','lá non'];
+TICK[9]=dt=>{x.fit();if(t>=0)t+=dt*(calm?9:1);x.fillStyle='#5a3420';x.fillRect(85,392,260,70);const Lm=(a,b,k)=>{const z=[122,90,60],g=[62,190,90],y=[255,212,38];return `rgb(${[0,1,2].map(i=>(b?z:g)[i]+((y[i]-(b?z:g)[i])*k)|0)})`;},v=lv.map(q=>q());
+ for(const q of[[-60,40],[-25,55],[25,55],[60,38]])ln(x,[[215,392],[215+q[0]*.5,392+q[1]*.6],[215+q[0],392+q[1]]],Lm(0,1,v[0]),5);ln(x,G0,Lm(0,0,v[1]*.9),11);LF.forEach((l,i)=>{const k=i<2?v[2]:i<4?(v[2]+v[3])/2:v[3],a=Math.atan2(l[3]-l[1],l[2]-l[0]),d=Math.hypot(l[2]-l[0],l[3]-l[1]);x.save();x.translate(l[0],l[1]);x.rotate(a);x.beginPath();x.moveTo(0,0);x.quadraticCurveTo(d*.5,-d*.33,d,0);x.quadraticCurveTo(d*.5,d*.33,0,0);x.fillStyle=Lm(0,0,k);x.fill();x.restore();ln(x,[[l[0],l[1]],[l[2],l[3]]],'#0003',2);});
+ if(t>=0){ac+=dt;if(ac>.09){ac=0;if(t<14)P.push({l:Math.random()*6|0,t:0,s:(Math.random()-.5)*120});}for(const p of P){p.t+=dt*.42;const l=LF[p.l],u=p.t;let X,Y;if(u<.25){X=215+p.s*(1-u*4);Y=440-u*4*48;}else if(u<.7){X=215;Y=392+(l[1]-392)*(u-.25)/.45;}else{X=l[0]+(l[2]-l[0])*(u-.7)/.3*.8;Y=l[1]+(l[3]-l[1])*(u-.7)/.3*.8;}dot(x,X,Y,5,C.y);}P=P.filter(p=>p.t<1);}
+ const d=t<0?0:Math.min(10,t*1.2);T(x,t<0?'chưa bón':`ngày thứ ${1+Math.floor(d)}`,215,28,{al:'center',c:C.y,z:20});T(x,'Số chỉ máy đếm',420,75,{c:C.m});NM.forEach((s,i)=>{const Y=125+i*70;T(x,s,420,Y,{z:19});x.fillStyle='#ffffff18';x.fillRect(535,Y-16,205,32);x.fillStyle=C.y;x.fillRect(535,Y-16,205*v[i],32);});
+ const s=t<0?'':t<3?'Rễ hấp thụ {32,15,P} trước tiên.':t<8?'Chất đánh dấu đi theo thân lên lá.':'<b>Lá non sáng hơn lá già:</b> cây ưu tiên đưa phosphorus tới nơi đang phát triển. Nhờ vậy biết nên bón phân lúc nào, bón bao nhiêu.';if(s&&$('#pp').dataset.s!==s){$('#pp').dataset.s=s;$('#pp').innerHTML=nu(s);}};}
+/* ===== dâu tây ===== */
+{const x=mk('#c10',760,450,62),I=$('#dn');const u=()=>$('#do').textContent=I.value;I.oninput=u;u();ask('#an',1,['Tia γ chỉ truyền năng lượng cho thực phẩm rồi mất đi, giống như ánh đèn tắt đi thì không còn sáng.','Đúng. Thực phẩm nhận năng lượng của tia, không tiếp xúc với chất phóng xạ nên không trở thành nguồn phóng xạ. Vẫn cần đọc nhãn và rửa sạch như bình thường.']);
+const st=(X,Y,k,i)=>{x.beginPath();x.moveTo(X,Y+44);x.bezierCurveTo(X-58,Y+4,X-38,Y-38,X,Y-28);x.bezierCurveTo(X+38,Y-38,X+58,Y+4,X,Y+44);x.fillStyle=`rgb(${226-70*k|0},${52+20*k|0},${63+10*k|0})`;x.fill();for(let j=0;j<9;j++)dot(x,X-20+(j%3)*20+(j/3|0)*0,Y-12+(j/3|0)*15,2,'#ffe08a');x.beginPath();for(let j=0;j<5;j++){const a=-Math.PI/2+(j-2)*.62;x.moveTo(X,Y-28);x.lineTo(X+Math.cos(a)*26,Y-28+Math.sin(a)*14+4);}x.strokeStyle='#5fc96f';x.lineWidth=6;x.stroke();const m=Math.round(k*15);for(let j=0;j<m;j++){const a=hs(i*40+j)*6.28,r=hs(i*13+j*5)*26;dot(x,X+Math.cos(a)*r,Y+4+Math.sin(a)*r*.9,6+hs(j+i)*6,['#dfe6dc','#a9b8a4','#8d9c8a'][j%3]);}};
+TICK[10]=()=>{x.fit();const d=+I.value;[['Không chiếu xạ',2,.24],['Đã chiếu xạ',7,.1]].forEach(([s,a,r],q)=>{const L=30+q*365;x.beginPath();x.roundRect(L,75,335,300,16);x.fillStyle='#4a1f46';x.fill();x.strokeStyle=q?C.y:'#cbb3c9';x.lineWidth=4;x.stroke();T(x,s,L+167,45,{al:'center',z:20,c:q?C.y:C.w});let n=0;for(let i=0;i<6;i++){const k=Math.max(0,Math.min(1,(d-a-hs(i*7+q)*2.6)*r));if(k>.07)n++;st(L+62+(i%3)*106,155+(i/3|0)*135,k,i+q*9);}T(x,n?`${n}/6 quả đã mốc`:'còn tươi',L+167,408,{al:'center',c:n?C.a:'#9be8b4',z:19});});};}
+{const o=['Đâm xuyên','Huỷ tế bào','Đánh dấu'];clas('#so3',o,[['Xạ trị khối u',1],['Theo dõi cây hấp thụ phân bón',2],['Kiểm tra vết nứt trong ống thép',0],['Tiệt trùng kim tiêm, băng gạc',1]]);clas('#so4',o,[['Đo bề dày tấm kim loại đang chạy',0],['Tìm chỗ rò của ống nước ngầm',2],['Chiếu xạ khoai tây để không nảy mầm',1],['Xem đường đi của thuốc trong cơ thể',2]]);}
+/* ===== infographic ===== */
+{const s=(b)=>`<svg viewBox="0 0 68 60" aria-hidden="true" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${b}</svg>`,A=[['Lò phản ứng','phân hạch','<path d="M14 56V18a20 14 0 0 1 40 0V56Z"/><path d="M26 24V46M34 16V46M42 24V46" stroke="#ffd426"/>'],['Lò sinh hơi','hơi nước','<path d="M12 40H56V56H12Z"/><path d="M22 30q-6-7 0-13t0-13M34 30q-6-7 0-13t0-13M46 30q-6-7 0-13t0-13" stroke="#ffd426"/>'],['Tua bin','cơ năng','<circle cx="34" cy="30" r="25"/><path d="M34 30V10M34 30L52 40M34 30L16 40" stroke="#ffd426" stroke-width="7"/>'],['Máy phát','điện năng','<rect x="8" y="14" width="52" height="34" rx="6"/><path d="M36 18L26 33H40L31 46" stroke="#ffd426"/>'],['Thành phố','thắp sáng','<path d="M8 56V26H26V56M26 56V8H44V56M44 56V32H60V56Z"/><path d="M35 18V20M35 30V32M17 38V40M52 42V44" stroke="#ffd426" stroke-width="6"/>']];$('#en').innerHTML=A.map((a,i)=>`<div>${s(a[2])}<span>${a[0]}<br>${i<4?'<u style="color:var(--yel)">'+a[1]+'</u>':a[1]}</span></div>`).join('');
+$('#hd').onclick=()=>{const h=$('#ig').classList.toggle('hide');$$('#ig u').forEach(u=>{u.classList.remove('on');h?u.tabIndex=0:u.removeAttribute('tabindex');h?u.setAttribute('role','button'):u.removeAttribute('role');});$('#hd').textContent=h?'Hiện lại tất cả':'Che từ khoá để tự nhớ';$('#ht').hidden=!h;};
+const op=e=>{const u=e.target.closest('u');if(u&&$('#ig').classList.contains('hide')&&(e.type==='click'||e.key==='Enter'))u.classList.toggle('on');};$('#ig').addEventListener('click',op);$('#ig').addEventListener('keydown',op);}
+{const X=[['Công suất nhiệt','Nhà máy điện hạt nhân có công suất phát điện 1 000 MW, hiệu suất 36%. Tính công suất nhiệt của lò và công suất nhiệt thải ra môi trường.',['<b>Chọn công thức:</b> P<sub>điện</sub> = H·P<sub>nhiệt</sub>.','<b>Công suất nhiệt:</b> P<sub>nhiệt</sub> = 1 000 : 0,36 ≈ 2 778 MW.','<b>Phần thải ra:</b> 2 778 − 1 000 = 1 778 MW.','<b>Nhận xét:</b> phần thải lớn hơn phần điện, nên nhà máy cần rất nhiều nước làm mát.']],
+['Khối lượng uranium','Cũng nhà máy đó (1 000 MW, 36%). Mỗi phân hạch {235,92,U} toả 200 MeV. Mỗi ngày có bao nhiêu kilôgam {235,92,U} phân hạch? Lấy N<sub>A</sub> = 6,02·10^(23) mol^(−1), 1 MeV = 1,6·10^(−13) J.',['<b>Nhiệt lượng một ngày:</b> Q = 10^(9)·86 400 : 0,36 = 2,4·10^(14) J.','<b>Một phân hạch:</b> 200·1,6·10^(−13) = 3,2·10^(−11) J.','<b>Số phân hạch:</b> N = 2,4·10^(14) : (3,2·10^(−11)) = 7,5·10^(24).','<b>Khối lượng:</b> m = 7,5·10^(24) : (6,02·10^(23))·235 ≈ 2 930 g, khoảng 2,9 kg.']],
+['Dược chất chẩn đoán','Bệnh nhân được tiêm dược chất chứa {99m,43,Tc} (T = 6 giờ) có độ phóng xạ 740 MBq. Độ phóng xạ còn bao nhiêu sau 18 giờ? Bỏ qua phần bị cơ thể đào thải.',['<b>Số chu kì:</b> 18 : 6 = 3.','<b>Phần còn lại:</b> 2^(−3) = 1/8.','<b>Kết quả:</b> H = 740 : 8 = 92,5 MBq.','<b>Thực tế</b> còn ít hơn nữa vì cơ thể đào thải một phần dược chất.']],
+['Đặt thuốc phóng xạ','Bệnh viện cần liều {131,53,I} (T = 8 ngày) có độ phóng xạ 3,7 GBq lúc điều trị. Thuốc vận chuyển mất 2 ngày. Khi xuất xưởng, độ phóng xạ phải là bao nhiêu?',['<b>Xác định:</b> H = 3,7 GBq là độ phóng xạ <b>sau</b> 2 ngày, cần tìm H<sub>0</sub>.','<b>Công thức:</b> H = H<sub>0</sub>·2^(−t/T), nên H<sub>0</sub> = H·2^(t/T).','<b>Tính:</b> H<sub>0</sub> = 3,7·2^(2/8) = 3,7·1,189 ≈ 4,4 GBq.','<b>Kiểm tra:</b> H<sub>0</sub> lớn hơn H, hợp lí.']]];
+let i=0,k=0;$('#xt').innerHTML=X.map((q,j)=>`<button class="b o" data-j="${j}">${q[0]}</button>`).join('');
+const d=()=>{$$('#xt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#xq').innerHTML=nu(X[i][1]);$('#xs').innerHTML=X[i][2].slice(0,k).map(t=>`<li>${nu(t)}</li>`).join('');const e=k>=X[i][2].length;$('#xn').hidden=e&&i===X.length-1;$('#xn').textContent=e?'Sang bài mẫu tiếp theo':k?'Mở bước tiếp theo':'Mở bước đầu tiên';};
+$('#xt').onclick=e=>{const b=e.target.closest('button');if(b){i=+b.dataset.j;k=0;d();}};$('#xn').onclick=()=>{if(k<X[i][2].length)k++;else{i++;k=0;}d();$('#xn').scrollIntoView({block:'nearest'});};d();}
+/* ===== trò chơi Thắp sáng thành phố ===== */
+let G=null;const GI=S.findIndex(s=>s.id==='tro-choi');
+const rn=a=>a[Math.random()*a.length|0],shf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const mk4=(ok,w,fb)=>{const s=[ok];let i=1;for(const v of w)if(s.length<4&&!s.includes(v))s.push(v);while(s.length<4){const v=fb(i++);if(!s.includes(v))s.push(v);}return s;};
+const g0=v=>fmt(v,3).replace(/,?0+$/,''),nz=(v,u,d=0)=>fmt(v,d)+' '+u,pct=v=>g0(v)+'%';
+const pool=(L,g)=>{let b=[];return()=>{if(!b.length)b=shf(L);const q=b.pop();return{q:q[0],c:q.slice(1,5),e:q[5],g};};};
+const TS=[['{99m,43,Tc}',6,'giờ'],['{18,9,F}',110,'phút'],['{131,53,I}',8,'ngày'],['{32,15,P}',14,'ngày'],['{60,27,Co}',5.3,'năm']];
+const MK=[[
+pool([['Bộ phận chính của nhà máy điện hạt nhân là','lò phản ứng','tháp làm mát','tua bin','bình ngưng','Phản ứng phân hạch xảy ra trong lò phản ứng.'],['Thanh điều khiển trong lò phản ứng dùng để','hấp thụ neutron','làm chậm neutron','sinh ra neutron','chứa uranium','Hấp thụ bớt neutron để giữ k = 1.'],['Năng lượng trong nhà máy điện hạt nhân hiện nay lấy từ phản ứng','phân hạch','nhiệt hạch','đốt cháy uranium','phóng xạ β^(+)','Phân hạch dây chuyền có điều khiển.'],['Hơi nước trong nhà máy điện hạt nhân dùng để','làm quay tua bin','hấp thụ neutron','làm nhiên liệu','che chắn tia γ','Tua bin quay kéo máy phát điện.'],['Muốn dừng lò khẩn cấp, người ta','thả hết thanh điều khiển vào lò','rút hết thanh điều khiển','thêm nhiên liệu','tắt bơm nước làm mát','Các thanh hấp thụ neutron làm phản ứng dây chuyền tắt.']],'cau-tao'),
+pool([['Chất đưa vào cơ thể để chụp ảnh trong y học hạt nhân gọi là','dược chất phóng xạ','thuốc kháng sinh','chất làm chậm','chất tải nhiệt','Dược chất phóng xạ phát tia để đầu thu ghi lại.'],['Xạ trị diệt khối u nhờ tia phóng xạ','phá huỷ tế bào ung thư','làm mát khối u','làm khối u phát sáng','trung hoà điện tích','Tia ion hoá, phá huỷ tế bào.'],['Tia nào từ trong cơ thể ra ngoài tới đầu thu tốt nhất?','Tia γ','Tia α','Tia β^(−)','Tia α và β^(−)','Tia γ đâm xuyên mạnh nhất.']],'chan-doan'),
+pool([['Chiếu xạ thực phẩm nhằm','diệt vi khuẩn, nấm mốc, côn trùng','tăng khối lượng','làm thực phẩm phóng xạ','thêm vitamin','Nhờ đó thực phẩm giữ được lâu hơn.'],['Trộn {32,15,P} vào phân bón để','theo dõi cây hấp thụ phân','diệt cỏ','làm ấm đất','thay nước tưới','Đó là phương pháp đánh dấu phóng xạ.'],['Chiếu xạ hạt giống có thể tạo ra','giống đột biến có ích','hạt giống phát sáng','phân bón','nguồn điện','Sau đó phải chọn lọc các cây tốt.'],['Điện hạt nhân <b>không</b> có nhược điểm nào?','Thải nhiều CO<sub>2</sub> khi vận hành','Chất thải phóng xạ tồn tại lâu','Chi phí xây dựng cao','Sự cố gây hậu quả nặng','Khi vận hành, nhà máy không trực tiếp thải CO₂.']],'tinh-chat')],
+[()=>{const h=rn([25,32,40]),P=rn([800,1200,1600,2000]),f=v=>nz(v,'MW');return{q:`Nhà máy phát điện ${f(P)}, hiệu suất ${h}%. Công suất nhiệt của lò là`,c:mk4(f(P*100/h),shf([f(P*h/100),f(P*100/(100-h)),f(P*(100+h)/100),f(P*100/h-P)]),i=>f(P*100/h+i*150)),e:`P<sub>nhiệt</sub> = ${fmt(P,0)} : ${g0(h/100)} = ${f(P*100/h)}.`,g:'cau-tao'};},
+()=>{const q=rn(TS),n=rn([2,3,4]),b=2**n;return{q:`${q[0]} có T = ${g0(q[1])} ${q[2]}. Sau ${g0(n*q[1])} ${q[2]}, độ phóng xạ còn lại`,c:mk4(pct(100/b),shf([pct(100-100/b),pct(200/b),pct(50/b),pct(Math.round(1000/n)/10)]),i=>pct(100/b+i)),e:`${g0(n*q[1])} : ${g0(q[1])} = ${n} chu kì, còn 1/${b} = ${pct(100/b)}.`,g:'chon-dong-vi'};},
+()=>{const n=rn([4,5,8,10]);return{q:`Khối u được chiếu từ ${n} hướng, các chùm mạnh như nhau và đều đi qua khối u. Bỏ qua sự yếu dần của tia, mô lành chỉ nằm trên một chùm nhận bao nhiêu phần liều của khối u?`,c:mk4(pct(100/n),shf([pct(100-100/n),'100%',pct(200/n),pct(n)]),i=>pct(100/n+i*3)),e:`Mỗi chùm góp 1/${n} liều tại khối u, tức là ${pct(100/n)}.`,g:'xa-tri'};},
+()=>{const Q=rn([2500,3000,3200,4000]),h=rn([30,35,40]),f=v=>nz(v,'MW');return{q:`Lò phản ứng có công suất nhiệt ${f(Q)}, hiệu suất nhà máy ${h}%. Nhiệt thải ra môi trường mỗi giây ứng với công suất`,c:mk4(f(Q*(100-h)/100),shf([f(Q*h/100),f(Q),f(Q*100/h-Q),f(Q*(100+h)/100)]),i=>f(Q*(100-h)/100+i*70)),e:`Phần thải là ${100-h}%: ${fmt(Q,0)}·${g0(1-h/100)} = ${f(Q*(100-h)/100)}.`,g:'cau-tao'};},
+pool([['Vì sao chẩn đoán thường dùng đồng vị có chu kì bán rã vài giờ?','Đủ lâu để chụp, sau đó giảm nhanh','Để tia γ mạnh lên theo thời gian','Vì đồng vị này không phát tia','Để chất phóng xạ ở lại cơ thể lâu','Giảm liều chiếu xạ cho người bệnh.'],['Khi lò chạy ổn định ở công suất không đổi thì','k = 1','k &gt; 1','k &lt; 1','k = 0','Mỗi phân hạch gây ra trung bình đúng một phân hạch mới.'],['Nhà máy điện hạt nhân thường đặt gần sông, biển vì','cần nhiều nước làm mát','cần nước làm nhiên liệu','dễ thải chất phóng xạ','cần gió để quay tua bin','Phần lớn nhiệt lượng phải thải ra nước làm mát.']],'nha-may')],
+[()=>{const P=rn([600,900,1200,1500]),h=rn([30,33,36,40]),m=P*1e6*86400/(h/100)/8.2e13,f=v=>nz(v,'kg',2);return{q:`Nhà máy ${nz(P,'MW')} điện, hiệu suất ${h}%. 1 kg {235,92,U} toả 8,2·10^(13) J. Mỗi ngày lượng {235,92,U} phân hạch là`,c:mk4(f(m),shf([f(m*h/100),f(m*h*h/1e4),f(m/24),f(m*2)]),i=>f(m+i*.7)),e:`Q = ${fmt(P,0)}·10^(6)·86 400 : ${g0(h/100)}, chia cho 8,2·10^(13) được ${f(m)}.`,g:'nhien-lieu'};},
+()=>{const q=rn(TS.slice(0,4)),k=rn([10,20,5,25]),t=q[1]*Math.log2(100/k),f=v=>nz(v,q[2],v<100?1:0);return{q:`Dược chất chứa ${q[0]}, T = ${g0(q[1])} ${q[2]}. Sau bao lâu độ phóng xạ giảm còn ${k}% ban đầu?`,c:mk4(f(t),shf([f(q[1]*Math.log(100/k)),f(q[1]*100/k),f(q[1]*Math.log2(100/(100-k))),f(2*t)]),i=>f(t+i*q[1]*.6)),e:`t = T·log<sub>2</sub>(100 : ${k}) ≈ ${f(t)}.`,g:'chon-dong-vi'};},
+()=>{const d=rn([2,4,6,12]),H=rn([2,3,4,5]),v=H*2**(d/8),f=v=>nz(v,'GBq',2);return{q:`Bệnh viện cần {131,53,I} (T = 8 ngày) có độ phóng xạ ${H} GBq. Vận chuyển mất ${d} ngày. Lúc xuất xưởng, độ phóng xạ phải là`,c:mk4(f(v),shf([f(H*2**(-d/8)),f(H*(1+d/8)),f(H*2**(8/d)>90?H*3:H*2**(8/d)),f(H*Math.exp(d/8))]),i=>f(v+i*.45)),e:`H<sub>0</sub> = ${H}·2^(${d}/8) ≈ ${f(v)}.`,g:'bai-mau'};},
+()=>{const a=rn([1,2,5,10]),m=a*8.2e13/3e7/1e6,f=v=>nz(v,'nghìn tấn',1);return{q:`1 kg {235,92,U} toả 8,2·10^(13) J, 1 kg than toả 3·10^(7) J. Để có nhiệt lượng bằng ${a} kg {235,92,U} phân hạch hết cần đốt`,c:mk4(f(m),shf([f(m*10),f(m/10),f(m*2),f(m/2)]),i=>f(m+i)),e:`${a}·8,2·10^(13) : (3·10^(7)) ≈ ${fmt(m,1)}·10^(6) kg.`,g:'nhien-lieu'};}]];
+{const gx=$('#gx'),NM=['Đội Alpha','Đội Bêta','Đội Gamma','Đội Neutron'],LV=['Dễ','Vừa','Khó'],RD=['Rút một phần ba','Rút hai phần ba','Rút tối đa'];let AC,cv=null,pw=0,t=0,sh=[];
+const beep=(f,d=.13)=>{if(G?.mute)return;try{AC??=new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.13;g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch{}};
+const init=()=>G={on:0,np:1,tm:60,mute:G?.mute||false};window.HNgame=()=>G;
+const opt=(v,cur,k,t)=>`<button class="b o" data-${k}="${v}" aria-pressed="${v===cur}">${t}</button>`;
+const MX=()=>{const n=G.n/G.np;return 3*n+n-1;};
+const teams=()=>`<div class="tm">${G.T.map((t,i)=>`<div class="${G.on===1&&i===G.p&&G.np>1?'on':''}">${t.n}<b>${t.s} khu</b></div>`).join('')}</div>`;
+const draw=()=>{cv=null;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';
+ if(!G.on){gx.innerHTML=`<div class="two eq"><div><p style="font-size:1.15em">Thành phố đang mất điện. Em điều khiển lò phản ứng, mỗi câu đúng thắp sáng thêm khu phố.</p><ul><li>Trước mỗi câu, chọn rút thanh điều khiển bao nhiêu. Rút càng nhiều, công suất càng lớn, câu hỏi càng khó.</li><li>Đúng câu dễ sáng <b>1</b> khu, câu vừa <b>2</b> khu, câu khó <b>3</b> khu. Đúng liên tiếp từ câu thứ hai được thêm <b>1</b> khu.</li><li>Trả lời sai hoặc hết giờ: lò <b>dừng khẩn cấp</b>, không sáng thêm khu nào và mất chuỗi đúng.</li></ul></div><div><h3>Ai chơi?</h3><div class="r" style="margin:0 0 .8em">${[1,2,3,4].map(n=>opt(n,G.np,'np',n===1?'Một mình':n+' đội')).join('')}</div><h3>Thời gian cho câu dễ</h3><div class="r" style="margin:0 0 .4em">${[30,60,0].map(n=>opt(n,G.tm,'tm',n?n+' giây':'Không giới hạn')).join('')}</div><p style="margin-bottom:1em"><small>Câu vừa được gấp rưỡi, câu khó được gấp đôi thời gian.</small></p><button class="b" id="g0" style="font-size:1.2em;padding-inline:1.6em">Khởi động lò</button></div></div>`;return;}
+ const V='<div class="gv"><canvas id="gc" role="img" aria-label="Lò phản ứng và các khu phố đã sáng đèn"></canvas></div>';
+ if(G.on===2){const mx=Math.max(...G.T.map(t=>t.s)),w=G.T.filter(t=>t.s===mx),ms=[...new Set(G.miss)];
+  gx.innerHTML=V+`<p class="big">${G.np===1?`Đã thắp sáng ${mx}/${MX()} khu phố`:w.length>1?'Đồng hạng nhất: '+w.map(t=>t.n).join(', '):w[0].n+' thắng!'}</p>`+(G.np>1?teams():'')+`<p>Trả lời đúng ${G.ok}/${G.n} câu.</p>`+(ms.length?`<h3>Nên xem lại</h3><div class="r" style="margin:0 0 1em">${ms.map(g=>`<button class="b o" data-g="${g}">${S.find(s=>s.id===g).dataset.t}</button>`).join('')}</div>`:'')+`<div class="r"><button class="b" id="g0">Chơi lại</button><button class="b o" id="g1">Đổi cách chơi</button><button class="b o" data-g="luyen-tap">Sang phần luyện tập</button></div>`;cv=$('#gc');return;}
+ const q=G.q,d=G.end,T0=G.T[G.p],hd=`Câu ${G.i+1}/${G.n}${G.np>1?'. Lượt của '+T0.n:''}${T0.k?`. Chuỗi đúng: ${T0.k}`:''}`;
+ gx.innerHTML=(G.np>1?teams():'')+V+(!q?`<p class="qt"><small style="color:var(--yel)">${hd}</small><br>Rút thanh điều khiển bao nhiêu?</p><div class="lv">${RD.map((s,i)=>`<button data-l="${i}"><b>${i+1}. ${s}</b>Câu ${LV[i].toLowerCase()}, đúng thì sáng ${i+1}${T0.k?' + 1':''} khu phố</button>`).join('')}</div>`:
+ `<p class="qt"><small style="color:var(--yel)">${hd}. ${LV[q.l]}</small><br>${nu(q.q)}</p>${G.tm&&!d?'<div class="tb"><i id="gb"></i></div>':''}<div class="op c2">${q.o.map((j,i)=>`<button data-i="${i}" ${d?'disabled':''} class="${d&&j===0?'g':d&&G.ch===i?'w':''}">${i+1}. ${nu(q.c[j])}</button>`).join('')}</div>`+(d?`<div class="fb ${G.got?'g':'w'}" role="status"><b>${G.got?`Sáng thêm ${G.got} khu phố.`:G.ch<0?'Hết giờ, lò dừng khẩn cấp.':'Lò dừng khẩn cấp.'}</b> ${nu(q.e)}</div><div class="r"><button class="b" id="gn">${G.i+1<G.n?'Câu tiếp theo':'Xem kết quả'}</button></div>`:''));cv=$('#gc');};
+const start=()=>{const n=G.np===1?10:G.np*4;G={...G,on:1,i:0,n,ok:0,p:0,q:null,end:0,got:0,T:Array.from({length:G.np},(_,i)=>({n:G.np===1?'Thành phố':NM[i],s:0,k:0})),bag:[[],[],[]],miss:[]};draw();};
+const lev=l=>{if(G.on!==1||G.q)return;if(!G.bag[l].length)G.bag[l]=shf(MK[l].map((_,i)=>i));G.q={...MK[l][G.bag[l].pop()](),l,o:shf([0,1,2,3])};G.t=0;G.ch=-1;G.got=0;beep(260+l*90,.2);draw();};
+const fin=i=>{G.end=1;G.ch=i;const T0=G.T[G.p];if(i>=0&&G.q.o[i]===0){G.got=G.q.l+1+(T0.k?1:0);T0.s+=G.got;T0.k++;G.ok++;[520,660,820].forEach((f,k)=>setTimeout(()=>beep(f,.2),k*90));}else{T0.k=0;G.miss.push(G.q.g);beep(150,.4);}draw();const n=$('#gn');n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});};
+const key=n=>{if(G.on!==1||G.end)return;if(!G.q)n<3&&lev(n);else fin(n);};
+gx.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;if(D.np){G.np=+D.np;draw();}else if(D.tm){G.tm=+D.tm;draw();}else if(D.g)go(S.findIndex(s=>s.id===D.g));else if(D.l)lev(+D.l);else if(D.i)fin(+D.i);else if(b.id==='g0')start();else if(b.id==='g1'){init();draw();}else if(b.id==='gn'){G.i++;G.q=null;G.end=0;G.got=0;if(G.i>=G.n)G.on=2;else G.p=G.i%G.np;draw();gx.closest('.s').scrollTop=0;}};
+$('#gs').onclick=()=>{G.mute=!G.mute;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';};
+addEventListener('keydown',e=>{if(cur===GI&&/^[1-4]$/.test(e.key)&&!/INPUT|SELECT/.test(e.target.tagName))key(e.key-1);});
+TICK[GI]=dt=>{if(!cv)return;if(G.on===1&&G.q&&!G.end&&G.tm){G.t+=dt;const m=G.tm*[1,1.5,2][G.q.l],b=$('#gb');if(b)b.style.width=Math.max(0,100-G.t/m*100)+'%';if(G.t>=m)return fin(-1);}
+ t+=calm?0:dt;const tg=G.on===2?.6:G.q?(G.end&&!G.got?0:(G.q.l+1)/3):.12;pw+=(tg-pw)*Math.min(1,dt*4);const[x,W,H]=hc(cv),b=H*.93,s=W<560,w=s?W*.2:Math.min(W*.16,H*.9),X=w*.14;
+ x.fillStyle='#4a1f46';x.beginPath();x.roundRect(X,H*.24,w*.8,b-H*.24,10);x.fill();x.fillStyle=`rgba(255,190,40,${.08+pw*.7})`;x.fillRect(X+w*.07,H*.42,w*.66,b-H*.46);for(let i=0;i<4;i++){x.fillStyle=C.y;x.fillRect(X+w*(.1+i*.175),H*.45,w*.06,b-H*.5);}for(let i=0;i<3;i++){x.fillStyle='#12030f';const y0=H*(.02+0);x.fillRect(X+w*(.19+i*.175),y0,w*.05,H*.45+(b-H*.5)*(1-pw)-y0);x.strokeStyle='#cbb3c9';x.lineWidth=1;x.strokeRect(X+w*(.19+i*.175),y0,w*.05,H*.45+(b-H*.5)*(1-pw)-y0);}
+ const L=X+w*.8+W*.03,n=G.T.length,row=G.np>2?2:1,col=Math.ceil(n/row),cw=(W-L-W*.015)/col,tot=MX();x.fillStyle=pw>.05?C.y:'#6d3f68';x.fillRect(X+w*.8,b-3,W-X-w*.8,3);
+ G.T.forEach((q,i)=>{const r=i/col|0,c=i%col,rh=(b-H*.05)/row,B=H*.05+rh*(r+1),m=n>1?cw*.05:0;sh[i]=Math.min(q.s,(sh[i]>q.s?0:sh[i]||0)+dt*5);if(calm)sh[i]=q.s;city(x,L+c*cw+m,cw-2*m,B-(r<row-1?4:0),rh*(n>1?.72:.92),tot,Math.floor(sh[i]+.001),i+1);if(n>1){x.fillStyle=G.on===1&&i===G.p?C.y:C.w;x.font=`700 ${Math.max(12,Math.min(18,rh*.16))}px "Be Vietnam Pro",Arial,sans-serif`;x.textAlign='left';x.textBaseline='middle';x.fillText(q.n,L+c*cw+m,B-rh*.87);}});};
+window.HNset=g=>{if(g)G=g;else init();draw();};HNset();}
+/* ===== luyện tập ===== */
+const Q=[
+{l:'Nhận biết',q:'Bộ phận chính của nhà máy điện hạt nhân là',o:['tháp làm mát','bình ngưng','lò phản ứng hạt nhân','máy biến áp'],a:2,e:'Phản ứng phân hạch dây chuyền có điều khiển xảy ra trong lò phản ứng.'},
+{l:'Nhận biết',q:'Các thanh điều khiển trong lò phản ứng có tác dụng',o:['làm chậm neutron','hấp thụ neutron','sinh thêm neutron','tải nhiệt ra khỏi lò'],a:1,e:'Hấp thụ bớt neutron để giữ k = 1. Việc làm chậm neutron do chất làm chậm đảm nhận.'},
+{l:'Nhận biết',q:'Các nhà máy điện hạt nhân hiện nay dùng năng lượng toả ra từ',o:['phản ứng phân hạch dây chuyền có điều khiển','phản ứng tổng hợp hạt nhân','sự phóng xạ tự nhiên của uranium','phản ứng đốt cháy uranium'],a:0,e:'Nhiệt hạch có điều khiển vẫn đang được nghiên cứu, chưa dùng để phát điện thương mại.'},
+{l:'Nhận biết',q:'Để chụp ảnh chẩn đoán trong y học hạt nhân, người ta đưa vào cơ thể bệnh nhân',o:['thuốc kháng sinh','nước tinh khiết','một nguồn neutron','dược chất phóng xạ'],a:3,e:'Dược chất phóng xạ tập trung ở cơ quan cần khảo sát và phát tia để đầu thu ghi lại.'},
+{l:'Thông hiểu',q:'Nhà máy điện hạt nhân thường được xây gần sông, hồ hoặc biển chủ yếu vì',o:['nước là nhiên liệu của lò','cần lượng nước rất lớn để làm mát','dễ vận chuyển điện đi xa','nước biển chứa nhiều uranium'],a:1,e:'Hơn một nửa nhiệt lượng của lò phải thải ra nước làm mát.'},
+{l:'Thông hiểu',q:'Phát biểu nào <b>sai</b> về thực phẩm được chiếu xạ đúng quy định?',o:['Bảo quản được lâu hơn','Vi khuẩn, nấm mốc bị tiêu diệt phần lớn','Khoai tây, hành tỏi chậm nảy mầm hơn','Trở thành nguồn phát ra tia phóng xạ'],a:3,e:'Thực phẩm chỉ nhận năng lượng của tia, không tiếp xúc với chất phóng xạ.'},
+{l:'Thông hiểu',q:'Trong chẩn đoán, đầu thu đặt ngoài cơ thể ghi tia γ vì tia này',o:['ion hoá mạnh nhất','mang điện dương','đâm xuyên mạnh, ra được khỏi cơ thể','bị da chặn lại hoàn toàn'],a:2,e:'Tia α, β bị mô cơ thể giữ lại gần hết.'},
+{l:'Vận dụng',q:'Một nhà máy điện hạt nhân có công suất phát điện 1 200 MW, hiệu suất 32%. Công suất nhiệt của lò phản ứng là',o:['3 750 MW','384 MW','1 584 MW','2 550 MW'],a:0,e:'P<sub>nhiệt</sub> = 1 200 : 0,32 = 3 750 MW.'},
+{l:'Vận dụng',q:'Dược chất chứa {18,9,F} có chu kì bán rã 110 phút. Sau 330 phút, độ phóng xạ còn lại so với ban đầu là',o:['33,3%','25%','87,5%','12,5%'],a:3,e:'330 phút = 3T, còn 1/8 = 12,5%.'},
+{l:'Vận dụng',q:'Khối u được chiếu bằng 8 chùm tia như nhau từ 8 hướng, cả 8 chùm đều đi qua khối u. Bỏ qua sự yếu dần của tia trong cơ thể. Phần mô lành chỉ nằm trên một chùm nhận liều bằng bao nhiêu phần trăm liều của khối u?',o:['8%','12,5%','50%','87,5%'],a:1,e:'Khối u nhận 8 phần, mô lành nhận 1 phần: 1/8 = 12,5%.'},
+{l:'Đúng sai',q:'Xét một nhà máy điện hạt nhân đang phát điện.',d:[['Nhà máy không trực tiếp phát thải khí CO₂.',1,'Phân hạch không phải là phản ứng cháy.'],['Để công suất không đổi, phải luôn giữ k &gt; 1.',0,'k &gt; 1 thì công suất tăng mãi. Phải giữ k = 1.'],['Phần lớn năng lượng do phân hạch toả ra trở thành điện năng.',0,'Hiệu suất chỉ khoảng 33% đến 37%, phần còn lại là nhiệt thải ra môi trường.'],['Nhiên liệu đã sử dụng vẫn còn phóng xạ và phải được cất giữ lâu dài.',1,'Nhiều đồng vị trong đó có chu kì bán rã rất dài.']]},
+{l:'Đúng sai',q:'Một bệnh nhân được tiêm dược chất chứa {99m,43,Tc} (T = 6 giờ) có độ phóng xạ 800 MBq để chụp ảnh. Bỏ qua phần bị cơ thể đào thải.',d:[['Sau 12 giờ, độ phóng xạ còn 200 MBq.',1,'12 giờ = 2T, còn 1/4.'],['Sau 24 giờ, trong cơ thể không còn chất phóng xạ.',0,'24 giờ = 4T, vẫn còn 1/16, tức là 50 MBq.'],['Ảnh được dựng từ các tia γ đi ra khỏi cơ thể.',1,'Đầu thu đặt bên ngoài ghi lại các tia này.'],['Nếu dùng đồng vị có chu kì bán rã vài năm thì an toàn hơn cho bệnh nhân.',0,'Khi đó cơ thể bị chiếu xạ kéo dài sau khi chụp xong.']]},
+{l:'Trả lời ngắn',q:'Lò phản ứng có công suất nhiệt 2 800 MW, nhà máy phát ra công suất điện 980 MW. Hiệu suất của nhà máy là bao nhiêu phần trăm?',v:35,t:.05,u:'%',e:'H = 980 : 2 800 = 0,35.'},
+{l:'Trả lời ngắn',q:'{99m,43,Tc} có chu kì bán rã 6 giờ. Sau 24 giờ, độ phóng xạ còn lại bao nhiêu phần trăm so với ban đầu? Làm tròn đến hai chữ số thập phân.',v:6.25,t:.051,u:'%',e:'24 giờ = 4T, còn 1/16 = 6,25%.'},
+{l:'Trả lời ngắn',q:'Nhà máy điện hạt nhân có công suất phát điện 1 200 MW, hiệu suất 33%. 1 kg {235,92,U} phân hạch hết toả 8,2·10^(13) J. Mỗi ngày có bao nhiêu kilôgam {235,92,U} phân hạch? Làm tròn đến một chữ số thập phân.',v:3.8,t:.05,u:'kg',e:'Q = 1,2·10^(9)·86 400 : 0,33 ≈ 3,14·10^(14) J; m = 3,14·10^(14) : (8,2·10^(13)) ≈ 3,8 kg.'},
+{l:'Trả lời ngắn',q:'Bệnh viện cần dùng {131,53,I} (T = 8 ngày) có độ phóng xạ 5,0 GBq. Thời gian vận chuyển là 4 ngày. Lúc xuất xưởng, độ phóng xạ phải bằng bao nhiêu GBq? Làm tròn đến một chữ số thập phân.',v:7.1,t:.05,u:'GBq',e:'H<sub>0</sub> = 5,0·2^(4/8) ≈ 7,1 GBq.'},
+{l:'Trả lời ngắn, vận dụng cao',q:'Để đo thể tích máu của một người, bác sĩ tiêm vào máu một lượng nhỏ dung dịch chứa {24,11,Na} (T = 15 giờ) có độ phóng xạ 75 kBq. Sau 7,5 giờ, lấy ra 10 cm^(3) máu thì đo được độ phóng xạ 106 Bq. Coi chất phóng xạ phân bố đều và không bị đào thải. Thể tích máu của người đó là bao nhiêu lít? Làm tròn đến một chữ số thập phân.',v:5,t:.05,u:'lít',e:'Sau 7,5 giờ cả cơ thể còn 75 000·2^(−0,5) ≈ 53 000 Bq. V = 53 000 : 106·10 ≈ 5 000 cm^(3) = 5,0 lít.'}];
+let ans=Q.map(q=>q.d?[null,null,null,null]:null),qi=0;
+const okN=i=>{const q=Q[i],a=ans[i];if(q.o)return a===q.a?1:0;if(q.d)return a.filter((v,j)=>v!==null&&v===q.d[j][1]).length;return a!==null&&Math.abs(a-q.v)<=q.t?1:0;},mx=q=>q.d?4:1,done=i=>Q[i].d?ans[i].every(v=>v!==null):ans[i]!==null;
+const nav=()=>{$('#qn').innerHTML=Q.map((q,i)=>{const c=!done(i)?'':okN(i)===mx(q)?'g':okN(i)?'h':'w';return `<button class="${c}" aria-current="${i===qi}" data-i="${i}" aria-label="Câu ${i+1}${c==='g'?', đúng':c==='w'?', sai':c==='h'?', đúng một phần':''}">${i+1}</button>`;}).join('');$('#sc').textContent=`Đúng ${Q.reduce((t,q,i)=>t+okN(i),0)}/${Q.reduce((t,q)=>t+mx(q),0)} ý`;$('#qp').disabled=!qi;$('#qx').disabled=qi===Q.length-1;};
+const show=()=>{const q=Q[qi],a=ans[qi];let h=`<p class="qt"><b style="color:var(--p)">Câu ${qi+1}.</b> ${nu(q.q)} <small style="color:var(--plum2)">(${q.l})</small></p>`;
+ if(q.o)h+=`<div class="op c2">${q.o.map((t,j)=>`<button data-j="${j}" ${a!==null?'disabled':''} class="${a===null?'':j===q.a?'g':j===a?'w':''}">${'ABCD'[j]}. ${nu(t)}</button>`).join('')}</div>`+(a!==null?`<div class="fb" role="status">${a===q.a?'<b>Đúng.</b> ':'<b>Chưa đúng.</b> '}${nu(q.e)}</div>`:'');
+ else if(q.d)h+=q.d.map((t,j)=>`<div class="ds"><span>${'abcd'[j]}) ${nu(t[0])}</span><div class="op">${[1,0].map(v=>`<button data-r="${j}" data-v="${v}" ${a[j]!==null?'disabled':''} class="${a[j]===null?'':v===t[1]?'g':v===a[j]?'w':''}">${v?'Đúng':'Sai'}</button>`).join('')}</div>${a[j]!==null?`<small>${nu(t[2])}</small>`:''}</div>`).join('');
+ else h+=`<form class="r" id="sf"><label for="iv">Đáp số</label><input class="in" id="iv" inputmode="decimal" autocomplete="off" ${a!==null?`disabled value="${String(a).replace('.',',')}"`:''}><span>${q.u}</span><button class="b" ${a!==null?'disabled':''}>Kiểm tra</button></form>`+(a!==null?`<div class="fb ${okN(qi)?'g':'w'}" role="status"><b>${okN(qi)?'Đúng.':'Chưa đúng, đáp số '+String(q.v).replace('.',',')+'.'}</b> ${nu(q.e)}</div>`:'');
+ $('#qb').innerHTML=h;const f=$('#sf');if(f)f.onsubmit=e=>{e.preventDefault();const v=parseFloat($('#iv').value.replace(/\s/g,'').replace(',','.'));if(!isNaN(v)){ans[qi]=v;show();}};nav();};
+$('#qb').onclick=e=>{const b=e.target.closest('.op button');if(!b||b.disabled)return;if(b.dataset.r)ans[qi][b.dataset.r]=+b.dataset.v;else ans[qi]=+b.dataset.j;show();};
+$('#qn').onclick=e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.i;show();}};$('#qp').onclick=()=>{qi--;show();};$('#qx').onclick=()=>{qi++;show();};$('#rs').onclick=()=>{ans=Q.map(q=>q.d?[null,null,null,null]:null);qi=0;show();};show();
+/* ===== chạy ===== */
+let last=performance.now();const loop=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;TICK[cur]?.(dt);requestAnimationFrame(loop);};
+const hot=window.claude?.hot,boot=d=>{if(d?.ans?.length===Q.length){ans=d.ans;qi=d.qi|0;show();}if(d?.G)HNset(d.G);ui0();},ui0=()=>{if(location.hash)byHash();ui();requestAnimationFrame(loop);};
+hot?.snapshot?.(()=>({ans,qi,G}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
