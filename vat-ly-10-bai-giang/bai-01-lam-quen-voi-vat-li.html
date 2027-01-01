@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài giảng Bài 1 Làm quen với Vật lí</title>
+<meta name="claude:search" content="Bài giảng điện tử Bài 1 Làm quen với Vật lí, Vật lí 10 Kết nối tri thức, dạng trình chiếu lật từng trang. Có mô phỏng thả rơi trong không khí và chân không, thước phóng đại từ hạt nhân tới thiên hà, thí nghiệm con lắc đơn theo phương pháp thực nghiệm, phân loại mô hình. Có infographic che từ khoá, bài mẫu giải từng bước, trò chơi Hành trình tới các vì sao cho 1 đến 4 đội và 17 câu luyện tập tự chấm. Nền xám thép phòng thí nghiệm, vàng hổ phách.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--main:#2c3947;--main2:#47586a;--pale:#edf1f5;--acc:#ffc928;--ink:#141c26;--p:#b8322a;--n:#2766ba;--line:#c9d3de;--ok:#0d7350;--no:#b8261b}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--main);color:var(--ink);font:500 clamp(16px,min(1.45vw,2.55vh),30px)/1.45 'Be Vietnam Pro',Arial,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+main{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:#fff;display:flex}
+.s>div{margin:auto;width:100%;max-width:min(1700px,170vh);padding:clamp(18px,3.2vh,44px) max(16px,3.4vw)}
+.s.d{background:var(--main);color:#fff}.s.k{background:var(--pale)}.s.y{background:var(--acc)}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,84px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,min(2.9vw,5.2vh),58px);line-height:1.12;font-weight:700;margin-bottom:.45em;color:var(--main)}.d h2{color:#fff}
+h3{font-size:1.2em;line-height:1.25;color:var(--main);margin-bottom:.3em}.d h3{color:var(--acc)}
+p{margin:0 0 .6em;text-wrap:pretty}ul{margin:0;padding-left:1.15em}li{margin-bottom:.35em}
+sup,sub{font-size:.68em;line-height:0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}.two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,32px)}
+.st{background:#16202b;border-radius:14px;overflow:hidden}.st canvas{display:block;width:100%;touch-action:pan-x pan-y}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}.d :focus-visible,footer :focus-visible{outline-color:#fff}
+.b{min-height:46px;padding:.4em 1em;border:0;border-radius:10px;background:var(--main);color:#fff;font-weight:700}.b:hover{background:var(--main2)}
+.d .b,.b.y{background:var(--acc);color:var(--ink)}.d .b:hover,.b.y:hover{background:#ffdc70}
+.b.o{background:#fff;color:var(--main);box-shadow:inset 0 0 0 2px var(--main)}.d .b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #a3b4c6}
+.b[aria-pressed=true]{background:var(--p);color:#fff;box-shadow:none}.d .b[aria-pressed=true]{background:#fff;color:var(--main);box-shadow:none}
+.b:disabled{opacity:.45;cursor:default}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:.7em}
+input[type=range]{accent-color:var(--p);height:44px;flex:1 1 180px;width:100%}.d input[type=range]{accent-color:var(--acc)}
+.n{white-space:nowrap}.az{display:inline-block;vertical-align:middle;font-size:.62em;line-height:1.08;text-align:right;margin-right:1px}.az i{display:block;font-style:normal}
+.P{color:var(--p)}.N{color:var(--n)}.nw{white-space:nowrap}
+.big{font:800 2.1em/1.15 Lexend,Arial,sans-serif;color:var(--main);display:block}.d .big{color:var(--acc)}
+.f{font:700 1.5em/1.35 Lexend,Arial,sans-serif;color:var(--main);background:var(--pale);border-radius:12px;padding:.4em .7em;margin:0 0 .5em}
+.k .f{background:#fff}
+table{border-collapse:collapse;width:100%}td,th{border-top:2px solid var(--line);padding:.4em .6em .4em 0;text-align:left}tr:first-child>*{border-top:0}
+small{font-size:max(14px,.78em)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.7em}.num b{display:block;font:800 1.7em/1.1 Lexend,Arial,sans-serif}.num span{font-size:max(14px,.85em)}
+/* bìa */
+.cov{position:relative}.cov>canvas{position:absolute;inset:0;width:100%;height:100%}.cov>div{position:relative;margin:auto auto 0;pointer-events:none}.cov .b{pointer-events:auto}
+.cov p{max-width:34em;font-size:1.12em}
+/* mở từng phần */
+.rv{border:0;border-radius:14px;background:var(--pale);padding:1em 1.1em;text-align:left;display:flex;flex-direction:column;gap:.5em;font-weight:500}
+.k .rv{background:#fff}.rv strong{font:700 1.2em/1.25 Lexend,Arial,sans-serif;color:var(--main)}
+.rv .a{visibility:hidden}.rv.on .a{visibility:visible}.rv .t{font-weight:700;color:var(--p)}.rv.on .t{display:none}.rv svg{width:100%;display:block}
+.op{display:grid;gap:10px;margin-top:.6em}.op button{min-height:50px;text-align:left;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:.55em .9em;font-weight:600}
+.op button:hover:not(:disabled){border-color:var(--main)}.op button:disabled{cursor:default}.op .g{background:var(--ok);border-color:var(--ok);color:#fff}.op .w{background:var(--no);border-color:var(--no);color:#fff}
+.fb{margin-top:.7em;padding:.6em .9em;border-radius:12px;background:var(--pale)}.fb:empty{display:none}.fb.g{background:var(--ok);color:#fff}.fb.w{background:var(--no);color:#fff}.k .fb:not(.g,.w){background:#fff}
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:.2em .8em;align-items:center;margin-bottom:.8em}.bar i{display:block;height:2em;border-radius:6px;min-width:2px}.bar span{grid-column:2;font-size:.9em}
+/* infographic */
+.ig{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink)}
+.ig header{background:var(--main);color:#fff;padding:1em 1.4em .4em}.ig header h2{color:#fff;margin:0 0 .2em}.ig header p{margin:0}.ig svg text{font:700 19px 'Be Vietnam Pro',Arial,sans-serif}
+.ig .ob{background:var(--main2);color:#fff;padding:.8em 1.4em}.ig .ob b.h{color:var(--acc);display:block}
+.ig .bd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1em 2em;padding:1.1em 1.4em}
+.ig .wr{background:var(--acc);padding:.9em 1.4em}.ig .wr ul{columns:2;column-gap:2.4em}.ig .wr li{break-inside:avoid}.ig p{margin-bottom:.35em}
+.ig .f{font-size:1.25em}.ig .sym{font-size:4.6em}
+u{text-decoration:none}.hide u{background:#141c26;color:transparent!important;border-radius:5px;cursor:pointer}.hide u *{color:transparent!important}.hide u.on,.hide u.on *{background:none;color:inherit!important}
+/* bài mẫu, luyện tập */
+ol.sp{list-style:none;margin:0;padding:0}ol.sp li{background:#fff;border-radius:12px;padding:.6em 1em;margin-bottom:.5em}ol.sp b{color:var(--p)}
+.qn{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8em}.qn button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700}.qn button[aria-current=true]{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.qn .g{background:var(--ok);color:#fff}.qn .w{background:var(--no);color:#fff}.qn .h{background:var(--acc)}
+.qt{font-size:1.2em;font-weight:600;line-height:1.4}.op.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5em 1em;align-items:center;border-top:2px solid var(--line);padding:.5em 0}.ds .op{grid-template-columns:repeat(2,84px);margin:0}.ds .op button{text-align:center;padding:0}.ds small{grid-column:1/-1;font-size:.9em}
+.in{width:150px;min-height:48px;border:2px solid var(--main);border-radius:10px;background:#fff;padding:4px 12px;font-weight:700;font-size:1.15em}
+/* trò chơi */
+.tm{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:.6em}.tm div{flex:1 1 110px;background:var(--main2);border-radius:12px;padding:.35em .8em;border:3px solid transparent}.tm .on{border-color:var(--acc)}.tm b{display:block;font:800 1.5em/1.1 Lexend,Arial,sans-serif}
+.tb{height:10px;border-radius:9px;background:var(--main2);overflow:hidden;margin-bottom:.6em}.tb i{display:block;height:100%;background:var(--acc)}
+.ar{position:relative;background:#16202b;border-radius:14px;overflow:hidden;min-height:clamp(250px,42vh,520px);display:grid;padding:14px}.ar canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tg{width:58%;margin-left:auto;display:grid;gap:10px;grid-auto-rows:1fr}.tg button{border:3px solid #a3b4c6;border-radius:999px;background:var(--main);color:#fff;font-weight:700;padding:.3em 1.2em;min-height:50px;text-align:left}.tg button:hover:not(:disabled){background:var(--main2);border-color:var(--acc)}.tg button:disabled{cursor:default}.tg .g{background:var(--ok);border-color:#8dffc0}.tg .w{background:var(--no);border-color:#ff9c9c}
+.d .fb:not(.g,.w){background:var(--main2)}@media(max-width:820px){.tg{width:70%}.tg button{border-radius:16px;padding:.3em .8em}}
+/* thanh điều khiển */
+#nt{background:var(--acc);padding:10px max(16px,3.4vw);max-height:34vh;overflow:auto}#nt p{margin:0}
+footer{background:#16202b;color:#fff;display:flex;gap:8px;padding:7px 12px;align-items:center;font-size:16px;border-top:4px solid var(--main2)}
+footer button,footer select{min-height:44px;border:0;border-radius:10px;background:var(--main2);color:#fff;font-weight:600;padding:0 14px}footer select{flex:1 1 60px;max-width:460px}#nx{background:var(--acc);color:var(--ink)}#pg{margin-right:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:inherit;font-weight:700}
+@media(max-width:820px){.s>div{margin-block:0}.cov>div{margin-top:auto}.two,.two.eq,.three,.ig .bd,.op.c2{grid-template-columns:minmax(0,1fr)}.ig .wr ul{columns:1}#fs{display:none}.iso{gap:8px}.iso div{padding:.5em .2em;font-size:14px}.iso svg{height:90px}.num b{font-size:1.4em}.rv .a{visibility:visible}.rv .t{display:none}.cnt{grid-template-columns:5.5em 44px minmax(0,1fr) 44px 2em}}
+@media(max-width:480px){#nb{font-size:0;padding:0 12px}#nb::after{content:"Gợi ý";font-size:15px}#pg{display:none}footer button{padding:0 11px}}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3em .9em;align-items:center;border-top:2px solid var(--line);padding:.4em 0}.cl:first-child{border-top:0}.cl .r{margin:0;gap:6px;flex-wrap:nowrap}.cl button{min-height:44px;padding:0 .7em;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-weight:600;font-size:max(14px,.86em)}.cl .g{background:var(--ok);border-color:var(--ok);color:#fff}.cl .w{background:var(--no);border-color:var(--no);color:#fff}.cl small{grid-column:1/-1}
+.d .cl{border-color:var(--main2)}
+.v{position:relative;display:inline-block;font-style:normal}.v::after{content:"→";position:absolute;left:50%;top:-.62em;transform:translateX(-50%) scaleX(1.1);font-size:.66em;line-height:1;font-weight:700}
+.bx{background:var(--pale);border-radius:14px;padding:.8em 1.1em;margin-bottom:.8em}.k .bx{background:#fff}.d .bx{background:var(--main2)}.bx p:last-child{margin:0}
+.d .f{background:var(--main2);color:#fff}.d td,.d th{border-color:var(--main2)}td.q,th.q{text-align:right;font-variant-numeric:tabular-nums;padding-right:0}
+label b{font-variant-numeric:tabular-nums}label{display:block}.r label,.ds label{display:inline}
+.lb b{float:right;white-space:nowrap;margin-left:1em}
+input[type=range]{display:block}
+.o0{--t:#ffc928}.o1{--t:#7db4ff}.o2{--t:#8dffc0}.o3{--t:#ff9c9c}
+.tm div{border-color:transparent}.tm i{display:inline-block;width:.75em;height:.75em;border-radius:50%;background:var(--t);margin-right:.4em}
+.gs{position:relative;background:#16202b;border-radius:14px;overflow:hidden;height:clamp(150px,31vh,420px);margin-bottom:.6em}.gs canvas{position:absolute;inset:0;width:100%;height:100%}
+#gx .qt{margin-bottom:.4em}#gx .op{margin-top:.3em}#gx .op button{color:var(--ink)}#gx .op .g,#gx .op .w{color:#fff}
+.uv{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.uv button{aspect-ratio:1;border:0;border-radius:14px;background:var(--main2);color:#dde6ee;font-weight:800;padding:0}.uv button:hover:not(:disabled){background:#5a6f85}.uv button:disabled{cursor:default}.uv [class*=o]{background:var(--t);color:var(--ink)}.uv .x{background:#16202b;color:#6b7f93}.uv .se{outline:4px solid #fff}
+.mt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:10px}.mt button{min-height:64px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-weight:600;padding:.5em .8em}.mt .se{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.mt .g{background:var(--ok);color:#fff;border-color:var(--ok)}
+.ig header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1em 2em;align-items:center;padding-block:.8em}.ig header svg{width:100%;display:block;max-height:30vh}.ig .bd{gap:.8em 2em;padding:.9em 1.4em}.ig .ob{padding:.65em 1.4em}.ig .wr{padding:.7em 1.4em}
+.ig svg text{fill:#fff}
+@media(max-width:820px){.ig header{grid-template-columns:minmax(0,1fr)}.cl{grid-template-columns:minmax(0,1fr)}.cl .r{flex-wrap:wrap}.uv{gap:5px}.gs{height:190px}}
+.r+label.lb{margin-top:.7em}.r+p{margin-top:.6em}
+.ov{text-decoration:overline}
+</style></head><body>
+<main id="m" tabindex="-1">
+
+<section class="s d cov" id="mo-dau" data-t="Mở đầu"><canvas id="c0" aria-hidden="true"></canvas><div>
+<p><b>Team Vật lí cô Chang Chang</b><br>Vật lí 10, Chương I Mở đầu</p>
+<h1>Bài 1. Làm quen với Vật&nbsp;lí</h1>
+<p style="margin-top:.7em">Hòn đá và tờ giấy cùng rơi, vật nào chạm đất trước? Người ta đã cãi nhau về câu này gần hai nghìn năm.</p>
+<div class="r"><button class="b" data-go="khoi-dong">Vào bài học</button><button class="b o" data-go="infographic">Infographic tóm tắt</button><button class="b o" data-go="tro-choi">Trò chơi</button><button class="b o" data-go="luyen-tap">Luyện tập</button></div></div></section>
+
+<section class="s d" id="khoi-dong" data-t="Khởi động: Aristotle hay Galilei?"><div>
+<h2>Vật nặng có rơi nhanh hơn vật nhẹ không?</h2>
+<div class="two"><div class="st"><canvas id="c1" aria-label="Hòn đá và tờ giấy được thả rơi cùng lúc"></canvas></div><div>
+<p>Aristotle dùng <b>suy luận</b> và cho rằng vật nặng rơi nhanh hơn. Galilei quyết định <b>làm thí nghiệm</b>.</p>
+<div class="r" id="k1" style="margin:0 0 .6em"><button class="b o">Đá và giấy phẳng</button><button class="b o">Đá và giấy vo tròn</button><button class="b o">Trong chân không</button></div><button class="b" id="g1">Thả cùng lúc</button>
+<p style="margin-top:.8em">Điều gì làm tờ giấy phẳng rơi chậm?</p><div class="op" data-ask><button data-v="0">Nó nhẹ hơn hòn đá</button><button data-v="1">Lực cản của không khí</button></div><div class="fb" role="status" data-ok="Vo tròn lại, khối lượng vẫn vậy mà rơi nhanh hơn hẳn. Thí nghiệm giúp ta phân biệt được hai nguyên nhân." data-no="Giấy vo tròn vẫn nhẹ như cũ. Thả thử xem."></div></div></div></div></section>
+
+<section class="s d" id="doi-tuong" data-t="Vật lí nghiên cứu gì?"><div>
+<h2>Từ hạt nhân tới thiên hà: đâu cũng có Vật lí</h2>
+<div class="two"><div class="st"><canvas id="c2" aria-label="Hình minh hoạ các vật ở những cấp độ kích thước khác nhau"></canvas></div><div>
+<label for="z2" class="lb">Kéo để phóng to, thu nhỏ <b id="z2o"></b></label><input type="range" id="z2" min="0" max="7" value="3"><p id="r2"></p>
+<div class="bx"><p><b>Đối tượng nghiên cứu:</b> các dạng vận động của <b>vật chất</b> và <b>năng lượng</b>.</p></div><p><b>Mục tiêu:</b> khám phá quy luật tổng quát nhất chi phối sự vận động của vật chất và năng lượng, cũng như tương tác giữa chúng ở mọi cấp độ: <b>vi mô</b> và <b>vĩ mô</b>.</p></div></div></div></section>
+
+<section class="s k" id="giai-doan" data-t="Ba giai đoạn phát triển"><div>
+<h2>Sự kiện này thuộc giai đoạn nào?</h2>
+<div class="two eq top"><div id="gd"></div><div><div class="bx"><h3>1. Tiền Vật lí</h3><p>Từ thời cổ đại tới thế kỉ XVI. Dựa vào quan sát và suy luận chủ quan.</p></div><div class="bx"><h3>2. Vật lí cổ điển</h3><p>Từ thế kỉ XVII tới cuối thế kỉ XIX. Dùng <b>phương pháp thực nghiệm</b> để tìm hiểu thế giới tự nhiên.</p></div><div class="bx"><h3>3. Vật lí hiện đại</h3><p>Từ cuối thế kỉ XIX tới nay. Tập trung vào các <b>mô hình lí thuyết</b> tìm hiểu thế giới vi mô, dùng thí nghiệm để kiểm chứng.</p></div></div></div></div></section>
+
+<section class="s k" id="vai-tro" data-t="Vật lí với khoa học và công nghệ"><div>
+<h2>Bốn cuộc cách mạng công nghiệp đều có Vật lí mở đường</h2><div id="vt"></div><p style="margin-top:.7em">Vật lí là cơ sở của nhiều ngành khoa học tự nhiên và công nghệ. Mặt khác, ứng dụng không đúng cách có thể gây ô nhiễm, cạn kiệt tài nguyên, vũ khí huỷ diệt.</p></div></section>
+
+<section class="s d" id="thuc-nghiem" data-t="Phương pháp thực nghiệm"><div>
+<h2>Con lắc dao động nhanh hay chậm do đâu?</h2>
+<div class="two"><div class="st"><canvas id="c3" aria-label="Con lắc đơn dao động kèm đồng hồ đo thời gian mười dao động"></canvas></div><div>
+<p><b>Dự đoán của em:</b> một dao động lâu hay nhanh do gì? Mỗi lần đo chỉ đổi <b>một</b> yếu tố.</p>
+<label for="l3" class="lb">Chiều dài dây <b id="l3o"></b></label><input type="range" id="l3" min="20" max="120" step="10" value="60"><label for="m3" class="lb">Khối lượng quả nặng <b id="m3o"></b></label><input type="range" id="m3" min="50" max="250" step="50" value="100"><label for="a3" class="lb">Góc lệch ban đầu <b id="a3o"></b></label><input type="range" id="a3" min="4" max="10" value="8"><button class="b" id="g3">Đo 10 dao động</button><p id="r3" style="margin-top:.6em"></p>
+<div class="op" data-ask><button data-v="0">Phụ thuộc khối lượng</button><button data-v="1">Phụ thuộc chiều dài dây</button></div><div class="fb" role="status" data-ok="Dây dài gấp 4 thì thời gian một dao động gấp 2. Đổi khối lượng thì kết quả không đổi." data-no="Giữ nguyên dây, đổi khối lượng rồi đo lại."></div></div></div></div></section>
+
+<section class="s k" id="cac-buoc" data-t="Năm bước của phương pháp thực nghiệm"><div>
+<h2>Sắp năm bước của phương pháp thực nghiệm</h2><div id="tt"></div><p style="margin-top:.8em">Nếu kết quả thí nghiệm không khớp dự đoán, ta quay lại đưa ra <b>dự đoán mới</b> rồi kiểm tra tiếp.</p></div></section>
+
+<section class="s k" id="mo-hinh" data-t="Phương pháp mô hình"><div>
+<h2>Không nhìn thấy, không chạm tới: hãy dùng mô hình</h2><div class="two eq top"><div id="mh"></div><div><div class="bx"><h3>Mô hình vật chất</h3><p>Vật thu nhỏ hoặc phóng to của vật thật.</p></div><div class="bx"><h3>Mô hình lí thuyết</h3><p>Hình ảnh tưởng tượng giúp giải thích, như chất điểm, tia sáng.</p></div><div class="bx"><h3>Mô hình toán học</h3><p>Công thức, phương trình, đồ thị mô tả hiện tượng.</p></div><p>Mô hình phải <b>đơn giản hơn</b> vật thật, và được kiểm tra bằng thực nghiệm.</p></div></div></div></section>
+
+<section class="s k" id="infographic" data-t="Infographic tóm tắt"><div>
+<div class="r" style="margin:0 0 .6em"><button class="b" id="hd">Che từ khoá để tự nhớ</button><span id="ht" hidden>Chạm vào từng ô đen để mở.</span></div>
+<div class="ig" id="ig"><header><div><h2>Làm quen với Vật lí</h2><p>Nghiên cứu các dạng vận động của <u>vật chất và năng lượng</u>.</p></div><svg id="isvg" viewBox="0 0 640 190" role="img" aria-label="Nguyên tử, con người và hệ hành tinh"></svg></header>
+<div class="ob three"><div><b class="h">Tiền Vật lí</b>Quan sát và <u>suy luận chủ quan</u>.</div><div><b class="h">Vật lí cổ điển</b>Dùng <u>thực nghiệm</u>, từ thế kỉ XVII.</div><div><b class="h">Vật lí hiện đại</b>Mô hình lí thuyết, thế giới <u>vi mô</u>.</div></div>
+<div class="bd"><div><h3>Mục tiêu</h3><p>Tìm <u>quy luật tổng quát nhất</u> chi phối vật chất, năng lượng và tương tác giữa chúng.</p></div><div><h3>Phương pháp thực nghiệm</h3><p>Vấn đề → quan sát → <u>dự đoán</u> → thí nghiệm → kết luận.</p></div><div><h3>Phương pháp mô hình</h3><p>Mô hình <u>vật chất</u>, <u>lí thuyết</u>, <u>toán học</u>.</p></div>
+<div><h3>Cách mạng công nghiệp 1</h3><p><u>Máy hơi nước</u>, thay sức người.</p></div><div><h3>Lần 2 và 3</h3><p><u>Điện năng</u>; rồi bán dẫn, <u>tự động hoá</u>.</p></div><div><h3>Lần 4</h3><p>Trí tuệ nhân tạo, robot, <u>Internet toàn cầu</u>.</p></div></div>
+<div class="wr"><h3>Dễ nhầm</h3><ul><li>Vật nặng không tự nhiên rơi nhanh hơn: khác nhau là do lực cản.</li><li>Dự đoán chưa phải kết luận, phải kiểm tra.</li><li>Mỗi lần thí nghiệm chỉ đổi một yếu tố.</li><li>Quả địa cầu là mô hình vật chất, không phải mô hình lí thuyết.</li></ul></div></div></div></section>
+
+<section class="s k" id="bai-mau" data-t="Bài mẫu giải từng bước"><div>
+<h2>Bài mẫu: nghĩ trước, rồi mở từng bước</h2><div class="r" id="xt" style="margin:0 0 .8em"></div><p class="qt" id="xq"></p><ol class="sp" id="xs"></ol><button class="b" id="xn">Mở bước tiếp theo</button></div></section>
+
+<section class="s d" id="tro-choi" data-t="Trò chơi: Hành trình tới các vì sao"><div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;margin-bottom:.5em"><h2 style="margin:0">Hành trình tới các vì sao</h2><button class="b o" id="gs">Tắt tiếng</button></div><div id="gx"></div></div></section>
+
+<section class="s" id="luyen-tap" data-t="Luyện tập 17 câu"><div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between"><h2 style="margin-bottom:.3em">Luyện tập</h2><span><b id="sc"></b> &nbsp;<button class="b o" id="rs">Làm lại từ đầu</button></span></div>
+<div class="qn" id="qn"></div><div id="qb"></div><div class="r"><button class="b o" id="qp">Câu trước</button><button class="b" id="qx">Câu tiếp</button></div></div></section>
+
+<section class="s y" id="ve-nha" data-t="Vận dụng và về nhà"><div>
+<h2>Vận dụng: một câu hỏi, một thí nghiệm</h2>
+<div class="two eq top"><div><p><b>Nhóm 4 bạn, làm trong một tuần:</b></p><ul><li>Chọn một câu hỏi, ví dụ: nước nóng nguội nhanh hơn khi thổi hay khi khuấy?</li><li>Viết dự đoán trước khi làm.</li><li>Thiết kế thí nghiệm chỉ thay đổi một yếu tố, ghi bảng số liệu.</li><li>Kết luận: dự đoán đúng hay sai? Sai cũng là một kết quả tốt.</li></ul></div>
+<div><p><b>Về nhà</b></p><ul><li>Che từ khoá trên infographic và tự nhớ lại.</li><li>Làm lại các câu luyện tập còn sai.</li></ul><p style="margin-top:1em"><b>Nghĩ trước cho Bài 2:</b> trong phòng thực hành, những thứ nào có thể làm em bị thương?</p></div></div></div></section>
+</main>
+<div id="nt" hidden></div>
+<footer><button id="pv" aria-label="Trang trước">Trước</button><button id="nx">Tiếp</button><select id="sl" aria-label="Chọn trang"></select><span id="pg"></span><button id="nb" aria-pressed="false">Gợi ý giáo viên</button><button id="fs">Toàn màn hình</button></footer>
+<script>{
+"use strict";let NOTE={};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* ^(mũ), _(chỉ số dưới), ~F~ vectơ */
+const nu=s=>s.replace(/¯(.)/g,'<span class=ov>$1</span>').replace(/(\d) (?=\d{3}(?!\d))(?![^<]*>)/g,"$1\u00a0").replace(/\^\(([^)]*)\)/g,'<sup>$1</sup>').replace(/_\(([^)]*)\)/g,'<sub>$1</sub>').replace(/~([A-Za-zΔđ]+)~/g,'<span class=v>$1</span>');
+const m=$('#m');$$('.s>div',m).forEach(d=>d.innerHTML=nu(d.innerHTML));
+const fmt=(v,d=1)=>{let s=Math.abs(v).toFixed(d);const neg=v<0&&+s!==0;const[a,b]=s.split('.');return(neg?'−':'')+a.replace(/\B(?=(\d{3})+$)/g,'\u202f')+(b?','+b:'');};
+/* bỏ số 0 thừa sau dấu phẩy */
+const fx=(v,d=2)=>{const s=fmt(v,d);return s.includes(',')?s.replace(/,?0+$/,''):s;};
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={p:'#f0525c',n:'#5b98ea',y:'#ffc928',w:'#fff',m:'#b4c4d4',bg:'#16202b',mid:'#3d5064',a:'#ff9c9c',g:'#8dffc0',gr:'#2c3c4d'};
+const TC=['#ffc928','#7db4ff','#8dffc0','#ff9c9c'];
+/* ===== điều khiển trang ===== */
+const S=$$('.s'),TICK={},at=id=>S.findIndex(s=>s.id===id);let cur=0;
+$('#sl').innerHTML=S.map((s,i)=>`<option value="${i}">${i+1}. ${s.dataset.t}</option>`).join('');
+const ui=()=>{$('#sl').value=cur;$('#pg').textContent=`${cur+1} / ${S.length}`;$('#pv').disabled=!cur;$('#nx').disabled=cur===S.length-1;$('#nt').innerHTML=`<p>${nu(NOTE[S[cur].id]||'')}</p>`;try{history.replaceState(null,'','#'+S[cur].id);}catch{}};
+const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const f=q||calm||Math.abs(i-cur)>1;cur=i;m.scrollTo({left:i*m.clientWidth,behavior:f?'instant':'smooth'});ui();};
+let st;m.addEventListener('scroll',e=>{if(e.target!==m)return;clearTimeout(st);st=setTimeout(()=>{const i=Math.round(m.scrollLeft/m.clientWidth);if(i!==cur){cur=i;ui();}},140);});
+const roM=new ResizeObserver(()=>m.scrollTo({left:cur*m.clientWidth,behavior:'instant'}));roM.observe(m);
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#sl').onchange=e=>go(+e.target.value);
+$$('[data-go]').forEach(b=>b.onclick=()=>go(at(b.dataset.go)));
+$('#nb').onclick=()=>{const n=$('#nt');n.hidden=!n.hidden;$('#nb').setAttribute('aria-pressed',!n.hidden);};
+$('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen())?.catch?.(()=>{});};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d);}});
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)go(i,1);};addEventListener('hashchange',byHash);
+/* ===== hỗ trợ vẽ ===== */
+const mk=(id,w,h,vh)=>{const c=$(id),x=c.getContext('2d');c.style.aspectRatio=w+'/'+h;c.parentElement.style.cssText+=`;max-width:${(vh*w/h).toFixed(1)}vh;width:100%;margin-inline:auto`;x.fit=()=>{const cw=c.clientWidth,k=Math.min(2,devicePixelRatio||1),W=Math.round(cw*k);if(c.width!==W){c.width=W;c.height=Math.round(W*h/w);}x.setTransform(c.width/w,0,0,c.height/h,0,0);x.s=Math.min(1,cw/w);x.fillStyle=C.bg;x.fillRect(0,0,w,h);};x.pos=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height];};return x;};
+/* mô phỏng: chỉ chạy khi trang chứa nó đang mở */
+const sim=(id,w,h,vh,f)=>{const x=mk(id,w,h,vh),i=S.indexOf($(id).closest('.s')),o=TICK[i];TICK[i]=dt=>{o?.(dt);x.fit();f(x,dt);};return x;};
+/* bìa: khung vẽ nửa trên, f(x,W,H,t,dt) */
+const cover=f=>{const c=$('#c0'),x=c.getContext('2d');let t=0;TICK[0]=dt=>{const k=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight;if(c.width!==Math.round(W*k)||c.height!==Math.round(H*k)){c.width=Math.round(W*k);c.height=Math.round(H*k);}t+=calm?0:dt;x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.save();f(x,W,H*.44,t,dt);x.restore();};};
+const T=(x,s,a,b,o={})=>{const z=Math.min((o.z||17)*1.7,(o.z||17)/(x.s||1));x.font=`${o.b||600} ${z}px "Be Vietnam Pro",Arial,sans-serif`;x.fillStyle=o.c||C.w;x.textAlign=o.al||'left';x.textBaseline='middle';x.fillText(s,a,b);};
+const dot=(x,a,b,r,c)=>{x.beginPath();x.arc(a,b,Math.max(0,r),0,7);x.fillStyle=c;x.fill();};
+const ball=(x,a,b,r,c)=>{dot(x,a,b,r,c);if(r>4)dot(x,a-r*.3,b-r*.32,r*.28,'#ffffff90');};
+const ln=(x,p,c,w=2)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.strokeStyle=c;x.lineWidth=w;x.lineJoin=x.lineCap='round';x.stroke();};
+const dash=(x,p,c,w=2)=>{x.setLineDash([7,7]);ln(x,p,c,w);x.setLineDash([]);};
+const pl=(x,p,c)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.closePath();x.fillStyle=c;x.fill();};
+const bx=(x,a,b,w,h,c,r=6)=>{x.beginPath();x.roundRect(a,b,Math.max(0,w),Math.max(0,h),Math.min(r,Math.max(0,w)/2,Math.max(0,h)/2));x.fillStyle=c;x.fill();};
+/* mũi tên từ (a,b), độ dài (dx,dy), nhãn có dấu vectơ nếu o.v */
+const arr=(x,a,b,dx,dy,c,s,o={})=>{const L=Math.hypot(dx,dy);if(L<3)return;const ux=dx/L,uy=dy/L,h=Math.min(16,L*.5),w=o.w||5,X=a+dx,Y=b+dy;ln(x,[[a,b],[X-ux*h*.8,Y-uy*h*.8]],c,w);pl(x,[[X,Y],[X-ux*h-uy*h*.55,Y-uy*h+ux*h*.55],[X-ux*h+uy*h*.55,Y-uy*h-ux*h*.55]],c);if(s){const q=o.p||[ux*20-uy*4,uy*20+ux*4],tx=X+q[0],ty=Y+q[1];T(x,s,tx,ty,{c,al:'center',z:o.z||20,b:700});if(o.v!==0){const k=Math.min(1.7,1/(x.s||1)),z=(o.z||20)*k,ww=z*.34,y0=ty-z*.68,x0=tx-(s.length>1?z*.18:0);ln(x,[[x0-ww,y0],[x0+ww,y0]],c,1.8*k);ln(x,[[x0+ww-4*k,y0-3.5*k],[x0+ww,y0],[x0+ww-4*k,y0+3.5*k]],c,1.8*k);}}};
+const crate=(x,a,b,s,c='#c98a3c')=>{bx(x,a-s/2,b-s,s,s,c,s*.06);ln(x,[[a-s*.4,b-s*.9],[a+s*.4,b-s*.1]],'#8a5a20',s*.06);ln(x,[[a+s*.4,b-s*.9],[a-s*.4,b-s*.1]],'#8a5a20',s*.06);x.strokeStyle='#8a5a20';x.lineWidth=s*.07;x.strokeRect(a-s*.46,b-s*.96,s*.92,s*.92);};
+const wheel=(x,a,b,r,t=0)=>{dot(x,a,b,r,'#0a0f15');dot(x,a,b,r*.55,'#cfd6de');ln(x,[[a-Math.cos(t)*r*.5,b-Math.sin(t)*r*.5],[a+Math.cos(t)*r*.5,b+Math.sin(t)*r*.5]],'#6b7480',r*.16);};
+const car=(x,a,b,s,c=C.p,t=0)=>{pl(x,[[a-s*.28,b-s*.36],[a-s*.16,b-s*.56],[a+s*.14,b-s*.56],[a+s*.3,b-s*.36]],c);pl(x,[[a-s*.2,b-s*.37],[a-s*.12,b-s*.5],[a-s*.01,b-s*.5],[a-s*.01,b-s*.37]],'#d6ecff');pl(x,[[a+s*.03,b-s*.37],[a+s*.03,b-s*.5],[a+s*.11,b-s*.5],[a+s*.21,b-s*.37]],'#d6ecff');bx(x,a-s*.5,b-s*.38,s,s*.26,c,s*.08);dot(x,a+s*.47,b-s*.27,s*.035,C.y);wheel(x,a-s*.28,b-s*.11,s*.11,t);wheel(x,a+s*.28,b-s*.11,s*.11,t);};
+/* người: (a,b) là điểm đặt chân, s là chiều cao, h là vị trí hai bàn tay tính từ vai */
+const man=(x,a,b,s,c=C.n,h=[[.2,.1],[.24,.14]],leg=.1,lean=0)=>{const X=a+lean*s,ys=b-s*.74,yh=b-s*.42;const w=s*.085;ln(x,[[a-leg*s,b],[a-leg*s*.3,b-s*.2],[a+lean*s*.4,yh]],'#26324f',w);ln(x,[[a+leg*s,b],[a+leg*s*.9,b-s*.22],[a+lean*s*.4,yh]],'#34446b',w);ln(x,[[a+lean*s*.4,yh],[X,ys]],c,s*.15);h.forEach(q=>ln(x,[[X,ys+s*.03],[X+q[0]*s*.5+(q[1]>0?0:s*.03),ys+q[1]*s*.5+s*.05],[X+q[0]*s,ys+q[1]*s]],'#f3c19b',w*.8));dot(x,X+lean*s*.25,b-s*.89,s*.1,'#f3c19b');x.beginPath();x.arc(X+lean*s*.25,b-s*.91,s*.105,Math.PI,0);x.fillStyle='#3a1f16';x.fill();};
+const spring=(x,x1,y1,x2,y2,n,r,c='#cfd6de',w=3.5)=>{const L=Math.hypot(x2-x1,y2-y1)||1,ux=(x2-x1)/L,uy=(y2-y1)/L,p=[[x1,y1]],e=Math.min(10,L*.08);for(let i=0;i<=n*2;i++){const d=e+(L-2*e)*i/(n*2),k=i===0||i===n*2?0:i%2?r:-r;p.push([x1+ux*d-uy*k,y1+uy*d+ux*k]);}p.push([x2,y2]);ln(x,p,c,w);};
+const tree=(x,a,b,s)=>{bx(x,a-s*.05,b-s*.45,s*.1,s*.45,'#7a4a2b',2);dot(x,a,b-s*.66,s*.28,'#2f8f57');dot(x,a-s*.16,b-s*.5,s*.2,'#2a7f4d');dot(x,a+s*.17,b-s*.52,s*.2,'#37a165');};
+const house=(x,a,b,w,h,on,c='#1f2d3a')=>{bx(x,a,b-h,w,h,c,3);const n=Math.max(1,w/16|0),r=Math.max(1,h/20|0);for(let i=0;i<n;i++)for(let j=0;j<r;j++)bx(x,a+(i+.5)*w/n-3.5,b-h+8+j*18,7,9,on(i,j)?C.y:'#43576a',1);};
+/* đồ thị: trả về hàm đổi (giá trị x, giá trị y) thành toạ độ trên hình */
+const gr=(x,o)=>{const P=(a,b)=>[o.l+o.w*a/o.X,o.t+o.h-o.h*b/o.Y];(o.yt||[]).forEach(v=>{ln(x,[P(0,v),P(o.X,v)],'#324457',1);T(x,o.yf?o.yf(v):fx(v),o.l-9,P(0,v)[1],{al:'right',c:C.m,z:15});});(o.xt||[]).forEach(v=>{ln(x,[P(v,0),P(v,o.Y)],'#27363f',1);T(x,o.xf?o.xf(v):fx(v),P(v,0)[0],o.t+o.h+17,{al:'center',c:C.m,z:15});});ln(x,[[o.l,o.t-6],[o.l,o.t+o.h],[o.l+o.w+6,o.t+o.h]],C.w,2.5);T(x,o.yl,o.l+(o.ylx??-4),o.t-20,{c:C.m,z:15});T(x,o.xl,o.l+o.w+4,o.t+o.h+(o.xly??36),{al:'right',c:C.m,z:15});return P;};
+const fn=(x,P,f,a,b,c,w=3.5,n=80)=>ln(x,Array.from({length:n+1},(_,i)=>{const v=a+(b-a)*i/n;return P(v,f(v));}),c,w);
+const key=(x,s,a,b,c)=>{dot(x,a,b,7,c);T(x,s,a+14,b,{z:15});};
+/* thanh năng lượng thẳng đứng */
+const vbar=(x,a,b,w,h,u,c,s,v)=>{bx(x,a,b-h,w,h,C.gr,6);const k=Math.max(0,Math.min(1,u))*h;if(k>1)bx(x,a,b-k,w,k,c,6);T(x,s,a+w/2,b+17,{al:'center',z:15,c});if(v)T(x,v,a+w/2,b-h-15,{al:'center',z:15});};
+/* ===== các hoạt động dùng chung ===== */
+const V=id=>+$(id).value,out=(id,s)=>{const e=$(id);if(e.dataset.h!==s){e.dataset.h=s;e.innerHTML=nu(s);}};
+const on=(ids,f)=>{ids.split(' ').forEach(i=>$(i).addEventListener('input',()=>f()));f();};
+const pick=(id,f,i=0)=>{const B=$$(id+' button'),s=j=>{B.forEach((b,k)=>b.setAttribute('aria-pressed',k===j));f(j);};B.forEach((b,j)=>b.onclick=()=>s(j));s(i);return s;};
+$$('[data-ask]').forEach(d=>{const f=d.nextElementSibling;d.onclick=e=>{const b=e.target.closest('button');if(!b)return;const ok=b.dataset.v==='1';$$('button',d).forEach(q=>q.className=q===b?(ok?'g':'w'):'');f.className='fb '+(ok?'g':'');f.innerHTML=(ok?'<b>Đúng.</b> ':'<b>Nghĩ lại nhé.</b> ')+(ok?f.dataset.ok:f.dataset.no);d.dispatchEvent(new CustomEvent('pick',{detail:ok}));};});
+$$('.rv').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+/* phân loại: mỗi dòng [nội dung, chỉ số nhóm đúng, lời giải thích] */
+const clas=(id,cats,L)=>{const d=$(id);d.innerHTML=L.map((q,i)=>`<div class="cl"><span>${nu(q[0])}</span><div class="r">${cats.map((c,j)=>`<button data-i="${i}" data-j="${j}">${nu(c)}</button>`).join('')}</div><small hidden></small></div>`).join('');d.onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,ok=+b.dataset.j===L[i][1],r=b.closest('.cl');$$('button',r).forEach(q=>q.className=q===b?(ok?'g':'w'):'');const s=$('small',r);s.hidden=!ok||!L[i][2];s.innerHTML=nu(L[i][2]||'');};};
+/* ghép cặp */
+const match=(id,L)=>{const d=$(id),n=L.length,o=[...Array(n).keys()].map(i=>(i*3+1)%n);const ord=new Set(o).size===n?o:[...Array(n).keys()].reverse();let s=-1;d.innerHTML=`<div class="two eq top"><div class="mt" style="grid-template-columns:1fr">${L.map((q,i)=>`<button data-a="${i}">${nu(q[0])}</button>`).join('')}</div><div class="mt" style="grid-template-columns:1fr">${ord.map(i=>`<button data-b="${i}">${nu(L[i][1])}</button>`).join('')}</div></div><div class="fb" role="status">Chạm một ô bên trái, rồi chạm ô tương ứng bên phải.</div>`;const f=$('.fb',d);d.onclick=e=>{const b=e.target.closest('button');if(!b||b.classList.contains('g'))return;if(b.dataset.a){s=+b.dataset.a;$$('[data-a]',d).forEach(q=>q.classList.toggle('se',q===b));}else if(s>=0){if(+b.dataset.b===s){b.classList.add('g');const a=$(`[data-a="${s}"]`,d);a.classList.remove('se');a.classList.add('g');f.innerHTML=$$('[data-a].g',d).length===n?'<b>Ghép đúng hết rồi.</b>':'<b>Đúng.</b> '+nu(L[s][2]||'');s=-1;}else f.innerHTML='Chưa khớp, thử ô khác.';}};};
+/* sắp thứ tự các bước: L theo đúng thứ tự, o là thứ tự hiện ra */
+const order=(id,L,o,end='Đúng thứ tự rồi.')=>{const d=$(id);let k=0;d.innerHTML='<div class="mt"></div><div class="fb" role="status"></div><div class="r"><button class="b o">Làm lại</button></div>';const f=$('.fb',d),g=$('.mt',d),w=()=>{g.innerHTML=o.map(i=>`<button data-i="${i}" class="${i<k?'g':''}">${i<k?i+1+'. ':''}${nu(L[i])}</button>`).join('');};g.onclick=e=>{const b=e.target.closest('button');if(!b||+b.dataset.i<k)return;if(+b.dataset.i===k){k++;w();f.textContent=k===L.length?end:`Đúng. Tiếp theo là bước ${k+1}?`;}else f.textContent='Chưa phải bước này. Có việc nào phải làm trước không?';};const z=()=>{k=0;w();f.textContent='Bước đầu tiên là gì?';};$('.r button',d).onclick=z;z();};
+/* cảnh trò chơi: đường đua ngang và leo lên; f(x,X,Y,cỡ,đội,t) */
+const lanes=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,h=H/n,x0=Math.min(70,W*.09),x1=W-Math.min(70,W*.1);T_.forEach((q,i)=>{const g=(i+1)*h-h*.14,X=x0+(x1-x0)*q.u,sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,0,i*h,W,h,'#ffffff14',0);if(!o.nr)bx(x,0,g,W,h*.14,o.c||C.mid,0);for(let k=0;k<=12;k++){const a=x0+(x1-x0)*k/12;ln(x,[[a,g],[a,g+h*.09]],k%3?'#ffffff50':'#ffffffb0',2);}ln(x,[[x1+14,g],[x1+14,g-h*.62]],'#fff',2.5);pl(x,[[x1+14,g-h*.62],[x1+40,g-h*.5],[x1+14,g-h*.38]],q.c);f(x,X+sh,g,Math.min(h*.72,95),q,t);});};
+const climb=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,g=H-10,top=H*.2;bx(x,0,g,W,10,o.c||C.mid,0);T_.forEach((q,i)=>{const X=W*(i+.5)/n,Y=g-(g-top)*q.u,w=Math.min(60,W/n*.3),sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,X-w*1.5,0,w*3,g,'#ffffff12',8);for(let k=0;k<=12;k++){const y=g-(g-top)*k/12;ln(x,[[X+w,y],[X+w+(k%3?8:16),y]],'#ffffff80',2);}ln(x,[[X+w,g],[X+w,top]],'#ffffff60',2);pl(x,[[X+w,top],[X+w+22,top-9],[X+w,top-18]],q.c);f(x,X+sh,Y,Math.min(H*.2,W/n*.4,60),q,t);});};
+const arc=(x,X,Y,r,a,b,c,w=3)=>{x.beginPath();x.arc(X,Y,r,a,b);x.strokeStyle=c;x.lineWidth=w;x.stroke();};
+
+/* ========== NỘI DUNG RIÊNG CỦA BÀI ========== */
+NOTE={'mo-dau':'Gợi ý chia 2 tiết: tiết 1 tới “Vật lí với khoa học và công nghệ”, tiết 2 về phương pháp nghiên cứu.',
+'khoi-dong':'6 phút. Làm thật tại lớp với quyển vở và tờ giấy. Có bài kể Galilei thả vật từ tháp Pisa; các nhà sử học chưa chắc việc này thật sự xảy ra, nên chỉ nói là ông dùng thí nghiệm.',
+'doi-tuong':'6 phút. Hỏi: ở mỗi cấp độ, Vật lí trả lời câu hỏi gì?','giai-doan':'6 phút.','vai-tro':'6 phút. Cho học sinh kể một ứng dụng và một tác hại.',
+'thuc-nghiem':'10 phút. Chia nhóm, mỗi nhóm kiểm tra một yếu tố. Kết quả đo có dao động nhỏ giống đo thật.','cac-buoc':'4 phút.','mo-hinh':'6 phút.','ve-nha':'3 phút.'};
+cover((x,W,H,t)=>{for(let i=0;i<90;i++)dot(x,(i*97.3)%W,(i*53.7)%H,.7+(i%3)*.6,`rgba(255,255,255,${.35+.3*Math.sin(t+i)})`);const c=W*.5,y=H*.52,A=Math.min(W*.42,H*1.5);dot(x,c,y,H*.15,C.y);[[.3,.9,C.a,.05],[.48,.6,C.n,.07],[.68,.42,C.p,.055],[1,.25,'#e8c48a',.1]].forEach(([k,w,col,r],i)=>{x.beginPath();x.ellipse(c,y,A*k,H*.42*k,0,0,7);x.strokeStyle='#ffffff45';x.lineWidth=1.5;x.stroke();const a=t*w+i*1.7+1,X=c+A*k*Math.cos(a),Y=y+H*.42*k*Math.sin(a);ball(x,X,Y,H*r,col);if(i===3){x.beginPath();x.ellipse(X,Y,H*.18,H*.045,-.3,0,7);x.strokeStyle='#f3dcae';x.lineWidth=4;x.stroke();}});});
+{let k=0,t=9;pick('#k1',i=>{k=i;t=9;});$('#g1').onclick=()=>t=0;sim('#c1',640,480,64,(x,dt)=>{t+=dt*(calm?10:1);const g=420,h=340,r=t<6,vac=k===2;if(vac){bx(x,110,30,420,g-20,'#ffffff10',20);x.strokeStyle=C.m;x.lineWidth=3;x.strokeRect(110,30,420,g-30);T(x,'ống đã hút hết không khí',320,50,{al:'center',z:15,c:C.m});}bx(x,0,g,640,60,C.mid,0);const fall=q=>Math.min(h,q*220*t*t);const a=r?fall(1):0,b=!r?0:k===0?Math.min(h,110*t+4*Math.sin(t*3)):k===1?fall(.94):fall(1);const y0=g-h-14;ball(x,220,y0+a,18,'#9aa3ad');const Y=y0+b;if(k===1)ball(x,420,Y+6,13,'#fff');else{const w=r&&k===0&&b<h?Math.sin(t*5)*.35:0;x.save();x.translate(420+w*50,Y+10);x.rotate(w);bx(x,-34,-3,68,6,'#fff',1);x.restore();}T(x,'đá',220,g+32,{al:'center'});T(x,'giấy',420,g+32,{al:'center'});if(r&&a>=h&&b>=h)T(x,k===0?'Đá tới trước':k===1?'Gần như cùng lúc':'Đúng cùng lúc',320,90,{al:'center',z:24,c:C.y});});}
+{const I=[['10^(−15) m','Hạt nhân nguyên tử','Vật lí hạt nhân: vì sao hạt nhân bền, năng lượng hạt nhân.'],['10^(−10) m','Nguyên tử','Vật lí nguyên tử: ánh sáng phát ra từ đâu.'],['10^(−6) m','Vi khuẩn','Quang học: kính hiển vi giúp ta nhìn thấy.'],['10^(0) m','Con người','Cơ học, nhiệt học, điện học của đời thường.'],['10^(4) m','Thành phố','Mạng điện, giao thông, truyền sóng.'],['10^(7) m','Trái Đất','Trọng lực, khí quyển, từ trường.'],['10^(11) m','Hệ Mặt Trời phía trong','Lực hấp dẫn giữ các hành tinh.'],['10^(21) m','Thiên hà','Thiên văn học và vũ trụ học.']];let t=0;on('#z2',()=>{const i=V('#z2');$('#z2o').innerHTML=nu('cỡ '+I[i][0]);out('#r2',`<b>${I[i][1]}</b> (${i<3?'cấp độ vi mô':'cấp độ vĩ mô'}). ${I[i][2]}`);});sim('#c2',640,460,62,(x,dt)=>{t+=calm?0:dt;const i=V('#z2'),c=320,y=220;if(i===0)[[0,-34],[32,-12],[20,30],[-22,30],[-34,-10],[0,2],[10,-4]].forEach((q,j)=>ball(x,c+q[0]*1.7+Math.sin(t*9+j)*2,y+q[1]*1.7,36,j%2?C.p:C.n));if(i===1){for(let j=0;j<3;j++){x.beginPath();x.ellipse(c,y,190,64,j*Math.PI/3,0,7);x.strokeStyle=C.m;x.lineWidth=2;x.stroke();const a=t*2+j*2,u=190*Math.cos(a),v=64*Math.sin(a),q=j*Math.PI/3;dot(x,c+u*Math.cos(q)-v*Math.sin(q),y+u*Math.sin(q)+v*Math.cos(q),10,C.y);}ball(x,c,y,22,C.p);}if(i===2)for(let j=0;j<5;j++){x.save();x.translate(130+j*96,y+Math.sin(t+j)*26+(j%2)*70-30);x.rotate(j+t*.2);bx(x,-42,-17,84,34,j%2?C.g:C.a,17);for(let k=0;k<3;k++)ln(x,[[42,k*8-8],[62,k*12-12+Math.sin(t*6+k)*5]],j%2?C.g:C.a,2.5);x.restore();}if(i===3){bx(x,0,390,640,70,C.mid,0);man(x,250,390,300,C.p);man(x,410,390,250,C.y,[[-.2,.1],[.2,.12]]);}if(i===4){bx(x,0,360,640,100,C.mid,0);for(let j=0;j<11;j++)house(x,20+j*56,360,46,80+(j*67)%190,(a,b)=>(a*3+b*5+j)%4);}if(i===5||i===6){if(i===5){dot(x,c,y,170,'#2f7fd0');x.save();x.beginPath();x.arc(c,y,170,0,7);x.clip();for(const q of[[-60,-60,70,46],[50,20,54,72],[-80,70,40,34]]){x.beginPath();x.ellipse(c+q[0],y+q[1],q[2],q[3],.5,0,7);x.fillStyle='#37a165';x.fill();}x.restore();}else{dot(x,c,y,30,C.y);[70,110,155,205].forEach((r,j)=>{arc(x,c,y,r,0,7,'#ffffff45',1.5);ball(x,c+r*Math.cos(t*(1.4-j*.3)+j),y+r*Math.sin(t*(1.4-j*.3)+j),[7,11,12,9][j],[C.m,'#e8c48a',C.n,C.p][j]);});}}if(i===7){for(let j=0;j<420;j++){const a=j*.13,r=8+j*.48,q=a*.55+(j%2)*Math.PI+t*.1;dot(x,c+r*Math.cos(q)+(j*7%13)-6,y+r*.55*Math.sin(q)+(j*5%11)-5,1+(j%3)*.7,j%5?'#fff':C.y);}dot(x,c,y,22,'#fff3c4');}T(x,I[i][1],320,438,{al:'center',z:20});});}
+clas('#gd',['1','2','3'],[['Archimedes tìm ra lực đẩy của nước, thời cổ đại',0],['Aristotle cho rằng vật nặng rơi nhanh hơn',0],['Newton công bố các định luật chuyển động, năm 1687',1],['Faraday phát hiện cảm ứng điện từ, năm 1831',1],['Einstein xây dựng thuyết tương đối, đầu thế kỉ XX',2],['Chế tạo transistor bán dẫn, năm 1947',2]]);
+match('#vt',[['Lần 1, cuối thế kỉ XVIII','Máy hơi nước thay sức lực con người','Dựa trên nghiên cứu về Nhiệt học.'],['Lần 2, cuối thế kỉ XIX','Dùng điện năng, sản xuất hàng loạt','Dựa trên khám phá hiện tượng cảm ứng điện từ.'],['Lần 3, từ những năm 70 thế kỉ XX','Máy tính, thiết bị điện tử, tự động hoá','Dựa trên vật liệu bán dẫn.'],['Lần 4, đầu thế kỉ XXI','Trí tuệ nhân tạo, robot, Internet toàn cầu','Có đóng góp của vi mạch, sợi quang, công nghệ nano.']]);
+{let ph=0,run=0,cnt=0,res=null,P=0;const TT=()=>2*Math.PI*Math.sqrt(V('#l3')/100/9.8);const up=()=>{$('#l3o').textContent=V('#l3')+' cm';$('#m3o').textContent=V('#m3')+' g';$('#a3o').textContent=V('#a3')+'°';run=0;ph=0;cnt=0;res=null;out('#r3','Bấm nút để bắt đầu đo.');};on('#l3 #m3 #a3',up);$('#g3').onclick=()=>{run=1;ph=0;cnt=0;res=null;};sim('#c3',640,500,66,(x,dt)=>{const Tt=TT(),sp=3;if(run===1){ph+=dt*sp;if(ph>=10*Tt){run=2;ph=10*Tt;res=10*Tt+(Math.random()-.5)*.16;out('#r3',`10 dao động hết <b>${fmt(res,1)} s</b>, mỗi dao động khoảng <b>${fmt(res/10,2)} s</b>`);}}const a=V('#a3')*Math.PI/180*2.2*Math.cos(2*Math.PI*ph/Tt),L=90+V('#l3')*2.4,c=250,y=40,X=c+Math.sin(a)*L,Y=y+Math.cos(a)*L;bx(x,c-90,y-14,180,14,'#cfd6de',3);dash(x,[[c,y],[c,y+L+30]],C.m,1.5);ln(x,[[c,y],[X,Y]],'#fff',3);ball(x,X,Y,12+V('#m3')*.07,C.p);bx(x,470,60,140,64,'#050d14',8);T(x,fmt(res??ph,1)+' s',540,93,{al:'center',z:26,c:'#8dffc0',b:800});T(x,`${Math.min(10,Math.floor(ph/Tt+1e-6))}/10 dao động`,540,146,{al:'center',z:16});T(x,'tua nhanh 3 lần',540,172,{al:'center',z:14,c:C.m});});}
+order('#tt',['Xác định vấn đề cần nghiên cứu','Quan sát, thu thập thông tin','Đưa ra dự đoán','Thí nghiệm kiểm tra dự đoán','Kết luận'],[3,0,4,2,1]);
+clas('#mh',['Vật chất','Lí thuyết','Toán học'],[['Quả địa cầu trong lớp học',0],['Coi ô tô là một chất điểm',1],['Công thức s = v·t',2],['Mô hình máy bay đặt trong ống thổi gió',0],['Tia sáng vẽ bằng đường thẳng có mũi tên',1],['Đồ thị nhiệt độ theo thời gian',2]]);
+$('#isvg').innerHTML=`<g fill="none" stroke="#fff" stroke-width="2.500"><ellipse cx="100" cy="95" rx="78" ry="26"/><ellipse cx="100" cy="95" rx="78" ry="26" transform="rotate(60 100 95)"/><ellipse cx="100" cy="95" rx="78" ry="26" transform="rotate(120 100 95)"/></g><circle cx="100" cy="95" r="12" fill="#f0525c"/><circle cx="178" cy="95" r="7" fill="var(--acc)"/><path d="M200 95H250M390 95H430" stroke="var(--acc)" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/><circle cx="320" cy="44" r="18" fill="#f3c19b"/><path d="M320 70V122M320 84L288 104M320 84L352 104M320 122L300 170M320 122L340 170" stroke="var(--acc)" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="530" cy="95" r="20" fill="var(--acc)"/><g fill="none" stroke="#ffffff90" stroke-width="2"><ellipse cx="530" cy="95" rx="56" ry="34"/><ellipse cx="530" cy="95" rx="96" ry="62"/></g><circle cx="580" cy="80" r="8" fill="#9cc6ff"/><circle cx="450" cy="62" r="12" fill="#ff9c9c"/>`;
+const X=[['Thiết kế thí nghiệm','Một bạn dự đoán: diện tích mặt thoáng càng lớn thì nước bay hơi càng nhanh. Hãy thiết kế cách kiểm tra.',['<b>Yếu tố thay đổi:</b> diện tích mặt thoáng. Dùng một đĩa rộng và một cốc hẹp.','<b>Yếu tố giữ nguyên:</b> cùng lượng nước, cùng nhiệt độ, cùng chỗ đặt, cùng gió.','<b>Đại lượng đo:</b> khối lượng nước còn lại sau mỗi 30 phút.','<b>Kết luận:</b> nếu đĩa mất nước nhanh hơn thì dự đoán được xác nhận; nếu không phải tìm dự đoán khác.']],
+['Đọc bảng số liệu','Con lắc dài 25 cm, 50 cm, 100 cm có thời gian 10 dao động là 10,0 s; 14,2 s; 20,1 s. Rút ra nhận xét.',['<b>Một dao động:</b> 1,00 s; 1,42 s; 2,01 s.','<b>Dây dài gấp 2</b> (25 lên 50 cm): thời gian gấp 1,42 lần.','<b>Dây dài gấp 4</b> (25 lên 100 cm): thời gian gấp khoảng 2 lần.','<b>Nhận xét:</b> thời gian tăng chậm hơn chiều dài, gần như tỉ lệ với căn bậc hai của chiều dài.']],
+['Chọn mô hình','Muốn tính thời gian tàu hoả dài 200 m chạy từ Hà Nội vào Vinh (khoảng 320 km), có coi tàu là chất điểm được không? Còn khi tính thời gian tàu qua cầu dài 100 m?',['<b>So sánh kích thước:</b> 200 m rất nhỏ so với 320 km.','<b>Kết luận 1:</b> coi được tàu là chất điểm.','<b>Qua cầu 100 m:</b> tàu dài hơn cả cầu.','<b>Kết luận 2:</b> không coi được, quãng đường phải tính là 200 + 100 = 300 m.']]];
+const MKF=()=>[[pool([['Đối tượng nghiên cứu của Vật lí là','các dạng vận động của vật chất và năng lượng','sự sinh trưởng của sinh vật','sự biến đổi của xã hội','cấu tạo ngôn ngữ','Đó là nội dung cốt lõi của môn học.'],['Cấp độ vi mô gồm','nguyên tử, hạt nhân','hành tinh, ngôi sao','nhà cửa, xe cộ','núi và sông','Kích thước rất nhỏ.']],'doi-tuong'),
+pool([['Giai đoạn tiền Vật lí dựa chủ yếu vào','quan sát và suy luận chủ quan','máy gia tốc hạt','máy tính','thí nghiệm có kiểm chứng','Từ thời cổ đại tới thế kỉ XVI.'],['Newton thuộc giai đoạn','Vật lí cổ điển','tiền Vật lí','Vật lí hiện đại','trước Công nguyên','Năm 1687 ông công bố ba định luật.']],'giai-doan'),
+pool([['Quả địa cầu là mô hình','vật chất','lí thuyết','toán học','không phải mô hình','Là vật thu nhỏ của Trái Đất.'],['Công thức v = s/t là mô hình','toán học','vật chất','lí thuyết','thu nhỏ','Mô tả hiện tượng bằng phương trình.']],'mo-hinh'),
+pool([['Cách mạng công nghiệp lần 1 gắn với','máy hơi nước','điện năng','máy tính','trí tuệ nhân tạo','Cuối thế kỉ XVIII.'],['Cách mạng công nghiệp lần 2 gắn với','điện năng','máy hơi nước','robot','Internet','Nhờ phát hiện cảm ứng điện từ.']],'vai-tro')],
+[pool([['Ngay sau bước đưa ra dự đoán là','thí nghiệm kiểm tra','kết luận','xác định vấn đề','quan sát','Dự đoán phải được kiểm tra.'],['Thí nghiệm bác bỏ dự đoán thì nên','đưa ra dự đoán mới và kiểm tra tiếp','sửa số liệu cho khớp','bỏ qua kết quả','kết luận dự đoán đúng','Không được sửa số liệu.']],'cac-buoc'),
+pool([['Muốn biết chu kì con lắc có phụ thuộc khối lượng không, ta phải giữ nguyên','chiều dài dây và góc lệch','khối lượng','mọi thứ kể cả khối lượng','không cần giữ gì','Chỉ đổi yếu tố cần khảo sát.'],['Con lắc dài gấp 4 lần thì một dao động kéo dài gấp','2 lần','4 lần','16 lần','1 lần','Tỉ lệ căn bậc hai của chiều dài.']],'thuc-nghiem'),
+pool([['Trong chân không, hòn đá và lông chim thả cùng lúc sẽ','chạm đất cùng lúc','đá chạm trước','lông chim chạm trước','đứng yên','Không còn lực cản không khí.'],['Phương pháp thực nghiệm được Galilei khởi xướng nhằm','kiểm tra dự đoán bằng thí nghiệm','thay toán học','bảo vệ ý kiến của Aristotle','chế tạo máy hơi nước','Ông được coi là cha đẻ của phương pháp này.']],'khoi-dong'),
+()=>{const n=rn([10,20]),T0=rn([1.2,1.5,2]);return N(`${n} dao động hết ${fx(n*T0)} s. Mỗi dao động hết`,T0,[T0*n,n/T0,T0/2],'s',2,`${fx(n*T0)}/${n}.`,'thuc-nghiem');}],
+[()=>{const L=rn([100,200,300]),c=rn([200,400]),v=rn([10,20]);return N(`Tàu dài ${L} m chạy ${v} m/s qua cầu dài ${c} m. Thời gian từ lúc đầu tàu lên cầu tới lúc đuôi tàu rời cầu?`,(L+c)/v,[c/v,L/v,(L+c)*v/100],'s',1,`Quãng đường ${L} + ${c} m, không coi tàu là chất điểm.`,'mo-hinh');},
+pool([['Trường hợp nào coi Trái Đất là chất điểm được?','Xét chuyển động quanh Mặt Trời','Xét sự tự quay của Trái Đất','Xét ngày và đêm','Xét người đi từ Việt Nam sang Mĩ','Kích thước Trái Đất rất nhỏ so với quỹ đạo.'],['Mô hình nào sau đây là mô hình lí thuyết?','Chất điểm','Ma-nơ-canh','Đồ thị v theo t','Mô hình cầu bằng gỗ','Hình ảnh tưởng tượng, không có thật.']],'mo-hinh'),
+()=>{const l=rn([25,50]),k=rn([4,9]);const T0=l===25?1:1.42;return N(`Con lắc dài ${l} cm có một dao động ${fx(T0)} s. Con lắc dài ${l*k} cm thì khoảng`,T0*Math.sqrt(k),[T0*k,T0,T0*k*k/2],'s',2,`Dài gấp ${k} thì thời gian gấp √${k}.`,'thuc-nghiem');}]];
+const GAME={kind:'race',unit:'bước',intro:'Mỗi đội lái một tàu thám hiểm từ Trái Đất tới ngôi sao xa. Trả lời đúng để bay xa thêm.',draw:lanes((x,X,Y,s,q,t)=>{const y=Y-s*.42;if(q.mv)pl(x,[[X-s*.5,y-s*.1],[X-s*(.9+.15*Math.sin(t*40)),y],[X-s*.5,y+s*.1]],'#ff8a3a');pl(x,[[X-s*.5,y-s*.16],[X-s*.62,y-s*.38],[X-s*.2,y-s*.18]],'#cfd6de');pl(x,[[X-s*.5,y+s*.16],[X-s*.62,y+s*.38],[X-s*.2,y+s*.18]],'#cfd6de');x.beginPath();x.ellipse(X,y,s*.58,s*.2,0,0,7);x.fillStyle=q.c;x.fill();dot(x,X+s*.2,y-s*.03,s*.1,'#16202b');},(x,W,H)=>{for(let i=0;i<80;i++)dot(x,(i*97.3)%W,(i*53.7)%H,.8+(i%3)*.5,'#ffffff90');},{nr:1})};
+const Q=[
+{q:'Đối tượng nghiên cứu của Vật lí là',o:['các dạng vận động của vật chất và năng lượng','các phản ứng hoá học','sự tiến hoá của sinh vật','các hiện tượng xã hội'],e:'Vật lí tìm quy luật chung của vật chất và năng lượng.'},
+{q:'Phương pháp thực nghiệm trở thành phương pháp chủ yếu của Vật lí từ giai đoạn',o:['Vật lí cổ điển','tiền Vật lí','thời cổ đại','Vật lí hiện đại'],e:'Từ thế kỉ XVII, với Galilei là người mở đường.'},
+{q:'Cuộc cách mạng công nghiệp lần thứ nhất gắn với',o:['máy hơi nước','động cơ điện','máy tính','trí tuệ nhân tạo'],e:'Dựa trên các nghiên cứu về Nhiệt học.'},
+{q:'Thứ tự đúng của phương pháp thực nghiệm là',o:['vấn đề, quan sát, dự đoán, thí nghiệm, kết luận','dự đoán, kết luận, thí nghiệm, quan sát, vấn đề','thí nghiệm, vấn đề, quan sát, kết luận, dự đoán','quan sát, kết luận, dự đoán, vấn đề, thí nghiệm'],e:'Kết luận chỉ rút ra sau khi đã kiểm tra.'},
+{q:'Coi vật là chất điểm là dùng',o:['mô hình lí thuyết','mô hình vật chất','mô hình toán học','vật thật'],e:'Chất điểm là hình ảnh tưởng tượng.'},
+{q:'Tờ giấy phẳng rơi chậm hơn tờ giấy vo tròn cùng khối lượng chứng tỏ',o:['thời gian rơi trong không khí phụ thuộc lực cản','vật nhẹ luôn rơi chậm hơn','khối lượng tờ giấy đã thay đổi','trọng lực không tác dụng lên giấy'],e:'Hai tờ cùng khối lượng, chỉ khác hình dạng.'},
+{q:'Việc nào là tác động tiêu cực khi ứng dụng Vật lí không đúng cách?',o:['Chế tạo vũ khí hạt nhân','Chụp X quang khám bệnh','Dự báo thời tiết bằng vệ tinh','Truyền Internet bằng sợi quang'],e:'Cần dùng thành tựu khoa học có trách nhiệm.'},
+{q:'20 dao động của con lắc hết 36 s. Một dao động hết',o:['1,8 s','0,56 s','16 s','3,6 s'],k:1.8,e:'36/20 = 1,8 s.'},
+{q:'Tàu dài 150 m chạy 15 m/s qua hầm dài 450 m. Thời gian tàu qua hết hầm là',o:['40 s','30 s','10 s','20 s'],k:40,e:'(150 + 450)/15 = 40 s. Ở đây không coi tàu là chất điểm.'},
+{q:'Ánh sáng đi 3·10^(8) m mỗi giây. Từ Mặt Trời tới Trái Đất 1,5·10^(11) m ánh sáng đi hết',o:['500 s','50 s','5 000 s','2 000 s'],k:500,e:'1,5·10^(11)/(3·10^(8)) = 500 s, hơn 8 phút.'},
+{q:'Một nhóm khảo sát thời gian dao động của con lắc đơn với góc lệch nhỏ.',d:[['Muốn khảo sát ảnh hưởng của chiều dài thì giữ nguyên khối lượng quả nặng.',1,'Chỉ đổi yếu tố cần khảo sát.'],['Đo 10 dao động rồi chia 10 tốt hơn đo một dao động.',1,'Giảm ảnh hưởng của sai số bấm giờ.'],['Kết quả cho thấy quả nặng hơn dao động chậm hơn.',0,'Thời gian dao động không phụ thuộc khối lượng.'],['Nếu số liệu không khớp dự đoán thì nên sửa số liệu.',0,'Phải tôn trọng số liệu, xem lại dự đoán hoặc cách đo.']]},
+{q:'Về các giai đoạn phát triển của Vật lí:',d:[['Aristotle thuộc giai đoạn tiền Vật lí.',1,'Thế kỉ IV trước Công nguyên.'],['Vật lí cổ điển kéo dài từ thế kỉ XVII tới cuối thế kỉ XIX.',1,'Đúng theo cách chia trong bài.'],['Vật lí hiện đại không cần thí nghiệm nữa.',0,'Mô hình lí thuyết vẫn phải được thí nghiệm kiểm chứng.'],['Thuyết tương đối của Einstein thuộc Vật lí hiện đại.',1,'Công bố đầu thế kỉ XX.']]},
+{q:'10 dao động đo ba lần được 14,1 s; 14,3 s; 14,2 s. Một dao động trung bình hết bao nhiêu giây?',v:1.42,t:.005,u:'s',c:14.2/10,e:'Trung bình 14,2 s cho 10 dao động.'},
+{q:'Con lắc dài 30 cm có một dao động 1,1 s. Con lắc dài 120 cm có một dao động khoảng bao nhiêu giây?',v:2.2,t:.03,u:'s',c:1.1*2,e:'Dài gấp 4, thời gian gấp √4 = 2.'},
+{q:'Mô hình Trái Đất có đường kính 32 cm, Trái Đất có đường kính 12 800 km. Mặt Trăng có đường kính 3 480 km thì mô hình Mặt Trăng cùng tỉ lệ có đường kính bao nhiêu cm?',v:8.7,t:.05,u:'cm',c:32*3480/12800,e:'32·3 480/12 800 = 8,7 cm.'},
+{q:'Trong số: quả địa cầu, tia sáng, chất điểm, công thức F = ma, mô hình tàu thuỷ bằng gỗ, có bao nhiêu mô hình vật chất?',v:2,t:0,u:'mô hình',c:2,e:'Quả địa cầu và mô hình tàu thuỷ.'},
+{l:'Trả lời ngắn, vận dụng cao',q:'Đo thời gian rơi của bi sắt từ các độ cao 0,20 m; 0,80 m; 1,80 m được 0,20 s; 0,40 s; 0,60 s. Theo quy luật này, từ độ cao 3,20 m bi rơi hết bao nhiêu giây?',v:.8,t:.01,u:'s',c:.2*Math.sqrt(16),e:'Độ cao gấp 4 thì thời gian gấp 2, gấp 9 thì gấp 3. Độ cao 3,20 m gấp 16 lần 0,20 m nên thời gian gấp 4: 0,80 s.'}];
+/* gợi ý giáo viên cho các trang chung */
+Object.entries({'infographic':'5 phút. Bật chế độ che từ khoá, gọi lần lượt từng em mở một ô.','bai-mau':'10 phút. Cho học sinh làm nháp khoảng 2 phút trước khi mở bước đầu.','tro-choi':'10 đến 15 phút. Chia lớp 2 đến 4 đội. Phím 1 đến 4 để chọn đáp án. Số liệu đổi mỗi lần chơi nên chơi lại nhiều lần được.','luyen-tap':'Câu 1 đến 10 trắc nghiệm, câu 11 và 12 đúng sai, câu 13 đến 17 trả lời ngắn. Câu 17 dành cho học sinh khá giỏi. Kết quả mất khi tải lại trang.'}).forEach(([k,v])=>NOTE[k]??=v);
+/* ===== infographic: che từ khoá ===== */
+{$('#hd').onclick=()=>{const h=$('#ig').classList.toggle('hide');$$('#ig u').forEach(u=>{u.classList.remove('on');h?u.tabIndex=0:u.removeAttribute('tabindex');h?u.setAttribute('role','button'):u.removeAttribute('role');});$('#hd').textContent=h?'Hiện lại tất cả':'Che từ khoá để tự nhớ';$('#ht').hidden=!h;};
+const op=e=>{const u=e.target.closest('u');if(u&&$('#ig').classList.contains('hide')&&(e.type==='click'||e.key==='Enter'))u.classList.toggle('on');};$('#ig').addEventListener('click',op);$('#ig').addEventListener('keydown',op);}
+/* ===== bài mẫu ===== */
+{let i=0,k=0;$('#xt').innerHTML=X.map((q,j)=>`<button class="b o" data-j="${j}">${q[0]}</button>`).join('');
+const d=()=>{$$('#xt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#xq').innerHTML=nu(X[i][1]);$('#xs').innerHTML=X[i][2].slice(0,k).map(t=>`<li>${nu(t)}</li>`).join('');const e=k>=X[i][2].length;$('#xn').hidden=e&&i===X.length-1;$('#xn').textContent=e?'Sang bài mẫu tiếp theo':k?'Mở bước tiếp theo':'Mở bước đầu tiên';};
+$('#xt').onclick=e=>{const b=e.target.closest('button');if(b){i=+b.dataset.j;k=0;d();}};$('#xn').onclick=()=>{if(k<X[i][2].length)k++;else{i++;k=0;}d();$('#xn').scrollIntoView({block:'nearest'});};d();}
+/* ===== trò chơi ===== */
+let G=null;const GI=at('tro-choi');
+const rn=a=>a[Math.random()*a.length|0],shf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const mk4=(ok,w,fb)=>{const s=[ok];let i=1;for(const v of w)if(s.length<4&&!s.includes(v))s.push(v);while(s.length<4){const v=fb(i++);if(!s.includes(v))s.push(v);}return s;};
+/* câu tính toán: N(đề, đáp số, các đáp số sai, đơn vị, số chữ số thập phân, lời giải, trang nên xem lại) */
+const N=(q,v,w,u,d,e,g)=>{const f=t=>fx(t,d)+(u?' '+u:'');return{q,c:mk4(f(v),shf(w.filter(t=>isFinite(t)&&Math.abs(t)>=.5*10**-d)).map(f),i=>f(v*(1+i*.5)+(v?0:i))),e,g};};
+/* câu lí thuyết: kho [đề, đúng, sai, sai, sai, lời giải] */
+const pool=(L,g)=>()=>{const q=rn(L);return{q:q[0],c:q.slice(1,5),e:q[5],g:q[6]||g};};
+const MK=MKF();
+{const gx=$('#gx'),NM=['Đội Vàng','Đội Xanh','Đội Lục','Đội Hồng'],LV=['Dễ','Vừa','Khó'],BD=GAME.kind==='board',GOAL=12;let AC,cv=null,us=[0,0,0,0],ev={k:0,ok:false,t:9},tt=0,lk=[];
+const beep=(f,d=.13)=>{if(G?.mute)return;try{AC??=new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.13;g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch{}};
+const init=()=>G={on:0,np:1,tm:45,mute:G?.mute||false};
+const opt=(v,c,k,t)=>`<button class="b o" data-${k}="${v}" aria-pressed="${v===c}">${t}</button>`;
+window.VLgame=()=>G;
+const sco=i=>BD?G.own.filter(v=>v===i).length:G.T[i].s,free=()=>G.own.filter(v=>v===-1).length;
+const teams=()=>`<div class="tm">${G.T.map((t,i)=>`<div class="o${i} ${G.on===1&&i===G.k?'on':''}"><i></i>${t.n}<b>${sco(i)} ${GAME.unit}</b></div>`).join('')}</div>`;
+const board=()=>`<div class="uv">${G.own.map((v,i)=>`<button data-c="${i}" class="${v>=0?'o'+v:v===-2?'x':''} ${i===G.cell&&G.pick===null?'se':''}" ${v!==-1||G.q||G.on===2?'disabled':''} aria-label="Ô ${i+1}${v>=0?', của '+G.T[v].n:v===-2?', đã mất':''}">${v===-2?'✕':v>=0?GAME.mark:i+1}</button>`).join('')}</div>`;
+const scene=()=>`<div class="gs"><canvas id="gc" aria-hidden="true"></canvas></div>`;
+const again=()=>{const ms=[...new Set(G.miss)];return(ms.length?`<h3>Nên xem lại</h3><div class="r" style="margin:0 0 1em">${ms.map(g=>`<button class="b o" data-g="${g}">${S[at(g)].dataset.t}</button>`).join('')}</div>`:'')+`<div class="r"><button class="b" id="g0">Chơi lại</button><button class="b o" id="g1">Đổi cách chơi</button><button class="b o" data-g="luyen-tap">Sang phần luyện tập</button></div>`;};
+const draw=()=>{cv=null;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';
+ if(!G.on){gx.innerHTML=`<div class="two eq"><div><p style="font-size:1.15em">${GAME.intro}</p><ul>${BD?`<li>Chọn mức câu hỏi rồi chọn một ô. Trả lời đúng thì chiếm ô đó, và chiếm luôn các ô trống bên cạnh: câu dễ thêm 1 ô, câu vừa thêm 2, câu khó thêm 3.</li><li>Trả lời sai thì ô đó bị khoá, không ai chiếm được.</li><li>Hết ô trống thì hết trận. Ai có nhiều ô nhất sẽ thắng.</li>`:`<li>Trước mỗi câu, chọn mức: câu dễ tiến 1 bước, câu vừa 2 bước, câu khó 3 bước. Trả lời sai thì đứng yên.</li><li>Mỗi đội có 8 lượt. Đích ở bước thứ ${GOAL}.</li><li>Ai đi xa nhất sẽ thắng. Số liệu tự đổi mỗi lần chơi.</li>`}</ul></div><div><h3>Ai chơi?</h3><div class="r" style="margin:0 0 .8em">${[1,2,3,4].map(n=>opt(n,G.np,'np',n===1?'Một mình':n+' đội')).join('')}</div><h3>Thời gian mỗi câu</h3><div class="r" style="margin:0 0 1.2em">${[30,45,90,0].map(n=>opt(n,G.tm,'tm',n?n+' giây':'Không giới hạn')).join('')}</div><button class="b" id="g0" style="font-size:1.2em;padding-inline:1.6em">Bắt đầu</button></div></div>`;return;}
+ if(G.on===2){const s=G.T.map((t,i)=>sco(i)),mx=Math.max(...s),w=G.T.filter((t,i)=>s[i]===mx);const h=`<p class="big">${G.np===1?(BD?`${mx}/24 ${GAME.unit}`:mx>=GOAL?'Tới đích!':`${mx}/${GOAL} ${GAME.unit}`):w.length>1?'Đồng hạng nhất: '+w.map(t=>t.n).join(', '):w[0].n+' thắng!'}</p>`+(G.np>1?teams():'')+`<p>Đúng ${G.ok}/${G.n} câu.</p>`+again();
+  gx.innerHTML=BD?`<div class="two eq"><div>${board()}</div><div>${h}</div></div>`:scene()+h;cv=$('#gc');return;}
+ const q=G.q,d=G.pick!==null;
+ const lv=`<h3>${G.np>1?'Lượt của '+G.T[G.k].n+': chọn':'Chọn'} mức câu hỏi</h3>`;
+ const qh=!q?'':`<div class="tb" ${G.tm?'':'hidden'}><i id="gt" style="width:${G.tm?G.left/G.tm*100:0}%"></i></div><p class="qt"><small style="color:var(--acc)">${G.np>1?G.T[G.k].n+', câu':'Câu'} ${LV[q.l].toLowerCase()}</small><br>${nu(q.q)}</p><div class="op ${BD?'':'c2'}">${q.o.map((j,i)=>`<button data-i="${i}" ${d?'disabled':''} class="${d?(j===0?'g':G.pick===i?'w':''):''}">${i+1}. ${nu(q.c[j])}</button>`).join('')}</div>`+(d?`<div class="fb ${G.got?'g':'w'}" role="status"><b>${G.got?`Đúng, ${BD?'chiếm':'tiến'} ${G.got} ${GAME.unit}.`:G.pick<0?'Hết giờ.':'Chưa đúng.'}</b> ${nu(q.e)}</div><div class="r"><button class="b" id="gn">${over()?'Xem kết quả':'Lượt tiếp theo'}</button></div>`:'');
+ if(BD)gx.innerHTML=teams()+`<div class="two eq top"><div>${board()}</div><div id="gp">${q?qh:lv+`<div class="r" style="margin:0 0 .8em">${LV.map((t,i)=>opt(i,G.lv,'lv',`${t}: thêm ${i+1} ô`)).join('')}</div><p style="font-size:1.15em">Sau đó chạm vào một ô trống. Nên chọn chỗ còn nhiều ô trống xung quanh.</p><p>Còn ${free()} ô.</p>`}</div></div>`;
+ else{gx.innerHTML=teams()+scene()+(q?qh:lv+`<div class="r" style="margin:0">${LV.map((t,i)=>`<button class="b" data-lv="${i}">${t}: ${i+1} bước</button>`).join('')}</div><p style="margin-top:.6em">Lượt ${Math.floor(G.n/G.np)+1}/8</p>`);cv=$('#gc');}};
+const over=()=>BD?!free():G.n%G.np===0&&(G.n>=8*G.np||G.T.some(t=>t.s>=GOAL));
+const start=()=>{us=[0,0,0,0];ev.t=9;G={...G,on:1,k:0,n:0,ok:0,lv:0,T:Array.from({length:G.np},(_,i)=>({n:G.np===1?'Em':NM[i],s:0})),own:Array(24).fill(-1),cell:-1,q:null,pick:null,bag:[[],[],[]],miss:[]};draw();};
+const ask=(l,c)=>{if(!G.bag[l].length)G.bag[l]=shf(MK[l].map((_,i)=>i));G.q={...MK[l][G.bag[l].pop()](),l,o:shf([0,1,2,3])};G.cell=c;G.pick=null;G.left=G.tm;beep(420,.08);draw();if(innerWidth<821)$('#gp')?.scrollIntoView({block:'start'});};
+const ans2=i=>{if(!G.q||G.pick!==null)return;const ok=i>=0&&G.q.o[i]===0,c=G.cell;G.pick=i;G.n++;G.got=0;ev={k:G.k,ok,t:0};if(ok){G.ok++;if(BD){G.own[c]=G.k;const nb=shf(G.own.map((v,j)=>j).filter(j=>G.own[j]===-1&&Math.abs(j%6-c%6)<2&&Math.abs((j/6|0)-(c/6|0))<2)).slice(0,G.q.l+1);nb.forEach(j=>G.own[j]=G.k);G.got=1+nb.length;}else{const t=G.T[G.k];G.got=Math.min(G.q.l+1,GOAL-t.s)||G.q.l+1;t.s=Math.min(GOAL,t.s+G.q.l+1);}beep(660);setTimeout(()=>beep(990,.25),90);}else{if(BD)G.own[c]=-2;G.miss.push(G.q.g);beep(160,.35);}draw();const n=$('#gn');n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});};
+gx.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;if(D.np){G.np=+D.np;draw();}else if(D.tm){G.tm=+D.tm;draw();}else if(D.lv){if(BD){G.lv=+D.lv;draw();}else ask(+D.lv,0);}else if(D.g)go(at(D.g));else if(D.c)ask(G.lv,+D.c);else if(D.i)ans2(+D.i);else if(b.id==='g0')start();else if(b.id==='g1'){init();draw();}else if(b.id==='gn'){const o=over();G.q=null;G.pick=null;G.cell=-1;if(o)G.on=2;else G.k=(G.k+1)%G.np;draw();gx.closest('.s').scrollTop=0;}};
+$('#gs').onclick=()=>{G.mute=!G.mute;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';};
+addEventListener('keydown',e=>{if(cur===GI&&G.on===1&&/^[1-4]$/.test(e.key)&&!/INPUT|SELECT/.test(e.target.tagName))ans2(e.key-1);});
+TICK[GI]=dt=>{if(G.on===1&&G.q&&G.tm&&G.pick===null){G.left=Math.max(0,G.left-dt);$('#gt').style.width=G.left/G.tm*100+'%';if(!G.left)return ans2(-1);}
+ if(!cv)return;tt+=dt;ev.t+=dt;const k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight,x=cv.getContext('2d');if(cv.width!==Math.round(W*k)||cv.height!==Math.round(H*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k);}x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.s=1;
+ G.T.forEach((t,i)=>us[i]+=(t.s/GOAL-us[i])*Math.min(1,dt*(calm?60:2.6)));
+ x.save();GAME.draw(x,W,H,G.T.map((t,i)=>({u:us[i],mv:Math.abs(t.s/GOAL-us[i])>.004,c:TC[i],n:t.n,on:G.on===1&&i===G.k})),tt,ev);x.restore();};
+window.VLset=g=>{if(g){G=g;us=[0,0,0,0];(G.T||[]).forEach((t,i)=>us[i]=t.s/GOAL);}else init();draw();};VLset();}
+/* ===== luyện tập: phương án đầu tiên trong dữ liệu là đáp án, khi hiện ra được đổi chỗ ===== */
+const PO=[2,0,3,1,1,3,0,2,3,1];Q.forEach((q,i)=>{if(q.o){const[r,...w]=q.o;q.a=PO[i%10];w.splice(q.a,0,r);q.o=w;}});
+const LT=i=>Q[i].l||(Q[i].d?'Đúng sai':Q[i].o?(i<3?'Nhận biết':i<7?'Thông hiểu':'Vận dụng'):'Trả lời ngắn');
+let ans=Q.map(q=>q.d?[null,null,null,null]:null),qi=0;
+const okN=i=>{const q=Q[i],a=ans[i];if(q.o)return a===q.a?1:0;if(q.d)return a.filter((v,j)=>v!==null&&v===q.d[j][1]).length;return a!==null&&Math.abs(a-q.v)<=q.t+1e-9?1:0;},mx=q=>q.d?4:1,done=i=>Q[i].d?ans[i].every(v=>v!==null):ans[i]!==null;
+const nav=()=>{$('#qn').innerHTML=Q.map((q,i)=>{const c=!done(i)?'':okN(i)===mx(q)?'g':okN(i)?'h':'w';return `<button class="${c}" aria-current="${i===qi}" data-i="${i}" aria-label="Câu ${i+1}${c==='g'?', đúng':c==='w'?', sai':c==='h'?', đúng một phần':''}">${i+1}</button>`;}).join('');$('#sc').textContent=`Đúng ${Q.reduce((t,q,i)=>t+okN(i),0)}/${Q.reduce((t,q)=>t+mx(q),0)} ý`;$('#qp').disabled=!qi;$('#qx').disabled=qi===Q.length-1;};
+const show=()=>{const q=Q[qi],a=ans[qi];let h=`<p class="qt"><b style="color:var(--p)">Câu ${qi+1}.</b> ${nu(q.q)} <small style="color:var(--main2)">(${LT(qi)})</small></p>`;
+ if(q.o)h+=`<div class="op c2">${q.o.map((t,j)=>`<button data-j="${j}" ${a!==null?'disabled':''} class="${a===null?'':j===q.a?'g':j===a?'w':''}">${'ABCD'[j]}. ${nu(t)}</button>`).join('')}</div>`+(a!==null?`<div class="fb" role="status">${a===q.a?'<b>Đúng.</b> ':'<b>Chưa đúng.</b> '}${nu(q.e)}</div>`:'');
+ else if(q.d)h+=q.d.map((t,j)=>`<div class="ds"><span>${'abcd'[j]}) ${nu(t[0])}</span><div class="op">${[1,0].map(v=>`<button data-r="${j}" data-v="${v}" ${a[j]!==null?'disabled':''} class="${a[j]===null?'':v===t[1]?'g':v===a[j]?'w':''}">${v?'Đúng':'Sai'}</button>`).join('')}</div>${a[j]!==null?`<small>${nu(t[2])}</small>`:''}</div>`).join('');
+ else h+=`<form class="r" id="sf"><label for="iv">Đáp số</label><input class="in" id="iv" inputmode="decimal" autocomplete="off" ${a!==null?`disabled value="${String(a).replace('.',',')}"`:''}><span>${nu(q.u)}</span><button class="b" ${a!==null?'disabled':''}>Kiểm tra</button></form>`+(a!==null?`<div class="fb ${okN(qi)?'g':'w'}" role="status"><b>${okN(qi)?'Đúng.':'Chưa đúng, đáp số '+String(q.v).replace('.',',')+'.'}</b> ${nu(q.e)}</div>`:'');
+ $('#qb').innerHTML=h;const f=$('#sf');if(f)f.onsubmit=e=>{e.preventDefault();const v=parseFloat($('#iv').value.replace(/\s/g,'').replace('−','-').replace(',','.'));if(!isNaN(v)){ans[qi]=v;show();}};nav();};
+$('#qb').onclick=e=>{const b=e.target.closest('.op button');if(!b||b.disabled)return;if(b.dataset.r)ans[qi][b.dataset.r]=+b.dataset.v;else ans[qi]=+b.dataset.j;show();};
+$('#qn').onclick=e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.i;show();}};$('#qp').onclick=()=>{qi--;show();};$('#qx').onclick=()=>{qi++;show();};$('#rs').onclick=()=>{ans=Q.map(q=>q.d?[null,null,null,null]:null);qi=0;show();};show();
+window.VLtest=()=>({Q,MK,NOTE,ids:S.map(s=>s.id)});
+/* ===== chạy ===== */
+let last=performance.now();const loop=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;TICK[cur]?.(dt);requestAnimationFrame(loop);};
+const hot=window.claude?.hot,ui0=()=>{if(location.hash)byHash();ui();requestAnimationFrame(loop);},boot=d=>{if(d?.ans?.length===Q.length){ans=d.ans;qi=d.qi|0;show();}if(d?.G)VLset(d.G);ui0();};
+hot?.snapshot?.(()=>({ans,qi,G}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>

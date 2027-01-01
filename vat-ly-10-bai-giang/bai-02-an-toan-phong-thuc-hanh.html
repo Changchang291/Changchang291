@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài giảng Bài 2 Các quy tắc an toàn trong phòng thực hành Vật lí</title>
+<meta name="claude:search" content="Bài giảng điện tử Bài 2 Các quy tắc an toàn trong phòng thực hành Vật lí, Vật lí 10 Kết nối tri thức, dạng trình chiếu lật từng trang. Có phòng thực hành ảo tìm nguy cơ, mắc ampe kế đúng thang đo, chọn cách dập lửa, biển cảnh báo, đọc thông số thiết bị, xử lí khi có người bị điện giật. Có infographic che từ khoá, bài mẫu giải từng bước, trò chơi Dọn sạch nguy cơ cho 1 đến 4 đội và 17 câu luyện tập tự chấm. Nền xám thép phòng thí nghiệm, vàng hổ phách.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--main:#2c3947;--main2:#47586a;--pale:#edf1f5;--acc:#ffc928;--ink:#141c26;--p:#b8322a;--n:#2766ba;--line:#c9d3de;--ok:#0d7350;--no:#b8261b}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--main);color:var(--ink);font:500 clamp(16px,min(1.45vw,2.55vh),30px)/1.45 'Be Vietnam Pro',Arial,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+main{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:#fff;display:flex}
+.s>div{margin:auto;width:100%;max-width:min(1700px,170vh);padding:clamp(18px,3.2vh,44px) max(16px,3.4vw)}
+.s.d{background:var(--main);color:#fff}.s.k{background:var(--pale)}.s.y{background:var(--acc)}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,84px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,min(2.9vw,5.2vh),58px);line-height:1.12;font-weight:700;margin-bottom:.45em;color:var(--main)}.d h2{color:#fff}
+h3{font-size:1.2em;line-height:1.25;color:var(--main);margin-bottom:.3em}.d h3{color:var(--acc)}
+p{margin:0 0 .6em;text-wrap:pretty}ul{margin:0;padding-left:1.15em}li{margin-bottom:.35em}
+sup,sub{font-size:.68em;line-height:0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}.two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,32px)}
+.st{background:#16202b;border-radius:14px;overflow:hidden}.st canvas{display:block;width:100%;touch-action:pan-x pan-y}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}.d :focus-visible,footer :focus-visible{outline-color:#fff}
+.b{min-height:46px;padding:.4em 1em;border:0;border-radius:10px;background:var(--main);color:#fff;font-weight:700}.b:hover{background:var(--main2)}
+.d .b,.b.y{background:var(--acc);color:var(--ink)}.d .b:hover,.b.y:hover{background:#ffdc70}
+.b.o{background:#fff;color:var(--main);box-shadow:inset 0 0 0 2px var(--main)}.d .b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #a3b4c6}
+.b[aria-pressed=true]{background:var(--p);color:#fff;box-shadow:none}.d .b[aria-pressed=true]{background:#fff;color:var(--main);box-shadow:none}
+.b:disabled{opacity:.45;cursor:default}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:.7em}
+input[type=range]{accent-color:var(--p);height:44px;flex:1 1 180px;width:100%}.d input[type=range]{accent-color:var(--acc)}
+.n{white-space:nowrap}.az{display:inline-block;vertical-align:middle;font-size:.62em;line-height:1.08;text-align:right;margin-right:1px}.az i{display:block;font-style:normal}
+.P{color:var(--p)}.N{color:var(--n)}.nw{white-space:nowrap}
+.big{font:800 2.1em/1.15 Lexend,Arial,sans-serif;color:var(--main);display:block}.d .big{color:var(--acc)}
+.f{font:700 1.5em/1.35 Lexend,Arial,sans-serif;color:var(--main);background:var(--pale);border-radius:12px;padding:.4em .7em;margin:0 0 .5em}
+.k .f{background:#fff}
+table{border-collapse:collapse;width:100%}td,th{border-top:2px solid var(--line);padding:.4em .6em .4em 0;text-align:left}tr:first-child>*{border-top:0}
+small{font-size:max(14px,.78em)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.7em}.num b{display:block;font:800 1.7em/1.1 Lexend,Arial,sans-serif}.num span{font-size:max(14px,.85em)}
+/* bìa */
+.cov{position:relative}.cov>canvas{position:absolute;inset:0;width:100%;height:100%}.cov>div{position:relative;margin:auto auto 0;pointer-events:none}.cov .b{pointer-events:auto}
+.cov p{max-width:34em;font-size:1.12em}
+/* mở từng phần */
+.rv{border:0;border-radius:14px;background:var(--pale);padding:1em 1.1em;text-align:left;display:flex;flex-direction:column;gap:.5em;font-weight:500}
+.k .rv{background:#fff}.rv strong{font:700 1.2em/1.25 Lexend,Arial,sans-serif;color:var(--main)}
+.rv .a{visibility:hidden}.rv.on .a{visibility:visible}.rv .t{font-weight:700;color:var(--p)}.rv.on .t{display:none}.rv svg{width:100%;display:block}
+.op{display:grid;gap:10px;margin-top:.6em}.op button{min-height:50px;text-align:left;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:.55em .9em;font-weight:600}
+.op button:hover:not(:disabled){border-color:var(--main)}.op button:disabled{cursor:default}.op .g{background:var(--ok);border-color:var(--ok);color:#fff}.op .w{background:var(--no);border-color:var(--no);color:#fff}
+.fb{margin-top:.7em;padding:.6em .9em;border-radius:12px;background:var(--pale)}.fb:empty{display:none}.fb.g{background:var(--ok);color:#fff}.fb.w{background:var(--no);color:#fff}.k .fb:not(.g,.w){background:#fff}
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:.2em .8em;align-items:center;margin-bottom:.8em}.bar i{display:block;height:2em;border-radius:6px;min-width:2px}.bar span{grid-column:2;font-size:.9em}
+/* infographic */
+.ig{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink)}
+.ig header{background:var(--main);color:#fff;padding:1em 1.4em .4em}.ig header h2{color:#fff;margin:0 0 .2em}.ig header p{margin:0}.ig svg text{font:700 19px 'Be Vietnam Pro',Arial,sans-serif}
+.ig .ob{background:var(--main2);color:#fff;padding:.8em 1.4em}.ig .ob b.h{color:var(--acc);display:block}
+.ig .bd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1em 2em;padding:1.1em 1.4em}
+.ig .wr{background:var(--acc);padding:.9em 1.4em}.ig .wr ul{columns:2;column-gap:2.4em}.ig .wr li{break-inside:avoid}.ig p{margin-bottom:.35em}
+.ig .f{font-size:1.25em}.ig .sym{font-size:4.6em}
+u{text-decoration:none}.hide u{background:#141c26;color:transparent!important;border-radius:5px;cursor:pointer}.hide u *{color:transparent!important}.hide u.on,.hide u.on *{background:none;color:inherit!important}
+/* bài mẫu, luyện tập */
+ol.sp{list-style:none;margin:0;padding:0}ol.sp li{background:#fff;border-radius:12px;padding:.6em 1em;margin-bottom:.5em}ol.sp b{color:var(--p)}
+.qn{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8em}.qn button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700}.qn button[aria-current=true]{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.qn .g{background:var(--ok);color:#fff}.qn .w{background:var(--no);color:#fff}.qn .h{background:var(--acc)}
+.qt{font-size:1.2em;font-weight:600;line-height:1.4}.op.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5em 1em;align-items:center;border-top:2px solid var(--line);padding:.5em 0}.ds .op{grid-template-columns:repeat(2,84px);margin:0}.ds .op button{text-align:center;padding:0}.ds small{grid-column:1/-1;font-size:.9em}
+.in{width:150px;min-height:48px;border:2px solid var(--main);border-radius:10px;background:#fff;padding:4px 12px;font-weight:700;font-size:1.15em}
+/* trò chơi */
+.tm{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:.6em}.tm div{flex:1 1 110px;background:var(--main2);border-radius:12px;padding:.35em .8em;border:3px solid transparent}.tm .on{border-color:var(--acc)}.tm b{display:block;font:800 1.5em/1.1 Lexend,Arial,sans-serif}
+.tb{height:10px;border-radius:9px;background:var(--main2);overflow:hidden;margin-bottom:.6em}.tb i{display:block;height:100%;background:var(--acc)}
+.ar{position:relative;background:#16202b;border-radius:14px;overflow:hidden;min-height:clamp(250px,42vh,520px);display:grid;padding:14px}.ar canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tg{width:58%;margin-left:auto;display:grid;gap:10px;grid-auto-rows:1fr}.tg button{border:3px solid #a3b4c6;border-radius:999px;background:var(--main);color:#fff;font-weight:700;padding:.3em 1.2em;min-height:50px;text-align:left}.tg button:hover:not(:disabled){background:var(--main2);border-color:var(--acc)}.tg button:disabled{cursor:default}.tg .g{background:var(--ok);border-color:#8dffc0}.tg .w{background:var(--no);border-color:#ff9c9c}
+.d .fb:not(.g,.w){background:var(--main2)}@media(max-width:820px){.tg{width:70%}.tg button{border-radius:16px;padding:.3em .8em}}
+/* thanh điều khiển */
+#nt{background:var(--acc);padding:10px max(16px,3.4vw);max-height:34vh;overflow:auto}#nt p{margin:0}
+footer{background:#16202b;color:#fff;display:flex;gap:8px;padding:7px 12px;align-items:center;font-size:16px;border-top:4px solid var(--main2)}
+footer button,footer select{min-height:44px;border:0;border-radius:10px;background:var(--main2);color:#fff;font-weight:600;padding:0 14px}footer select{flex:1 1 60px;max-width:460px}#nx{background:var(--acc);color:var(--ink)}#pg{margin-right:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:inherit;font-weight:700}
+@media(max-width:820px){.s>div{margin-block:0}.cov>div{margin-top:auto}.two,.two.eq,.three,.ig .bd,.op.c2{grid-template-columns:minmax(0,1fr)}.ig .wr ul{columns:1}#fs{display:none}.iso{gap:8px}.iso div{padding:.5em .2em;font-size:14px}.iso svg{height:90px}.num b{font-size:1.4em}.rv .a{visibility:visible}.rv .t{display:none}.cnt{grid-template-columns:5.5em 44px minmax(0,1fr) 44px 2em}}
+@media(max-width:480px){#nb{font-size:0;padding:0 12px}#nb::after{content:"Gợi ý";font-size:15px}#pg{display:none}footer button{padding:0 11px}}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3em .9em;align-items:center;border-top:2px solid var(--line);padding:.4em 0}.cl:first-child{border-top:0}.cl .r{margin:0;gap:6px;flex-wrap:nowrap}.cl button{min-height:44px;padding:0 .7em;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-weight:600;font-size:max(14px,.86em)}.cl .g{background:var(--ok);border-color:var(--ok);color:#fff}.cl .w{background:var(--no);border-color:var(--no);color:#fff}.cl small{grid-column:1/-1}
+.d .cl{border-color:var(--main2)}
+.v{position:relative;display:inline-block;font-style:normal}.v::after{content:"→";position:absolute;left:50%;top:-.62em;transform:translateX(-50%) scaleX(1.1);font-size:.66em;line-height:1;font-weight:700}
+.bx{background:var(--pale);border-radius:14px;padding:.8em 1.1em;margin-bottom:.8em}.k .bx{background:#fff}.d .bx{background:var(--main2)}.bx p:last-child{margin:0}
+.d .f{background:var(--main2);color:#fff}.d td,.d th{border-color:var(--main2)}td.q,th.q{text-align:right;font-variant-numeric:tabular-nums;padding-right:0}
+label b{font-variant-numeric:tabular-nums}label{display:block}.r label,.ds label{display:inline}
+.lb b{float:right;white-space:nowrap;margin-left:1em}
+input[type=range]{display:block}
+.o0{--t:#ffc928}.o1{--t:#7db4ff}.o2{--t:#8dffc0}.o3{--t:#ff9c9c}
+.tm div{border-color:transparent}.tm i{display:inline-block;width:.75em;height:.75em;border-radius:50%;background:var(--t);margin-right:.4em}
+.gs{position:relative;background:#16202b;border-radius:14px;overflow:hidden;height:clamp(150px,31vh,420px);margin-bottom:.6em}.gs canvas{position:absolute;inset:0;width:100%;height:100%}
+#gx .qt{margin-bottom:.4em}#gx .op{margin-top:.3em}#gx .op button{color:var(--ink)}#gx .op .g,#gx .op .w{color:#fff}
+.uv{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.uv button{aspect-ratio:1;border:0;border-radius:14px;background:var(--main2);color:#dde6ee;font-weight:800;padding:0}.uv button:hover:not(:disabled){background:#5a6f85}.uv button:disabled{cursor:default}.uv [class*=o]{background:var(--t);color:var(--ink)}.uv .x{background:#16202b;color:#6b7f93}.uv .se{outline:4px solid #fff}
+.mt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:10px}.mt button{min-height:64px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-weight:600;padding:.5em .8em}.mt .se{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.mt .g{background:var(--ok);color:#fff;border-color:var(--ok)}
+.ig header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1em 2em;align-items:center;padding-block:.8em}.ig header svg{width:100%;display:block;max-height:30vh}.ig .bd{gap:.8em 2em;padding:.9em 1.4em}.ig .ob{padding:.65em 1.4em}.ig .wr{padding:.7em 1.4em}
+.ig svg text{fill:#fff}
+@media(max-width:820px){.ig header{grid-template-columns:minmax(0,1fr)}.cl{grid-template-columns:minmax(0,1fr)}.cl .r{flex-wrap:wrap}.uv{gap:5px}.gs{height:190px}}
+.r+label.lb{margin-top:.7em}.r+p{margin-top:.6em}
+.ov{text-decoration:overline}
+</style></head><body>
+<main id="m" tabindex="-1">
+
+<section class="s d cov" id="mo-dau" data-t="Mở đầu"><canvas id="c0" aria-hidden="true"></canvas><div>
+<p><b>Team Vật lí cô Chang Chang</b><br>Vật lí 10, Chương I Mở đầu</p>
+<h1>Bài 2. An toàn trong phòng thực&nbsp;hành Vật&nbsp;lí</h1>
+<p style="margin-top:.7em">Cắm nhầm một chốt ampe kế, chuyện gì có thể xảy ra trong một giây?</p>
+<div class="r"><button class="b" data-go="khoi-dong">Vào bài học</button><button class="b o" data-go="infographic">Infographic tóm tắt</button><button class="b o" data-go="tro-choi">Trò chơi</button><button class="b o" data-go="luyen-tap">Luyện tập</button></div></div></section>
+
+<section class="s d" id="khoi-dong" data-t="Khởi động: tìm nguy cơ"><div>
+<h2>Phòng thực hành này có 6 nguy cơ. Em tìm được mấy?</h2>
+<div class="two"><div class="st"><canvas id="c1" style="cursor:pointer" aria-label="Phòng thực hành có sáu nguy cơ mất an toàn, chạm vào để tìm"></canvas></div><div>
+<p>Chạm vào chỗ em thấy không an toàn.</p><p class="big" id="n1"></p><div class="fb" id="f1" role="status">Quan sát kĩ mặt bàn, sàn nhà và ổ điện.</div><div class="r"><button class="b" id="h1">Gợi ý một chỗ</button><button class="b o" id="l1">Tìm lại</button></div></div></div></div></section>
+
+<section class="s d" id="thang-do" data-t="Chọn thang đo đúng"><div>
+<h2>Ampe kế: chọn nhầm thang đo thì sao?</h2>
+<div class="two"><div class="st"><canvas id="c2" aria-label="Mạch điện có nguồn, điện trở và ampe kế kim"></canvas></div><div>
+<div class="r" id="td" style="margin:0 0 .5em"><button class="b o">Thang 0,6 A</button><button class="b o">Thang 3 A</button></div><label for="r2" class="lb">Điện trở R <b id="r2o"></b></label><input type="range" id="r2" min="2" max="30" value="20"><button class="b" id="g2">Đóng công tắc</button><p id="k2" style="margin-top:.7em"></p>
+<div class="bx"><p>Chưa biết độ lớn cần đo: bắt đầu từ <b>thang lớn nhất</b>, rồi giảm dần. Mắc ampe kế <b>nối tiếp</b>, đúng chốt + và −.</p></div></div></div></div></section>
+
+<section class="s d" id="thong-so" data-t="Đọc thông số thiết bị"><div>
+<h2>Cắm thiết bị vào nguồn nào thì an toàn?</h2>
+<div class="two"><div class="st"><canvas id="c3" aria-label="Bóng đèn được nối với nguồn có điện áp khác nhau"></canvas></div><div>
+<p>Đèn ghi <b>12 V – 24 W</b>. Kéo điện áp của nguồn:</p><label for="u3" class="lb">Điện áp nguồn <b id="u3o"></b></label><input type="range" id="u3" min="0" max="24" value="6"><p id="k3"></p>
+<ul><li>Nhãn <b>AC</b> hoặc ~: dòng điện xoay chiều. <b>DC</b> hoặc −: dòng điện một chiều.</li><li><b>Input</b>: đầu vào. <b>Output</b>: đầu ra.</li><li>Biến áp ghi Input 220 V thì chỉ cắm vào nguồn 220 V.</li></ul></div></div></div></section>
+
+<section class="s k" id="bien-bao" data-t="Biển báo và kí hiệu"><div><h2>Mỗi biển cảnh báo điều gì?</h2><div id="bb"></div></div></section>
+
+<section class="s d" id="chay-no" data-t="Dập lửa đúng cách"><div>
+<h2>Bộ nguồn bốc cháy! Em chọn cách nào?</h2>
+<div class="two"><div class="st"><canvas id="c4" aria-label="Bộ nguồn điện đang cháy trên bàn"></canvas></div><div>
+<div class="op" id="dl"><button>Dội nước vào ngay</button><button>Ngắt cầu dao tổng trước</button><button>Xịt bình chữa cháy CO₂</button></div><div class="fb" id="f4" role="status">Chọn việc cần làm trước tiên.</div><div class="r"><button class="b o" id="l4">Thử lại</button></div>
+<p style="margin-top:.6em"><b>Lưu ý:</b> không phun CO₂ vào người, vì khí rất lạnh gây bỏng lạnh và làm ngạt. Lửa lớn thì rời phòng, báo thầy cô và gọi <b>114</b>.</p></div></div></div></section>
+
+<section class="s k" id="dien-giat" data-t="Khi có người bị điện giật"><div>
+<h2>Cứu người bị điện giật: làm việc nào trước?</h2><div id="tt"></div><p style="margin-top:.8em"><b>Tuyệt đối không</b> chạm tay trực tiếp vào nạn nhân khi chưa ngắt điện: em cũng sẽ bị giật.</p></div></section>
+
+<section class="s k" id="quy-tac" data-t="Nên hay không nên"><div>
+<h2>Nên hay không nên?</h2><div class="two eq top"><div id="q1"></div><div id="q2"></div></div></div></section>
+
+<section class="s k" id="infographic" data-t="Infographic tóm tắt"><div>
+<div class="r" style="margin:0 0 .6em"><button class="b" id="hd">Che từ khoá để tự nhớ</button><span id="ht" hidden>Chạm vào từng ô đen để mở.</span></div>
+<div class="ig" id="ig"><header><div><h2>An toàn phòng thực hành</h2><p>Đọc kĩ hướng dẫn, <u>hỏi thầy cô</u> trước khi bật nguồn điện.</p></div><svg id="isvg" viewBox="0 0 640 190" role="img" aria-label="Biển cảnh báo điện cao áp, cháy, nhiệt độ cao"></svg></header>
+<div class="ob three"><div><b class="h">Với điện</b>Kiểm tra mạch rồi mới <u>đóng nguồn</u>; tay khô, dây không hở.</div><div><b class="h">Với nhiệt</b>Dùng <u>găng tay, kẹp</u>; đèn cồn tránh xa vật dễ cháy.</div><div><b class="h">Với quang học</b>Không nhìn thẳng vào <u>tia laser</u>; cầm thấu kính ở mép.</div></div>
+<div class="bd"><div><h3>Chọn thang đo</h3><p>Bắt đầu từ thang <u>lớn nhất</u>.</p></div><div><h3>Điện áp</h3><p>Điện áp nguồn phải <u>bằng điện áp định mức</u> của thiết bị.</p></div><div><h3>AC và DC</h3><p>AC là dòng <u>xoay chiều</u>, DC là dòng <u>một chiều</u>.</p></div>
+<div><h3>Cháy do điện</h3><p><u>Ngắt điện</u> trước, không dùng nước.</p></div><div><h3>Người bị điện giật</h3><p>Ngắt điện hoặc dùng <u>vật cách điện</u> tách ra, rồi mới sơ cứu.</p></div><div><h3>Khi xong việc</h3><p>Tắt nguồn, <u>cất dụng cụ</u> đúng chỗ, vệ sinh bàn.</p></div></div>
+<div class="wr"><h3>Dễ nhầm</h3><ul><li>Ampe kế mắc nối tiếp, vôn kế mắc song song.</li><li>CO₂ dập lửa tốt nhưng không được phun vào người.</li><li>Rút phích cắm phải cầm vào phích, không kéo dây.</li><li>Input là đầu vào, output là đầu ra.</li></ul></div></div></div></section>
+
+<section class="s k" id="bai-mau" data-t="Bài mẫu giải từng bước"><div>
+<h2>Bài mẫu: nghĩ trước, rồi mở từng bước</h2><div class="r" id="xt" style="margin:0 0 .8em"></div><p class="qt" id="xq"></p><ol class="sp" id="xs"></ol><button class="b" id="xn">Mở bước tiếp theo</button></div></section>
+
+<section class="s d" id="tro-choi" data-t="Trò chơi: Dọn sạch nguy cơ"><div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;margin-bottom:.5em"><h2 style="margin:0">Dọn sạch nguy cơ</h2><button class="b o" id="gs">Tắt tiếng</button></div><div id="gx"></div></div></section>
+
+<section class="s" id="luyen-tap" data-t="Luyện tập 17 câu"><div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between"><h2 style="margin-bottom:.3em">Luyện tập</h2><span><b id="sc"></b> &nbsp;<button class="b o" id="rs">Làm lại từ đầu</button></span></div>
+<div class="qn" id="qn"></div><div id="qb"></div><div class="r"><button class="b o" id="qp">Câu trước</button><button class="b" id="qx">Câu tiếp</button></div></div></section>
+
+<section class="s y" id="ve-nha" data-t="Vận dụng và về nhà"><div>
+<h2>Vận dụng: nhân viên an toàn của nhà em</h2>
+<div class="two eq top"><div><p><b>Mỗi bạn làm một phiếu kiểm tra:</b></p><ul><li>Đi quanh nhà cùng người lớn, ghi 5 nguy cơ về điện, lửa, nước nóng.</li><li>Đọc nhãn 3 thiết bị: điện áp, công suất, AC hay DC.</li><li>Tìm vị trí cầu dao hoặc aptomat tổng. Mọi người trong nhà có biết chỗ đó không?</li><li>Chỉ quan sát, <b>không tự tháo ổ điện</b>.</li></ul></div>
+<div><p><b>Về nhà</b></p><ul><li>Che từ khoá trên infographic và tự nhớ lại.</li><li>Nhóm vẽ một tấm áp phích nội quy phòng thực hành.</li></ul><p style="margin-top:1em"><b>Nghĩ trước cho Bài 3:</b> năm bạn cùng đo chiều dài một cái bàn mà ra năm số khác nhau. Ai đúng?</p></div></div></div></section>
+</main>
+<div id="nt" hidden></div>
+<footer><button id="pv" aria-label="Trang trước">Trước</button><button id="nx">Tiếp</button><select id="sl" aria-label="Chọn trang"></select><span id="pg"></span><button id="nb" aria-pressed="false">Gợi ý giáo viên</button><button id="fs">Toàn màn hình</button></footer>
+<script>{
+"use strict";let NOTE={};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* ^(mũ), _(chỉ số dưới), ~F~ vectơ */
+const nu=s=>s.replace(/¯(.)/g,'<span class=ov>$1</span>').replace(/(\d) (?=\d{3}(?!\d))(?![^<]*>)/g,"$1\u00a0").replace(/\^\(([^)]*)\)/g,'<sup>$1</sup>').replace(/_\(([^)]*)\)/g,'<sub>$1</sub>').replace(/~([A-Za-zΔđ]+)~/g,'<span class=v>$1</span>');
+const m=$('#m');$$('.s>div',m).forEach(d=>d.innerHTML=nu(d.innerHTML));
+const fmt=(v,d=1)=>{let s=Math.abs(v).toFixed(d);const neg=v<0&&+s!==0;const[a,b]=s.split('.');return(neg?'−':'')+a.replace(/\B(?=(\d{3})+$)/g,'\u202f')+(b?','+b:'');};
+/* bỏ số 0 thừa sau dấu phẩy */
+const fx=(v,d=2)=>{const s=fmt(v,d);return s.includes(',')?s.replace(/,?0+$/,''):s;};
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={p:'#f0525c',n:'#5b98ea',y:'#ffc928',w:'#fff',m:'#b4c4d4',bg:'#16202b',mid:'#3d5064',a:'#ff9c9c',g:'#8dffc0',gr:'#2c3c4d'};
+const TC=['#ffc928','#7db4ff','#8dffc0','#ff9c9c'];
+/* ===== điều khiển trang ===== */
+const S=$$('.s'),TICK={},at=id=>S.findIndex(s=>s.id===id);let cur=0;
+$('#sl').innerHTML=S.map((s,i)=>`<option value="${i}">${i+1}. ${s.dataset.t}</option>`).join('');
+const ui=()=>{$('#sl').value=cur;$('#pg').textContent=`${cur+1} / ${S.length}`;$('#pv').disabled=!cur;$('#nx').disabled=cur===S.length-1;$('#nt').innerHTML=`<p>${nu(NOTE[S[cur].id]||'')}</p>`;try{history.replaceState(null,'','#'+S[cur].id);}catch{}};
+const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const f=q||calm||Math.abs(i-cur)>1;cur=i;m.scrollTo({left:i*m.clientWidth,behavior:f?'instant':'smooth'});ui();};
+let st;m.addEventListener('scroll',e=>{if(e.target!==m)return;clearTimeout(st);st=setTimeout(()=>{const i=Math.round(m.scrollLeft/m.clientWidth);if(i!==cur){cur=i;ui();}},140);});
+const roM=new ResizeObserver(()=>m.scrollTo({left:cur*m.clientWidth,behavior:'instant'}));roM.observe(m);
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#sl').onchange=e=>go(+e.target.value);
+$$('[data-go]').forEach(b=>b.onclick=()=>go(at(b.dataset.go)));
+$('#nb').onclick=()=>{const n=$('#nt');n.hidden=!n.hidden;$('#nb').setAttribute('aria-pressed',!n.hidden);};
+$('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen())?.catch?.(()=>{});};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d);}});
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)go(i,1);};addEventListener('hashchange',byHash);
+/* ===== hỗ trợ vẽ ===== */
+const mk=(id,w,h,vh)=>{const c=$(id),x=c.getContext('2d');c.style.aspectRatio=w+'/'+h;c.parentElement.style.cssText+=`;max-width:${(vh*w/h).toFixed(1)}vh;width:100%;margin-inline:auto`;x.fit=()=>{const cw=c.clientWidth,k=Math.min(2,devicePixelRatio||1),W=Math.round(cw*k);if(c.width!==W){c.width=W;c.height=Math.round(W*h/w);}x.setTransform(c.width/w,0,0,c.height/h,0,0);x.s=Math.min(1,cw/w);x.fillStyle=C.bg;x.fillRect(0,0,w,h);};x.pos=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height];};return x;};
+/* mô phỏng: chỉ chạy khi trang chứa nó đang mở */
+const sim=(id,w,h,vh,f)=>{const x=mk(id,w,h,vh),i=S.indexOf($(id).closest('.s')),o=TICK[i];TICK[i]=dt=>{o?.(dt);x.fit();f(x,dt);};return x;};
+/* bìa: khung vẽ nửa trên, f(x,W,H,t,dt) */
+const cover=f=>{const c=$('#c0'),x=c.getContext('2d');let t=0;TICK[0]=dt=>{const k=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight;if(c.width!==Math.round(W*k)||c.height!==Math.round(H*k)){c.width=Math.round(W*k);c.height=Math.round(H*k);}t+=calm?0:dt;x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.save();f(x,W,H*.44,t,dt);x.restore();};};
+const T=(x,s,a,b,o={})=>{const z=Math.min((o.z||17)*1.7,(o.z||17)/(x.s||1));x.font=`${o.b||600} ${z}px "Be Vietnam Pro",Arial,sans-serif`;x.fillStyle=o.c||C.w;x.textAlign=o.al||'left';x.textBaseline='middle';x.fillText(s,a,b);};
+const dot=(x,a,b,r,c)=>{x.beginPath();x.arc(a,b,Math.max(0,r),0,7);x.fillStyle=c;x.fill();};
+const ball=(x,a,b,r,c)=>{dot(x,a,b,r,c);if(r>4)dot(x,a-r*.3,b-r*.32,r*.28,'#ffffff90');};
+const ln=(x,p,c,w=2)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.strokeStyle=c;x.lineWidth=w;x.lineJoin=x.lineCap='round';x.stroke();};
+const dash=(x,p,c,w=2)=>{x.setLineDash([7,7]);ln(x,p,c,w);x.setLineDash([]);};
+const pl=(x,p,c)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.closePath();x.fillStyle=c;x.fill();};
+const bx=(x,a,b,w,h,c,r=6)=>{x.beginPath();x.roundRect(a,b,Math.max(0,w),Math.max(0,h),Math.min(r,Math.max(0,w)/2,Math.max(0,h)/2));x.fillStyle=c;x.fill();};
+/* mũi tên từ (a,b), độ dài (dx,dy), nhãn có dấu vectơ nếu o.v */
+const arr=(x,a,b,dx,dy,c,s,o={})=>{const L=Math.hypot(dx,dy);if(L<3)return;const ux=dx/L,uy=dy/L,h=Math.min(16,L*.5),w=o.w||5,X=a+dx,Y=b+dy;ln(x,[[a,b],[X-ux*h*.8,Y-uy*h*.8]],c,w);pl(x,[[X,Y],[X-ux*h-uy*h*.55,Y-uy*h+ux*h*.55],[X-ux*h+uy*h*.55,Y-uy*h-ux*h*.55]],c);if(s){const q=o.p||[ux*20-uy*4,uy*20+ux*4],tx=X+q[0],ty=Y+q[1];T(x,s,tx,ty,{c,al:'center',z:o.z||20,b:700});if(o.v!==0){const k=Math.min(1.7,1/(x.s||1)),z=(o.z||20)*k,ww=z*.34,y0=ty-z*.68,x0=tx-(s.length>1?z*.18:0);ln(x,[[x0-ww,y0],[x0+ww,y0]],c,1.8*k);ln(x,[[x0+ww-4*k,y0-3.5*k],[x0+ww,y0],[x0+ww-4*k,y0+3.5*k]],c,1.8*k);}}};
+const crate=(x,a,b,s,c='#c98a3c')=>{bx(x,a-s/2,b-s,s,s,c,s*.06);ln(x,[[a-s*.4,b-s*.9],[a+s*.4,b-s*.1]],'#8a5a20',s*.06);ln(x,[[a+s*.4,b-s*.9],[a-s*.4,b-s*.1]],'#8a5a20',s*.06);x.strokeStyle='#8a5a20';x.lineWidth=s*.07;x.strokeRect(a-s*.46,b-s*.96,s*.92,s*.92);};
+const wheel=(x,a,b,r,t=0)=>{dot(x,a,b,r,'#0a0f15');dot(x,a,b,r*.55,'#cfd6de');ln(x,[[a-Math.cos(t)*r*.5,b-Math.sin(t)*r*.5],[a+Math.cos(t)*r*.5,b+Math.sin(t)*r*.5]],'#6b7480',r*.16);};
+const car=(x,a,b,s,c=C.p,t=0)=>{pl(x,[[a-s*.28,b-s*.36],[a-s*.16,b-s*.56],[a+s*.14,b-s*.56],[a+s*.3,b-s*.36]],c);pl(x,[[a-s*.2,b-s*.37],[a-s*.12,b-s*.5],[a-s*.01,b-s*.5],[a-s*.01,b-s*.37]],'#d6ecff');pl(x,[[a+s*.03,b-s*.37],[a+s*.03,b-s*.5],[a+s*.11,b-s*.5],[a+s*.21,b-s*.37]],'#d6ecff');bx(x,a-s*.5,b-s*.38,s,s*.26,c,s*.08);dot(x,a+s*.47,b-s*.27,s*.035,C.y);wheel(x,a-s*.28,b-s*.11,s*.11,t);wheel(x,a+s*.28,b-s*.11,s*.11,t);};
+/* người: (a,b) là điểm đặt chân, s là chiều cao, h là vị trí hai bàn tay tính từ vai */
+const man=(x,a,b,s,c=C.n,h=[[.2,.1],[.24,.14]],leg=.1,lean=0)=>{const X=a+lean*s,ys=b-s*.74,yh=b-s*.42;const w=s*.085;ln(x,[[a-leg*s,b],[a-leg*s*.3,b-s*.2],[a+lean*s*.4,yh]],'#26324f',w);ln(x,[[a+leg*s,b],[a+leg*s*.9,b-s*.22],[a+lean*s*.4,yh]],'#34446b',w);ln(x,[[a+lean*s*.4,yh],[X,ys]],c,s*.15);h.forEach(q=>ln(x,[[X,ys+s*.03],[X+q[0]*s*.5+(q[1]>0?0:s*.03),ys+q[1]*s*.5+s*.05],[X+q[0]*s,ys+q[1]*s]],'#f3c19b',w*.8));dot(x,X+lean*s*.25,b-s*.89,s*.1,'#f3c19b');x.beginPath();x.arc(X+lean*s*.25,b-s*.91,s*.105,Math.PI,0);x.fillStyle='#3a1f16';x.fill();};
+const spring=(x,x1,y1,x2,y2,n,r,c='#cfd6de',w=3.5)=>{const L=Math.hypot(x2-x1,y2-y1)||1,ux=(x2-x1)/L,uy=(y2-y1)/L,p=[[x1,y1]],e=Math.min(10,L*.08);for(let i=0;i<=n*2;i++){const d=e+(L-2*e)*i/(n*2),k=i===0||i===n*2?0:i%2?r:-r;p.push([x1+ux*d-uy*k,y1+uy*d+ux*k]);}p.push([x2,y2]);ln(x,p,c,w);};
+const tree=(x,a,b,s)=>{bx(x,a-s*.05,b-s*.45,s*.1,s*.45,'#7a4a2b',2);dot(x,a,b-s*.66,s*.28,'#2f8f57');dot(x,a-s*.16,b-s*.5,s*.2,'#2a7f4d');dot(x,a+s*.17,b-s*.52,s*.2,'#37a165');};
+const house=(x,a,b,w,h,on,c='#1f2d3a')=>{bx(x,a,b-h,w,h,c,3);const n=Math.max(1,w/16|0),r=Math.max(1,h/20|0);for(let i=0;i<n;i++)for(let j=0;j<r;j++)bx(x,a+(i+.5)*w/n-3.5,b-h+8+j*18,7,9,on(i,j)?C.y:'#43576a',1);};
+/* đồ thị: trả về hàm đổi (giá trị x, giá trị y) thành toạ độ trên hình */
+const gr=(x,o)=>{const P=(a,b)=>[o.l+o.w*a/o.X,o.t+o.h-o.h*b/o.Y];(o.yt||[]).forEach(v=>{ln(x,[P(0,v),P(o.X,v)],'#324457',1);T(x,o.yf?o.yf(v):fx(v),o.l-9,P(0,v)[1],{al:'right',c:C.m,z:15});});(o.xt||[]).forEach(v=>{ln(x,[P(v,0),P(v,o.Y)],'#27363f',1);T(x,o.xf?o.xf(v):fx(v),P(v,0)[0],o.t+o.h+17,{al:'center',c:C.m,z:15});});ln(x,[[o.l,o.t-6],[o.l,o.t+o.h],[o.l+o.w+6,o.t+o.h]],C.w,2.5);T(x,o.yl,o.l+(o.ylx??-4),o.t-20,{c:C.m,z:15});T(x,o.xl,o.l+o.w+4,o.t+o.h+(o.xly??36),{al:'right',c:C.m,z:15});return P;};
+const fn=(x,P,f,a,b,c,w=3.5,n=80)=>ln(x,Array.from({length:n+1},(_,i)=>{const v=a+(b-a)*i/n;return P(v,f(v));}),c,w);
+const key=(x,s,a,b,c)=>{dot(x,a,b,7,c);T(x,s,a+14,b,{z:15});};
+/* thanh năng lượng thẳng đứng */
+const vbar=(x,a,b,w,h,u,c,s,v)=>{bx(x,a,b-h,w,h,C.gr,6);const k=Math.max(0,Math.min(1,u))*h;if(k>1)bx(x,a,b-k,w,k,c,6);T(x,s,a+w/2,b+17,{al:'center',z:15,c});if(v)T(x,v,a+w/2,b-h-15,{al:'center',z:15});};
+/* ===== các hoạt động dùng chung ===== */
+const V=id=>+$(id).value,out=(id,s)=>{const e=$(id);if(e.dataset.h!==s){e.dataset.h=s;e.innerHTML=nu(s);}};
+const on=(ids,f)=>{ids.split(' ').forEach(i=>$(i).addEventListener('input',()=>f()));f();};
+const pick=(id,f,i=0)=>{const B=$$(id+' button'),s=j=>{B.forEach((b,k)=>b.setAttribute('aria-pressed',k===j));f(j);};B.forEach((b,j)=>b.onclick=()=>s(j));s(i);return s;};
+$$('[data-ask]').forEach(d=>{const f=d.nextElementSibling;d.onclick=e=>{const b=e.target.closest('button');if(!b)return;const ok=b.dataset.v==='1';$$('button',d).forEach(q=>q.className=q===b?(ok?'g':'w'):'');f.className='fb '+(ok?'g':'');f.innerHTML=(ok?'<b>Đúng.</b> ':'<b>Nghĩ lại nhé.</b> ')+(ok?f.dataset.ok:f.dataset.no);d.dispatchEvent(new CustomEvent('pick',{detail:ok}));};});
+$$('.rv').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+/* phân loại: mỗi dòng [nội dung, chỉ số nhóm đúng, lời giải thích] */
+const clas=(id,cats,L)=>{const d=$(id);d.innerHTML=L.map((q,i)=>`<div class="cl"><span>${nu(q[0])}</span><div class="r">${cats.map((c,j)=>`<button data-i="${i}" data-j="${j}">${nu(c)}</button>`).join('')}</div><small hidden></small></div>`).join('');d.onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,ok=+b.dataset.j===L[i][1],r=b.closest('.cl');$$('button',r).forEach(q=>q.className=q===b?(ok?'g':'w'):'');const s=$('small',r);s.hidden=!ok||!L[i][2];s.innerHTML=nu(L[i][2]||'');};};
+/* ghép cặp */
+const match=(id,L)=>{const d=$(id),n=L.length,o=[...Array(n).keys()].map(i=>(i*3+1)%n);const ord=new Set(o).size===n?o:[...Array(n).keys()].reverse();let s=-1;d.innerHTML=`<div class="two eq top"><div class="mt" style="grid-template-columns:1fr">${L.map((q,i)=>`<button data-a="${i}">${nu(q[0])}</button>`).join('')}</div><div class="mt" style="grid-template-columns:1fr">${ord.map(i=>`<button data-b="${i}">${nu(L[i][1])}</button>`).join('')}</div></div><div class="fb" role="status">Chạm một ô bên trái, rồi chạm ô tương ứng bên phải.</div>`;const f=$('.fb',d);d.onclick=e=>{const b=e.target.closest('button');if(!b||b.classList.contains('g'))return;if(b.dataset.a){s=+b.dataset.a;$$('[data-a]',d).forEach(q=>q.classList.toggle('se',q===b));}else if(s>=0){if(+b.dataset.b===s){b.classList.add('g');const a=$(`[data-a="${s}"]`,d);a.classList.remove('se');a.classList.add('g');f.innerHTML=$$('[data-a].g',d).length===n?'<b>Ghép đúng hết rồi.</b>':'<b>Đúng.</b> '+nu(L[s][2]||'');s=-1;}else f.innerHTML='Chưa khớp, thử ô khác.';}};};
+/* sắp thứ tự các bước: L theo đúng thứ tự, o là thứ tự hiện ra */
+const order=(id,L,o,end='Đúng thứ tự rồi.')=>{const d=$(id);let k=0;d.innerHTML='<div class="mt"></div><div class="fb" role="status"></div><div class="r"><button class="b o">Làm lại</button></div>';const f=$('.fb',d),g=$('.mt',d),w=()=>{g.innerHTML=o.map(i=>`<button data-i="${i}" class="${i<k?'g':''}">${i<k?i+1+'. ':''}${nu(L[i])}</button>`).join('');};g.onclick=e=>{const b=e.target.closest('button');if(!b||+b.dataset.i<k)return;if(+b.dataset.i===k){k++;w();f.textContent=k===L.length?end:`Đúng. Tiếp theo là bước ${k+1}?`;}else f.textContent='Chưa phải bước này. Có việc nào phải làm trước không?';};const z=()=>{k=0;w();f.textContent='Bước đầu tiên là gì?';};$('.r button',d).onclick=z;z();};
+/* cảnh trò chơi: đường đua ngang và leo lên; f(x,X,Y,cỡ,đội,t) */
+const lanes=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,h=H/n,x0=Math.min(70,W*.09),x1=W-Math.min(70,W*.1);T_.forEach((q,i)=>{const g=(i+1)*h-h*.14,X=x0+(x1-x0)*q.u,sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,0,i*h,W,h,'#ffffff14',0);if(!o.nr)bx(x,0,g,W,h*.14,o.c||C.mid,0);for(let k=0;k<=12;k++){const a=x0+(x1-x0)*k/12;ln(x,[[a,g],[a,g+h*.09]],k%3?'#ffffff50':'#ffffffb0',2);}ln(x,[[x1+14,g],[x1+14,g-h*.62]],'#fff',2.5);pl(x,[[x1+14,g-h*.62],[x1+40,g-h*.5],[x1+14,g-h*.38]],q.c);f(x,X+sh,g,Math.min(h*.72,95),q,t);});};
+const climb=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,g=H-10,top=H*.2;bx(x,0,g,W,10,o.c||C.mid,0);T_.forEach((q,i)=>{const X=W*(i+.5)/n,Y=g-(g-top)*q.u,w=Math.min(60,W/n*.3),sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,X-w*1.5,0,w*3,g,'#ffffff12',8);for(let k=0;k<=12;k++){const y=g-(g-top)*k/12;ln(x,[[X+w,y],[X+w+(k%3?8:16),y]],'#ffffff80',2);}ln(x,[[X+w,g],[X+w,top]],'#ffffff60',2);pl(x,[[X+w,top],[X+w+22,top-9],[X+w,top-18]],q.c);f(x,X+sh,Y,Math.min(H*.2,W/n*.4,60),q,t);});};
+const arc=(x,X,Y,r,a,b,c,w=3)=>{x.beginPath();x.arc(X,Y,r,a,b);x.strokeStyle=c;x.lineWidth=w;x.stroke();};
+
+/* ========== NỘI DUNG RIÊNG CỦA BÀI ========== */
+NOTE={'mo-dau':'Bài dạy trong 1 đến 2 tiết. Nếu có thể, dạy tại phòng thực hành của trường.','khoi-dong':'7 phút. Chạm vào hình để đánh dấu. Yêu cầu học sinh nói hậu quả của từng nguy cơ.',
+'thang-do':'8 phút. Cho R nhỏ với thang 0,6 A để thấy quá thang. Nhắc: trong thực tế kim bật mạnh và có thể cháy cầu chì hoặc hỏng máy.','thong-so':'5 phút. Mang thiết bị thật cho học sinh đọc nhãn.',
+'bien-bao':'5 phút.','chay-no':'6 phút. Chỉ cho học sinh vị trí cầu dao và bình chữa cháy thật của phòng.','dien-giat':'5 phút. Số gọi cấp cứu là 115.','quy-tac':'5 phút.','ve-nha':'3 phút.'};
+cover((x,W,H,t)=>{const g=H*.94;bx(x,0,g,W,H*.07,C.mid,0);const n=3,s=Math.min(H*.62,W/5);[['#ffc928',0],['#ffc928',1],['#ffc928',2]].forEach(([c],i)=>{const X=W*(.25+i*.25),y=g-H*.16,p=1+.02*Math.sin(t*2+i);ln(x,[[X,g],[X,y-4]],'#cfd6de',7);const h=s*p;pl(x,[[X,y-h],[X-h*.58,y],[X+h*.58,y]],'#141c26');pl(x,[[X,y-h*.86],[X-h*.46,y-h*.07],[X+h*.46,y-h*.07]],c);sign(x,X,y-h*.33,h*.42,i,t);});});
+function sign(x,X,Y,s,i,t=0){const k='#141c26';if(i===0)pl(x,[[X+s*.16,Y-s*.5],[X-s*.26,Y+s*.06],[X-s*.02,Y+s*.06],[X-s*.14,Y+s*.5],[X+s*.28,Y-s*.1],[X+s*.04,Y-s*.1]],k);if(i===1){x.beginPath();x.moveTo(X-s*.3,Y+s*.3);x.quadraticCurveTo(X-s*.42,Y-s*.05,X-s*.08,Y-s*.2);x.quadraticCurveTo(X,Y-s*.3,X-s*.02,Y-s*.52);x.quadraticCurveTo(X+s*.36,Y-s*.2,X+s*.32,Y+s*.3);x.closePath();x.fillStyle=k;x.fill();bx(x,X-s*.4,Y+s*.36,s*.8,s*.1,k,0);}if(i===2){dot(x,X-s*.3,Y+s*.1,s*.1,k);ln(x,[[X-s*.3,Y+s*.1],[X+s*.45,Y+s*.1]],k,s*.07);for(let j=0;j<7;j++){const a=j*Math.PI/4+.4;ln(x,[[X-s*.3+Math.cos(a)*s*.16,Y+s*.1+Math.sin(a)*s*.16],[X-s*.3+Math.cos(a)*s*.3,Y+s*.1+Math.sin(a)*s*.3]],k,s*.05);}}}
+{const Z=[[118,300,54,'Dây điện bị hở vỏ: dễ chập mạch, điện giật.'],[250,210,46,'Cốc nước đặt sát bộ nguồn điện: nước đổ vào gây chập điện.'],[392,212,46,'Đèn cồn đang cháy để cạnh chồng giấy: dễ cháy.'],[330,392,60,'Vũng nước trên sàn: dễ trượt ngã, dẫn điện.'],[560,160,50,'Ổ cắm quá nhiều phích: quá tải, nóng chảy, cháy.'],[540,330,56,'Cặp sách vứt ở lối đi: vấp ngã, cản đường thoát hiểm.']];let F=[],hi=-1;const c=$('#c1'),up=()=>{$('#n1').textContent=F.length+'/6';};up();const x=sim('#c1',680,460,62,(x)=>{bx(x,0,0,680,350,'#1f2d3a',0);bx(x,0,350,680,110,C.mid,0);bx(x,180,236,290,14,'#c98a3c',3);ln(x,[[200,250],[200,385]],'#8a5a20',10);ln(x,[[450,250],[450,385]],'#8a5a20',10);bx(x,278,188,70,48,'#cfd6de',5);bx(x,286,196,34,16,'#0a0f15',2);T(x,'9,0',303,204,{al:'center',z:11,c:C.g});dot(x,332,204,6,C.p);pl(x,[[234,196],[266,196],[262,236],[238,236]],'#9cc6ff90');bx(x,238,208,24,27,'#5b98ea',2);pl(x,[[372,236],[378,212],[394,212],[400,236]],'#9cc6ff');ln(x,[[386,212],[386,205]],'#fff',5);const q=Math.sin(performance.now()/90)*2;pl(x,[[379,205],[386+q,180],[393,205]],'#ff8a3a');for(let i=0;i<5;i++)bx(x,408+i%2*3,229-i*5,44,5,i%2?'#fff':'#dde6ee',0);ln(x,[[278,222],[160,250],[118,300],[60,340]],'#111',6);ln(x,[[104,309],[132,290]],C.y,4);ln(x,[[132,290],[140,278]],C.p,2);x.beginPath();x.ellipse(330,392,58,15,0,0,7);x.fillStyle='#7db4ff80';x.fill();bx(x,535,130,54,60,'#fff',6);for(let i=0;i<4;i++){bx(x,538+(i%2)*26,135+(i/2|0)*27,22,20,['#f0525c','#111','#5b98ea','#111'][i],3);ln(x,[[549+(i%2)*26,154+(i/2|0)*27],[540+i*14,220]],'#111',3);}bx(x,506,304,66,52,C.p,10);bx(x,520,322,38,22,'#a82f38',4);x.strokeStyle=C.p;x.lineWidth=5;x.beginPath();x.arc(539,304,14,Math.PI,0);x.stroke();bx(x,610,120,56,230,'#5a7188',3);T(x,'lối ra',638,108,{al:'center',z:14,c:C.g});dot(x,656,240,4,C.y);bx(x,40,60,26,70,C.p,8);T(x,'bình chữa cháy',20,44,{z:13,c:C.m});F.forEach(i=>{arc(x,Z[i][0],Z[i][1],Z[i][2]*.8,0,7,C.g,5);});if(hi>=0&&!F.includes(hi)){x.setLineDash([6,8]);arc(x,Z[hi][0],Z[hi][1],Z[hi][2],0,7,C.y,4);x.setLineDash([]);}});c.onclick=e=>{const p=x.pos(e),i=Z.findIndex(z=>Math.hypot(z[0]-p[0],z[1]-p[1])<z[2]);if(i<0){$('#f1').textContent='Chỗ này an toàn. Tìm chỗ khác nhé.';return;}if(!F.includes(i))F.push(i);$('#f1').innerHTML='<b>Đúng.</b> '+Z[i][3]+(F.length===6?' <b>Đã tìm đủ!</b>':'');up();};$('#h1').onclick=()=>{hi=Z.findIndex((z,i)=>!F.includes(i));};$('#l1').onclick=()=>{F=[];hi=-1;$('#f1').textContent='Quan sát kĩ mặt bàn, sàn nhà và ổ điện.';up();};}
+{let k=1,on_=false,z=0;const up=()=>{const R=V('#r2');$('#r2o').textContent=R+' Ω';const I=6/R,m=k?3:.6;out('#k2',!on_?'Nguồn 6 V. Công tắc đang mở, kiểm tra mạch trước khi đóng.':I>m?`I = 6/${R} = ${fmt(I,2)} A > ${fx(m)} A. <b>Quá thang đo, hỏng ampe kế!</b>`:`I = 6/${R} = <b>${fmt(I,2)} A</b>. ${k&&I<.5?'Kim lệch ít, nên chuyển sang thang 0,6 A để đọc chính xác hơn.':'Đọc tốt.'}`);};pick('#td',i=>{k=i;on_=false;$('#g2').textContent='Đóng công tắc';up();},1);on('#r2',up);$('#g2').onclick=()=>{on_=!on_;$('#g2').textContent=on_?'Mở công tắc':'Đóng công tắc';up();};sim('#c2',680,450,62,(x,dt)=>{const I=on_?6/V('#r2'):0,m=k?3:.6,u=Math.min(1.12,I/m);z+=(u-z)*Math.min(1,dt*(calm?60:8));const w='#cfd6de';ln(x,[[90,330],[90,400],[590,400],[590,330]],w,4);ln(x,[[90,290],[90,120],[200,120]],w,4);ln(x,[[480,120],[590,120],[590,270]],w,4);ln(x,[[64,290],[116,290]],C.p,6);ln(x,[[76,306],[104,306]],C.n,6);ln(x,[[90,306],[90,330]],w,4);T(x,'6 V',34,298,{al:'center'});dot(x,300,400,6,C.y);dot(x,370,400,6,C.y);bx(x,304,396,62,8,C.bg,0);ln(x,[[300,400],on_?[370,400]:[360,366]],C.y,6);bx(x,572,270,36,60,C.p,3);T(x,V('#r2')+' Ω',560,300,{al:'right'});bx(x,200,40,280,210,'#fff',14);const cx=340,cy=200,A0=Math.PI*1.17,A1=Math.PI*1.83;arc(x,cx,cy,120,A0,A1,'#141c26',3);for(let i=0;i<=6;i++){const a=A0+(A1-A0)*i/6;ln(x,[[cx+Math.cos(a)*120,cy+Math.sin(a)*120],[cx+Math.cos(a)*(i%3?110:104),cy+Math.sin(a)*(i%3?110:104)]],'#141c26',2.5);if(i%2===0)T(x,fx(m*i/6),cx+Math.cos(a)*138,cy+Math.sin(a)*136,{al:'center',z:14,c:'#141c26'});}const a=A0+(A1-A0)*z;ln(x,[[cx,cy],[cx+Math.cos(a)*108,cy+Math.sin(a)*108]],C.p,4);dot(x,cx,cy,9,'#141c26');T(x,'A',cx,cy+30,{al:'center',z:24,c:'#141c26',b:800});if(u>1){for(let i=0;i<6;i++){const q=(performance.now()/900+i/6)%1;x.globalAlpha=.6*(1-q);dot(x,cx+40+Math.sin(i*3+q*4)*20,90-q*80,12+q*18,'#9aa3ad');}x.globalAlpha=1;T(x,'QUÁ THANG ĐO',cx,275,{al:'center',c:C.a,z:22});}});}
+{on('#u3',()=>{const u=V('#u3');$('#u3o').textContent=u+' V';out('#k3',u===0?'Chưa có điện.':u<11?'Thấp hơn định mức: đèn sáng <b>yếu</b>.':u<=13?'Đúng định mức: đèn sáng <b>bình thường</b>.':u<=17?'Cao hơn định mức: đèn sáng quá mức, <b>nhanh hỏng</b>.':'Quá cao: <b>dây tóc đứt</b>, đèn hỏng.');});sim('#c3',640,440,60,x=>{const u=V('#u3'),b=u>17,k=b?0:Math.min(1.5,(u/12)**2);const g=x.createRadialGradient(320,170,20,320,170,70+150*k);g.addColorStop(0,`rgba(255,220,110,${Math.min(.95,k)})`);g.addColorStop(1,'rgba(255,220,110,0)');x.fillStyle=g;x.fillRect(0,0,640,400);dot(x,320,170,80,b?'#4a4f55':`rgba(255,240,190,${.15+.5*Math.min(1,k)})`);arc(x,320,170,80,0,7,'#cfd6de',3);const f=b?[[290,230],[300,170],[308,160]]:[[290,230],[300,160],[310,180],[320,160],[330,180],[340,160],[350,230]];ln(x,f,b?'#111':k>.05?'#ff9a2a':'#8a6a4a',4);if(b)ln(x,[[332,178],[340,160],[350,230]],'#111',4);bx(x,288,240,64,50,'#9aa3ad',6);for(let i=0;i<3;i++)ln(x,[[288,252+i*13],[352,258+i*13]],'#6b7480',3);ln(x,[[300,290],[300,350],[120,350]],C.p,4);ln(x,[[340,290],[340,350],[520,350]],C.n,4);bx(x,40,320,90,60,'#cfd6de',8);T(x,u+' V',85,350,{al:'center',c:'#141c26',z:22,b:800});ln(x,[[520,350],[560,350],[560,410],[85,410],[85,380]],C.n,4);T(x,'12 V – 24 W',320,60,{al:'center',c:C.y,z:20});});}
+{const sv=s=>`<svg viewBox="0 0 100 88" width="62" role="img" aria-label="biển cảnh báo" style="vertical-align:middle"><path d="M50 3L97 85H3Z" fill="#ffc928" stroke="#141c26" stroke-width="6" stroke-linejoin="round"/>${s}</svg>`;match('#bb',[[sv('<path d="M55 26L38 54H48L42 76L63 46H52Z" fill="#141c26"/>'),'Nguy hiểm về điện'],[sv('<path d="M36 68Q28 50 45 42Q50 36 49 26Q70 42 65 68Z" fill="#141c26"/><path d="M30 75H70" stroke="#141c26" stroke-width="5"/>'),'Chất dễ cháy'],[sv('<circle cx="38" cy="58" r="5" fill="#141c26"/><path d="M38 58H76M38 44V34M38 72V78M27 48L20 42M27 67L20 73M49 48L54 42M49 67L54 73" stroke="#141c26" stroke-width="4"/>'),'Tia laser, không nhìn thẳng'],[sv('<path d="M34 34q-7 7 0 14t0 14M50 34q-7 7 0 14t0 14M66 42q-6 6 0 11t0 9" fill="none" stroke="#141c26" stroke-width="5"/><path d="M26 74H74" stroke="#141c26" stroke-width="6"/>'),'Bề mặt nóng'],[sv('<path d="M30 34V54a20 20 0 0 0 40 0V34H58V54a8 8 0 0 1-16 0V34Z" fill="#141c26"/>'),'Từ trường mạnh']]);}
+{let s=0,t=0;const F=$('#f4'),B=$$('#dl button');const set=(c,h)=>{F.className='fb '+c;F.innerHTML=h;};const rs=()=>{s=0;B.forEach(b=>b.className='');set('','Chọn việc cần làm trước tiên.');};B.forEach((b,i)=>b.onclick=()=>{t=0;B.forEach(q=>{if(q.className==='w')q.className='';});if(i===0){b.className='w';if(s<1)s=-1;set('w','<b>Nguy hiểm.</b> Nước dẫn điện, người dội nước có thể bị điện giật.');}else if(i===1){b.className='g';if(s<1)s=1;set('g','<b>Đúng.</b> Đã ngắt điện. Giờ dập lửa bằng gì?');}else if(s<1){b.className='w';set('w','CO₂ dùng được, nhưng phải <b>ngắt điện trước</b>, nếu không lửa dễ bùng lại.');}else{b.className='g';s=2;set('g','<b>Chuẩn.</b> CO₂ không dẫn điện, ngăn khí oxygen tiếp xúc với ngọn lửa và không làm ướt thiết bị.');}});$('#l4').onclick=rs;sim('#c4',640,440,60,(x,dt)=>{t+=dt;const n=performance.now()/1000;bx(x,0,380,640,60,C.mid,0);bx(x,100,290,440,16,'#c98a3c',3);ln(x,[[130,306],[130,384]],'#8a5a20',12);ln(x,[[510,306],[510,384]],'#8a5a20',12);bx(x,250,220,140,70,'#5a7188',8);bx(x,264,234,60,26,'#0a0f15',3);bx(x,40,60,64,100,'#fff',6);ln(x,[[72,110],[72,s>=1?136:84]],s>=1?C.g:C.p,12);T(x,'cầu dao',72,46,{al:'center',z:15});ln(x,[[72,160],[72,270],[250,270]],s>=1?'#6b7480':C.y,4);const k=s===2?Math.max(0,1-t*.7):1;if(k>0)for(let i=0;i<5;i++){const X=262+i*29,h=(70+40*Math.sin(n*9+i*2))*k;pl(x,[[X-20*k,222],[X+Math.sin(n*7+i)*8,222-h],[X+20*k,222]],'#ff8a3a');pl(x,[[X-10*k,222],[X,222-h*.55],[X+10*k,222]],C.y);}if(s===-1&&t<3){for(let i=0;i<9;i++)dot(x,450-i*12-(t*200%12),90+i*13,7,'#7db4ff');for(let i=0;i<3;i++){const a=300+i*30;ln(x,[[a,200],[a+12,170],[a-2,165],[a+14,130]],C.y,4);}T(x,'ĐIỆN GIẬT!',470,200,{c:C.a,z:24});}if(s===2&&t<2.4){bx(x,500,170,40,100,C.p,10);for(let i=0;i<16;i++){const q=((n*2+i/16)%1);x.globalAlpha=.5*(1-q);dot(x,495-q*190,185+Math.sin(i*5)*22*q+q*16,8+q*22,'#fff');}x.globalAlpha=1;}if(s===2&&t>1.6)T(x,'Lửa đã tắt',320,110,{al:'center',c:C.g,z:24});});}
+order('#tt',['Ngắt cầu dao, hoặc dùng vật khô cách điện tách nạn nhân ra','Gọi người lớn, thầy cô; gọi cấp cứu 115','Kiểm tra nạn nhân còn thở không','Hô hấp nhân tạo, ép tim nếu cần, tới khi có y tế'],[2,0,3,1],'Đúng. An toàn cho mình trước, rồi mới cứu được người khác.');
+clas('#q1',['Nên','Không'],[['Đọc hướng dẫn và kí hiệu trên thiết bị trước khi dùng',0],['Cầm dây điện giật mạnh để rút phích',1,'Dây dễ đứt ngầm, hở điện. Cầm vào phích.'],['Để thầy cô kiểm tra mạch rồi mới cấp điện',0],['Chiếu tia laser vào mắt bạn cho vui',1,'Có thể gây hỏng võng mạc vĩnh viễn.']]);clas('#q2',['Nên','Không'],[['Lau tay khô trước khi cắm điện',0],['Thổi tắt đèn cồn bằng miệng',1,'Lửa có thể tạt ngược. Hãy đậy nắp đèn.'],['Đeo găng chịu nhiệt khi cầm vật nóng',0],['Ăn uống trong phòng thực hành',1]]);
+{const tr=(X,s)=>`<g transform="translate(${X} 10) scale(1.900)"><path d="M50 3L97 85H3Z" fill="var(--acc)" stroke="#141c26" stroke-width="6" stroke-linejoin="round"/>${s}</g>`;$('#isvg').innerHTML=tr(10,'<path d="M55 26L38 54H48L42 76L63 46H52Z" fill="#141c26"/>')+tr(225,'<path d="M36 68Q28 50 45 42Q50 36 49 26Q70 42 65 68Z" fill="#141c26"/><path d="M30 75H70" stroke="#141c26" stroke-width="5"/>')+tr(440,'<path d="M34 34q-7 7 0 14t0 14M50 34q-7 7 0 14t0 14M66 42q-6 6 0 11t0 9" fill="none" stroke="#141c26" stroke-width="5"/><path d="M26 74H74" stroke="#141c26" stroke-width="6"/>');}
+const X=[['Chọn thang đo','Mạch có nguồn 9 V và điện trở 30 Ω. Ampe kế có hai thang 0,6 A và 3 A. Chọn thang nào?',['<b>Ước lượng:</b> I = U/R = 9/30 = 0,3 A.','<b>So sánh:</b> 0,3 A nhỏ hơn cả 0,6 A và 3 A, cả hai thang đều an toàn.','<b>Độ chính xác:</b> thang 0,6 A cho kim lệch nhiều hơn, đọc rõ hơn.','<b>Cách làm:</b> khi chưa chắc, bắt đầu từ thang 3 A, thấy kim lệch ít mới chuyển sang 0,6 A.']],
+['Ổ cắm có quá tải không?','Ổ cắm kéo dài ghi 10 A – 250 V. Cắm cùng lúc ấm 1 500 W, lò sưởi 1 000 W vào mạng 220 V được không?',['<b>Tổng công suất:</b> 1 500 + 1 000 = 2 500 W.','<b>Cường độ dòng điện:</b> I = P/U = 2 500/220 ≈ 11,4 A.','<b>So sánh:</b> 11,4 A > 10 A, quá tải.','<b>Xử lí:</b> không cắm đồng thời, hoặc dùng ổ riêng có dây lớn hơn.']],
+['Đọc nhãn bộ sạc','Bộ sạc ghi: INPUT AC 100–240 V, 50/60 Hz; OUTPUT DC 5 V, 2 A. Giải thích.',['<b>Đầu vào:</b> dùng điện xoay chiều từ 100 V tới 240 V nên cắm được mạng 220 V.','<b>Đầu ra:</b> điện một chiều 5 V.','<b>Dòng lớn nhất:</b> cung cấp được tới 2 A, công suất tối đa 5·2 = 10 W.','<b>Lưu ý:</b> thiết bị cần 12 V không dùng được bộ sạc này.']]];
+const MKF=()=>[[pool([['Kí hiệu DC trên thiết bị nghĩa là','dòng điện một chiều','dòng điện xoay chiều','đầu vào','đầu ra','AC là xoay chiều.'],['Output nghĩa là','đầu ra','đầu vào','cực âm','cầu chì','Input là đầu vào.']],'thong-so'),
+pool([['Khi thiết bị điện bốc cháy, việc đầu tiên là','ngắt nguồn điện','dội nước','mở cửa sổ','cầm thiết bị ném ra ngoài','Ngắt điện rồi mới dập lửa.'],['Không dùng nước dập đám cháy điện vì','nước dẫn điện, dễ bị giật','nước quá lạnh','nước làm lửa đổi màu','tốn nước','Có thể gây điện giật.']],'chay-no'),
+pool([['Cách tắt đèn cồn an toàn là','đậy nắp đèn lại','thổi bằng miệng','đổ nước vào','vẩy mạnh','Nắp ngăn không khí tới ngọn lửa.'],['Rút phích cắm đúng cách là','cầm vào phích và rút','giật dây điện','dùng kéo cắt dây','rút bằng tay ướt','Giật dây dễ làm đứt lõi.']],'quy-tac'),
+pool([['Biển có hình tia chớp cảnh báo','nguy hiểm về điện','chất dễ cháy','bề mặt nóng','từ trường mạnh','Không tới gần khi chưa được phép.'],['Ngọn lửa trong tam giác vàng là biển','chất dễ cháy','điện cao áp','tia laser','chất độc','Tránh xa nguồn lửa.']],'bien-bao')],
+[pool([['Chưa biết độ lớn dòng điện, nên đặt ampe kế ở','thang lớn nhất','thang nhỏ nhất','thang giữa','thang bất kì','Tránh quá thang, rồi giảm dần.'],['Ampe kế được mắc','nối tiếp với đoạn mạch cần đo','song song với đoạn mạch cần đo','trực tiếp vào hai cực nguồn','thay cho công tắc','Mắc thẳng vào nguồn sẽ cháy máy.']],'thang-do'),
+pool([['Thấy bạn bị điện giật, việc đầu tiên là','ngắt điện hoặc dùng vật cách điện tách bạn ra','nắm tay kéo bạn ra','đổ nước cho tỉnh','chạy đi chỗ khác','Chạm tay trực tiếp sẽ bị giật theo.']],'dien-giat'),
+()=>{const P=rn([1100,2200,440,660]);return N(`Thiết bị 220 V – ${fmt(P,0)} W. Cường độ dòng điện khi dùng đúng định mức?`,P/220,[P*220/1e4,220/P*10,P/110],'A',1,`I = P/U = ${P}/220.`,'thong-so');},
+()=>{const U=rn([6,12]),R=rn([10,15,20]);return N(`Nguồn ${U} V, điện trở ${R} Ω. Dòng điện cần đo khoảng`,U/R,[R/U,U*R/100,U/R*3],'A',2,`I = ${U}/${R}.`,'thang-do');}],
+[()=>{const a=rn([1000,1500,2000]),b=rn([800,1200]);return N(`Cắm chung ấm ${fmt(a,0)} W và bếp ${fmt(b,0)} W vào một ổ 220 V. Dòng điện tổng?`,(a+b)/220,[a/220,b/220,(a+b)/110],'A',1,`(${a} + ${b})/220.`,'thong-so');},
+()=>{const I=rn([5,10,16]);return N(`Ổ cắm ghi ${I} A, mạng 220 V. Tổng công suất lớn nhất được cắm?`,I*220,[220/I,I*110,I*22],'W',0,`P = 220·${I}.`,'thong-so');},
+pool([['Vì sao không để điện thoại đang sạc gần cốc nước?','Nước đổ vào gây chập mạch, điện giật','Nước làm sạc chậm','Nước hút hết điện','Điện thoại bị lạnh','Nước thường dẫn điện.','khoi-dong'],['Vì sao không được phun CO₂ vào người?','Gây bỏng lạnh và ngạt','Làm người phát sáng','Làm bẩn quần áo','CO₂ dẫn điện mạnh','Khí thoát ra rất lạnh.','chay-no']],'chay-no')]];
+const GAME={kind:'board',unit:'ô',mark:'✓',intro:'Phòng thực hành có 24 ô chứa nguy cơ. Trả lời đúng để dọn sạch một ô và các ô bên cạnh. Đội nào dọn được nhiều nhất?'};
+const Q=[
+{q:'Trước khi cấp điện cho mạch thí nghiệm, cần',o:['kiểm tra mạch và được thầy cô cho phép','đóng nguồn rồi mới nối dây','tăng điện áp tới mức lớn nhất','tháo cầu chì'],e:'Nối xong, kiểm tra xong mới đóng nguồn.'},
+{q:'Kí hiệu AC trên thiết bị chỉ',o:['dòng điện xoay chiều','dòng điện một chiều','cực dương','cuộn cảm'],e:'AC là viết tắt của alternating current.'},
+{q:'Biển tam giác vàng có tia chớp cảnh báo',o:['nguy hiểm về điện','dễ cháy','tia phóng xạ','bề mặt nóng'],e:'Thường gặp ở trạm điện, tủ điện.'},
+{q:'Việc nào an toàn khi làm thí nghiệm quang học?',o:['Cầm thấu kính ở mép, không nhìn thẳng vào tia laser','Lau mặt thấu kính bằng ngón tay','Nhìn thẳng vào nguồn laser để kiểm tra','Để thấu kính dưới nắng cạnh tờ giấy'],e:'Thấu kính hội tụ dưới nắng có thể gây cháy.'},
+{q:'Dùng ampe kế thang 0,6 A để đo dòng khoảng 2 A thì',o:['ampe kế có thể bị hỏng','kết quả chính xác hơn','kim không lệch','dòng điện giảm còn 0,6 A'],e:'Dòng vượt quá giới hạn đo.'},
+{q:'Cách dập đám cháy nhỏ do thiết bị điện là',o:['ngắt điện rồi dùng bình CO₂','dội nước ngay','dùng quạt thổi','phủ giấy lên'],e:'CO₂ không dẫn điện.'},
+{q:'Khi làm vỡ cốc thuỷ tinh trong phòng thực hành, em nên',o:['báo thầy cô và dùng chổi, hót rác để dọn','nhặt mảnh vỡ bằng tay không','đẩy mảnh vỡ vào gầm bàn','bỏ mặc và làm tiếp'],e:'Mảnh thuỷ tinh rất sắc.'},
+{q:'Bóng đèn 220 V – 44 W sáng bình thường. Dòng điện qua đèn là',o:['0,2 A','5 A','2 A','0,5 A'],k:.2,e:'44/220 = 0,2 A.'},
+{q:'Ổ cắm chịu được 10 A ở mạng 220 V. Tổng công suất tối đa là',o:['2 200 W','22 W','220 W','4 400 W'],k:2200,e:'220·10.'},
+{q:'Nguồn 12 V nối với điện trở 24 Ω. Cường độ dòng điện là',o:['0,5 A','2 A','288 A','0,25 A'],k:.5,e:'12/24.'},
+{q:'Nhóm em cần đo dòng điện chưa biết độ lớn bằng ampe kế có thang 0,6 A và 3 A.',d:[['Nên đặt ở thang 3 A trước.',1,'Bắt đầu từ thang lớn nhất.'],['Đo được 0,4 A ở thang 3 A thì có thể chuyển sang thang 0,6 A.',1,'0,4 < 0,6 nên an toàn và đọc rõ hơn.'],['Mắc ampe kế trực tiếp vào hai cực nguồn để thử trước.',0,'Điện trở ampe kế rất nhỏ, dòng rất lớn, cháy máy.'],['Chuyển thang đo khi mạch đang có điện là cách tốt nhất.',0,'Nên ngắt mạch rồi mới chuyển chốt.']]},
+{q:'Bộ sạc ghi INPUT AC 100–240 V; OUTPUT DC 9 V – 2 A.',d:[['Cắm được vào mạng điện 220 V ở Việt Nam.',1,'220 nằm trong khoảng 100 tới 240.'],['Điện đưa ra là điện xoay chiều.',0,'DC là một chiều.'],['Công suất đầu ra lớn nhất là 18 W.',1,'9·2.'],['Dùng được cho thiết bị ghi 24 V DC.',0,'Điện áp đầu ra chỉ 9 V.']]},
+{q:'Máy sấy tóc 1 100 W dùng ở mạng 220 V. Dòng điện là bao nhiêu ampe?',v:5,t:.02,u:'A',c:5,e:'1 100/220.'},
+{q:'Ổ cắm 16 A, mạng 220 V, đang dùng thiết bị 2 000 W. Còn cắm thêm được tối đa bao nhiêu oát?',v:1520,t:3,u:'W',c:16*220-2000,e:'3 520 − 2 000 = 1 520 W.'},
+{q:'Nguồn 9 V, ampe kế thang 0,6 A. Điện trở của mạch phải ít nhất bao nhiêu ôm để không quá thang?',v:15,t:.05,u:'Ω',c:9/.6,e:'R ≥ 9/0,6 = 15 Ω.'},
+{q:'Trong các việc: nhìn vào tia laser, đậy nắp đèn cồn, cắm điện bằng tay ướt, đeo găng khi cầm vật nóng, chạy nhảy trong phòng, có mấy việc không an toàn?',v:3,t:0,u:'việc',c:3,e:'Nhìn vào tia laser, cắm điện tay ướt, chạy nhảy.'},
+{l:'Trả lời ngắn, vận dụng cao',q:'Aptomat 20 A, mạng 220 V cấp cho một phòng có 6 bộ nguồn, mỗi bộ 300 W, và một bếp điện 1 500 W. Có thể bật thêm nhiều nhất bao nhiêu bóng đèn 40 W?',v:27,t:0,u:'bóng',c:Math.floor((20*220-6*300-1500)/40),e:'Tối đa 4 400 W; đã dùng 3 300 W; còn 1 100 W. 1 100/40 = 27,5 nên được 27 bóng.'}];
+/* gợi ý giáo viên cho các trang chung */
+Object.entries({'infographic':'5 phút. Bật chế độ che từ khoá, gọi lần lượt từng em mở một ô.','bai-mau':'10 phút. Cho học sinh làm nháp khoảng 2 phút trước khi mở bước đầu.','tro-choi':'10 đến 15 phút. Chia lớp 2 đến 4 đội. Phím 1 đến 4 để chọn đáp án. Số liệu đổi mỗi lần chơi nên chơi lại nhiều lần được.','luyen-tap':'Câu 1 đến 10 trắc nghiệm, câu 11 và 12 đúng sai, câu 13 đến 17 trả lời ngắn. Câu 17 dành cho học sinh khá giỏi. Kết quả mất khi tải lại trang.'}).forEach(([k,v])=>NOTE[k]??=v);
+/* ===== infographic: che từ khoá ===== */
+{$('#hd').onclick=()=>{const h=$('#ig').classList.toggle('hide');$$('#ig u').forEach(u=>{u.classList.remove('on');h?u.tabIndex=0:u.removeAttribute('tabindex');h?u.setAttribute('role','button'):u.removeAttribute('role');});$('#hd').textContent=h?'Hiện lại tất cả':'Che từ khoá để tự nhớ';$('#ht').hidden=!h;};
+const op=e=>{const u=e.target.closest('u');if(u&&$('#ig').classList.contains('hide')&&(e.type==='click'||e.key==='Enter'))u.classList.toggle('on');};$('#ig').addEventListener('click',op);$('#ig').addEventListener('keydown',op);}
+/* ===== bài mẫu ===== */
+{let i=0,k=0;$('#xt').innerHTML=X.map((q,j)=>`<button class="b o" data-j="${j}">${q[0]}</button>`).join('');
+const d=()=>{$$('#xt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#xq').innerHTML=nu(X[i][1]);$('#xs').innerHTML=X[i][2].slice(0,k).map(t=>`<li>${nu(t)}</li>`).join('');const e=k>=X[i][2].length;$('#xn').hidden=e&&i===X.length-1;$('#xn').textContent=e?'Sang bài mẫu tiếp theo':k?'Mở bước tiếp theo':'Mở bước đầu tiên';};
+$('#xt').onclick=e=>{const b=e.target.closest('button');if(b){i=+b.dataset.j;k=0;d();}};$('#xn').onclick=()=>{if(k<X[i][2].length)k++;else{i++;k=0;}d();$('#xn').scrollIntoView({block:'nearest'});};d();}
+/* ===== trò chơi ===== */
+let G=null;const GI=at('tro-choi');
+const rn=a=>a[Math.random()*a.length|0],shf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const mk4=(ok,w,fb)=>{const s=[ok];let i=1;for(const v of w)if(s.length<4&&!s.includes(v))s.push(v);while(s.length<4){const v=fb(i++);if(!s.includes(v))s.push(v);}return s;};
+/* câu tính toán: N(đề, đáp số, các đáp số sai, đơn vị, số chữ số thập phân, lời giải, trang nên xem lại) */
+const N=(q,v,w,u,d,e,g)=>{const f=t=>fx(t,d)+(u?' '+u:'');return{q,c:mk4(f(v),shf(w.filter(t=>isFinite(t)&&Math.abs(t)>=.5*10**-d)).map(f),i=>f(v*(1+i*.5)+(v?0:i))),e,g};};
+/* câu lí thuyết: kho [đề, đúng, sai, sai, sai, lời giải] */
+const pool=(L,g)=>()=>{const q=rn(L);return{q:q[0],c:q.slice(1,5),e:q[5],g:q[6]||g};};
+const MK=MKF();
+{const gx=$('#gx'),NM=['Đội Vàng','Đội Xanh','Đội Lục','Đội Hồng'],LV=['Dễ','Vừa','Khó'],BD=GAME.kind==='board',GOAL=12;let AC,cv=null,us=[0,0,0,0],ev={k:0,ok:false,t:9},tt=0,lk=[];
+const beep=(f,d=.13)=>{if(G?.mute)return;try{AC??=new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.13;g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch{}};
+const init=()=>G={on:0,np:1,tm:45,mute:G?.mute||false};
+const opt=(v,c,k,t)=>`<button class="b o" data-${k}="${v}" aria-pressed="${v===c}">${t}</button>`;
+window.VLgame=()=>G;
+const sco=i=>BD?G.own.filter(v=>v===i).length:G.T[i].s,free=()=>G.own.filter(v=>v===-1).length;
+const teams=()=>`<div class="tm">${G.T.map((t,i)=>`<div class="o${i} ${G.on===1&&i===G.k?'on':''}"><i></i>${t.n}<b>${sco(i)} ${GAME.unit}</b></div>`).join('')}</div>`;
+const board=()=>`<div class="uv">${G.own.map((v,i)=>`<button data-c="${i}" class="${v>=0?'o'+v:v===-2?'x':''} ${i===G.cell&&G.pick===null?'se':''}" ${v!==-1||G.q||G.on===2?'disabled':''} aria-label="Ô ${i+1}${v>=0?', của '+G.T[v].n:v===-2?', đã mất':''}">${v===-2?'✕':v>=0?GAME.mark:i+1}</button>`).join('')}</div>`;
+const scene=()=>`<div class="gs"><canvas id="gc" aria-hidden="true"></canvas></div>`;
+const again=()=>{const ms=[...new Set(G.miss)];return(ms.length?`<h3>Nên xem lại</h3><div class="r" style="margin:0 0 1em">${ms.map(g=>`<button class="b o" data-g="${g}">${S[at(g)].dataset.t}</button>`).join('')}</div>`:'')+`<div class="r"><button class="b" id="g0">Chơi lại</button><button class="b o" id="g1">Đổi cách chơi</button><button class="b o" data-g="luyen-tap">Sang phần luyện tập</button></div>`;};
+const draw=()=>{cv=null;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';
+ if(!G.on){gx.innerHTML=`<div class="two eq"><div><p style="font-size:1.15em">${GAME.intro}</p><ul>${BD?`<li>Chọn mức câu hỏi rồi chọn một ô. Trả lời đúng thì chiếm ô đó, và chiếm luôn các ô trống bên cạnh: câu dễ thêm 1 ô, câu vừa thêm 2, câu khó thêm 3.</li><li>Trả lời sai thì ô đó bị khoá, không ai chiếm được.</li><li>Hết ô trống thì hết trận. Ai có nhiều ô nhất sẽ thắng.</li>`:`<li>Trước mỗi câu, chọn mức: câu dễ tiến 1 bước, câu vừa 2 bước, câu khó 3 bước. Trả lời sai thì đứng yên.</li><li>Mỗi đội có 8 lượt. Đích ở bước thứ ${GOAL}.</li><li>Ai đi xa nhất sẽ thắng. Số liệu tự đổi mỗi lần chơi.</li>`}</ul></div><div><h3>Ai chơi?</h3><div class="r" style="margin:0 0 .8em">${[1,2,3,4].map(n=>opt(n,G.np,'np',n===1?'Một mình':n+' đội')).join('')}</div><h3>Thời gian mỗi câu</h3><div class="r" style="margin:0 0 1.2em">${[30,45,90,0].map(n=>opt(n,G.tm,'tm',n?n+' giây':'Không giới hạn')).join('')}</div><button class="b" id="g0" style="font-size:1.2em;padding-inline:1.6em">Bắt đầu</button></div></div>`;return;}
+ if(G.on===2){const s=G.T.map((t,i)=>sco(i)),mx=Math.max(...s),w=G.T.filter((t,i)=>s[i]===mx);const h=`<p class="big">${G.np===1?(BD?`${mx}/24 ${GAME.unit}`:mx>=GOAL?'Tới đích!':`${mx}/${GOAL} ${GAME.unit}`):w.length>1?'Đồng hạng nhất: '+w.map(t=>t.n).join(', '):w[0].n+' thắng!'}</p>`+(G.np>1?teams():'')+`<p>Đúng ${G.ok}/${G.n} câu.</p>`+again();
+  gx.innerHTML=BD?`<div class="two eq"><div>${board()}</div><div>${h}</div></div>`:scene()+h;cv=$('#gc');return;}
+ const q=G.q,d=G.pick!==null;
+ const lv=`<h3>${G.np>1?'Lượt của '+G.T[G.k].n+': chọn':'Chọn'} mức câu hỏi</h3>`;
+ const qh=!q?'':`<div class="tb" ${G.tm?'':'hidden'}><i id="gt" style="width:${G.tm?G.left/G.tm*100:0}%"></i></div><p class="qt"><small style="color:var(--acc)">${G.np>1?G.T[G.k].n+', câu':'Câu'} ${LV[q.l].toLowerCase()}</small><br>${nu(q.q)}</p><div class="op ${BD?'':'c2'}">${q.o.map((j,i)=>`<button data-i="${i}" ${d?'disabled':''} class="${d?(j===0?'g':G.pick===i?'w':''):''}">${i+1}. ${nu(q.c[j])}</button>`).join('')}</div>`+(d?`<div class="fb ${G.got?'g':'w'}" role="status"><b>${G.got?`Đúng, ${BD?'chiếm':'tiến'} ${G.got} ${GAME.unit}.`:G.pick<0?'Hết giờ.':'Chưa đúng.'}</b> ${nu(q.e)}</div><div class="r"><button class="b" id="gn">${over()?'Xem kết quả':'Lượt tiếp theo'}</button></div>`:'');
+ if(BD)gx.innerHTML=teams()+`<div class="two eq top"><div>${board()}</div><div id="gp">${q?qh:lv+`<div class="r" style="margin:0 0 .8em">${LV.map((t,i)=>opt(i,G.lv,'lv',`${t}: thêm ${i+1} ô`)).join('')}</div><p style="font-size:1.15em">Sau đó chạm vào một ô trống. Nên chọn chỗ còn nhiều ô trống xung quanh.</p><p>Còn ${free()} ô.</p>`}</div></div>`;
+ else{gx.innerHTML=teams()+scene()+(q?qh:lv+`<div class="r" style="margin:0">${LV.map((t,i)=>`<button class="b" data-lv="${i}">${t}: ${i+1} bước</button>`).join('')}</div><p style="margin-top:.6em">Lượt ${Math.floor(G.n/G.np)+1}/8</p>`);cv=$('#gc');}};
+const over=()=>BD?!free():G.n%G.np===0&&(G.n>=8*G.np||G.T.some(t=>t.s>=GOAL));
+const start=()=>{us=[0,0,0,0];ev.t=9;G={...G,on:1,k:0,n:0,ok:0,lv:0,T:Array.from({length:G.np},(_,i)=>({n:G.np===1?'Em':NM[i],s:0})),own:Array(24).fill(-1),cell:-1,q:null,pick:null,bag:[[],[],[]],miss:[]};draw();};
+const ask=(l,c)=>{if(!G.bag[l].length)G.bag[l]=shf(MK[l].map((_,i)=>i));G.q={...MK[l][G.bag[l].pop()](),l,o:shf([0,1,2,3])};G.cell=c;G.pick=null;G.left=G.tm;beep(420,.08);draw();if(innerWidth<821)$('#gp')?.scrollIntoView({block:'start'});};
+const ans2=i=>{if(!G.q||G.pick!==null)return;const ok=i>=0&&G.q.o[i]===0,c=G.cell;G.pick=i;G.n++;G.got=0;ev={k:G.k,ok,t:0};if(ok){G.ok++;if(BD){G.own[c]=G.k;const nb=shf(G.own.map((v,j)=>j).filter(j=>G.own[j]===-1&&Math.abs(j%6-c%6)<2&&Math.abs((j/6|0)-(c/6|0))<2)).slice(0,G.q.l+1);nb.forEach(j=>G.own[j]=G.k);G.got=1+nb.length;}else{const t=G.T[G.k];G.got=Math.min(G.q.l+1,GOAL-t.s)||G.q.l+1;t.s=Math.min(GOAL,t.s+G.q.l+1);}beep(660);setTimeout(()=>beep(990,.25),90);}else{if(BD)G.own[c]=-2;G.miss.push(G.q.g);beep(160,.35);}draw();const n=$('#gn');n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});};
+gx.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;if(D.np){G.np=+D.np;draw();}else if(D.tm){G.tm=+D.tm;draw();}else if(D.lv){if(BD){G.lv=+D.lv;draw();}else ask(+D.lv,0);}else if(D.g)go(at(D.g));else if(D.c)ask(G.lv,+D.c);else if(D.i)ans2(+D.i);else if(b.id==='g0')start();else if(b.id==='g1'){init();draw();}else if(b.id==='gn'){const o=over();G.q=null;G.pick=null;G.cell=-1;if(o)G.on=2;else G.k=(G.k+1)%G.np;draw();gx.closest('.s').scrollTop=0;}};
+$('#gs').onclick=()=>{G.mute=!G.mute;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';};
+addEventListener('keydown',e=>{if(cur===GI&&G.on===1&&/^[1-4]$/.test(e.key)&&!/INPUT|SELECT/.test(e.target.tagName))ans2(e.key-1);});
+TICK[GI]=dt=>{if(G.on===1&&G.q&&G.tm&&G.pick===null){G.left=Math.max(0,G.left-dt);$('#gt').style.width=G.left/G.tm*100+'%';if(!G.left)return ans2(-1);}
+ if(!cv)return;tt+=dt;ev.t+=dt;const k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight,x=cv.getContext('2d');if(cv.width!==Math.round(W*k)||cv.height!==Math.round(H*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k);}x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.s=1;
+ G.T.forEach((t,i)=>us[i]+=(t.s/GOAL-us[i])*Math.min(1,dt*(calm?60:2.6)));
+ x.save();GAME.draw(x,W,H,G.T.map((t,i)=>({u:us[i],mv:Math.abs(t.s/GOAL-us[i])>.004,c:TC[i],n:t.n,on:G.on===1&&i===G.k})),tt,ev);x.restore();};
+window.VLset=g=>{if(g){G=g;us=[0,0,0,0];(G.T||[]).forEach((t,i)=>us[i]=t.s/GOAL);}else init();draw();};VLset();}
+/* ===== luyện tập: phương án đầu tiên trong dữ liệu là đáp án, khi hiện ra được đổi chỗ ===== */
+const PO=[2,0,3,1,1,3,0,2,3,1];Q.forEach((q,i)=>{if(q.o){const[r,...w]=q.o;q.a=PO[i%10];w.splice(q.a,0,r);q.o=w;}});
+const LT=i=>Q[i].l||(Q[i].d?'Đúng sai':Q[i].o?(i<3?'Nhận biết':i<7?'Thông hiểu':'Vận dụng'):'Trả lời ngắn');
+let ans=Q.map(q=>q.d?[null,null,null,null]:null),qi=0;
+const okN=i=>{const q=Q[i],a=ans[i];if(q.o)return a===q.a?1:0;if(q.d)return a.filter((v,j)=>v!==null&&v===q.d[j][1]).length;return a!==null&&Math.abs(a-q.v)<=q.t+1e-9?1:0;},mx=q=>q.d?4:1,done=i=>Q[i].d?ans[i].every(v=>v!==null):ans[i]!==null;
+const nav=()=>{$('#qn').innerHTML=Q.map((q,i)=>{const c=!done(i)?'':okN(i)===mx(q)?'g':okN(i)?'h':'w';return `<button class="${c}" aria-current="${i===qi}" data-i="${i}" aria-label="Câu ${i+1}${c==='g'?', đúng':c==='w'?', sai':c==='h'?', đúng một phần':''}">${i+1}</button>`;}).join('');$('#sc').textContent=`Đúng ${Q.reduce((t,q,i)=>t+okN(i),0)}/${Q.reduce((t,q)=>t+mx(q),0)} ý`;$('#qp').disabled=!qi;$('#qx').disabled=qi===Q.length-1;};
+const show=()=>{const q=Q[qi],a=ans[qi];let h=`<p class="qt"><b style="color:var(--p)">Câu ${qi+1}.</b> ${nu(q.q)} <small style="color:var(--main2)">(${LT(qi)})</small></p>`;
+ if(q.o)h+=`<div class="op c2">${q.o.map((t,j)=>`<button data-j="${j}" ${a!==null?'disabled':''} class="${a===null?'':j===q.a?'g':j===a?'w':''}">${'ABCD'[j]}. ${nu(t)}</button>`).join('')}</div>`+(a!==null?`<div class="fb" role="status">${a===q.a?'<b>Đúng.</b> ':'<b>Chưa đúng.</b> '}${nu(q.e)}</div>`:'');
+ else if(q.d)h+=q.d.map((t,j)=>`<div class="ds"><span>${'abcd'[j]}) ${nu(t[0])}</span><div class="op">${[1,0].map(v=>`<button data-r="${j}" data-v="${v}" ${a[j]!==null?'disabled':''} class="${a[j]===null?'':v===t[1]?'g':v===a[j]?'w':''}">${v?'Đúng':'Sai'}</button>`).join('')}</div>${a[j]!==null?`<small>${nu(t[2])}</small>`:''}</div>`).join('');
+ else h+=`<form class="r" id="sf"><label for="iv">Đáp số</label><input class="in" id="iv" inputmode="decimal" autocomplete="off" ${a!==null?`disabled value="${String(a).replace('.',',')}"`:''}><span>${nu(q.u)}</span><button class="b" ${a!==null?'disabled':''}>Kiểm tra</button></form>`+(a!==null?`<div class="fb ${okN(qi)?'g':'w'}" role="status"><b>${okN(qi)?'Đúng.':'Chưa đúng, đáp số '+String(q.v).replace('.',',')+'.'}</b> ${nu(q.e)}</div>`:'');
+ $('#qb').innerHTML=h;const f=$('#sf');if(f)f.onsubmit=e=>{e.preventDefault();const v=parseFloat($('#iv').value.replace(/\s/g,'').replace('−','-').replace(',','.'));if(!isNaN(v)){ans[qi]=v;show();}};nav();};
+$('#qb').onclick=e=>{const b=e.target.closest('.op button');if(!b||b.disabled)return;if(b.dataset.r)ans[qi][b.dataset.r]=+b.dataset.v;else ans[qi]=+b.dataset.j;show();};
+$('#qn').onclick=e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.i;show();}};$('#qp').onclick=()=>{qi--;show();};$('#qx').onclick=()=>{qi++;show();};$('#rs').onclick=()=>{ans=Q.map(q=>q.d?[null,null,null,null]:null);qi=0;show();};show();
+window.VLtest=()=>({Q,MK,NOTE,ids:S.map(s=>s.id)});
+/* ===== chạy ===== */
+let last=performance.now();const loop=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;TICK[cur]?.(dt);requestAnimationFrame(loop);};
+const hot=window.claude?.hot,ui0=()=>{if(location.hash)byHash();ui();requestAnimationFrame(loop);},boot=d=>{if(d?.ans?.length===Q.length){ans=d.ans;qi=d.qi|0;show();}if(d?.G)VLset(d.G);ui0();};
+hot?.snapshot?.(()=>({ans,qi,G}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>

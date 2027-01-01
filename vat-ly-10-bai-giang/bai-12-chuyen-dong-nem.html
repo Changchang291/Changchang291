@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài giảng Bài 12 Chuyển động ném</title>
+<meta name="claude:search" content="Bài giảng điện tử Bài 12 Chuyển động ném, Vật lí 10 Kết nối tri thức, dạng trình chiếu lật từng trang. Có mô phỏng bi thả và bi bắn ngang, máy bay thả hàng cứu trợ, ném xiên đổi góc đổi vận tốc, tách chuyển động thành hai thành phần. Có infographic che từ khoá, bài mẫu giải từng bước, trò chơi Pháo bắn trúng đích cho 1 đến 4 đội và 17 câu luyện tập tự chấm. Nền xanh lá đường đua, vàng.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--main:#0d5a38;--main2:#1c7a4f;--pale:#e4f5ea;--acc:#ffd43a;--ink:#0a2417;--p:#c23a22;--n:#2766ba;--line:#bbdcc8;--ok:#0d7350;--no:#b8261b}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--main);color:var(--ink);font:500 clamp(16px,min(1.45vw,2.55vh),30px)/1.45 'Be Vietnam Pro',Arial,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+main{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:#fff;display:flex}
+.s>div{margin:auto;width:100%;max-width:min(1700px,170vh);padding:clamp(18px,3.2vh,44px) max(16px,3.4vw)}
+.s.d{background:var(--main);color:#fff}.s.k{background:var(--pale)}.s.y{background:var(--acc)}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,84px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,min(2.9vw,5.2vh),58px);line-height:1.12;font-weight:700;margin-bottom:.45em;color:var(--main)}.d h2{color:#fff}
+h3{font-size:1.2em;line-height:1.25;color:var(--main);margin-bottom:.3em}.d h3{color:var(--acc)}
+p{margin:0 0 .6em;text-wrap:pretty}ul{margin:0;padding-left:1.15em}li{margin-bottom:.35em}
+sup,sub{font-size:.68em;line-height:0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}.two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,32px)}
+.st{background:#07291a;border-radius:14px;overflow:hidden}.st canvas{display:block;width:100%;touch-action:pan-x pan-y}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}.d :focus-visible,footer :focus-visible{outline-color:#fff}
+.b{min-height:46px;padding:.4em 1em;border:0;border-radius:10px;background:var(--main);color:#fff;font-weight:700}.b:hover{background:var(--main2)}
+.d .b,.b.y{background:var(--acc);color:var(--ink)}.d .b:hover,.b.y:hover{background:#ffe47a}
+.b.o{background:#fff;color:var(--main);box-shadow:inset 0 0 0 2px var(--main)}.d .b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #93d0ae}
+.b[aria-pressed=true]{background:var(--p);color:#fff;box-shadow:none}.d .b[aria-pressed=true]{background:#fff;color:var(--main);box-shadow:none}
+.b:disabled{opacity:.45;cursor:default}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:.7em}
+input[type=range]{accent-color:var(--p);height:44px;flex:1 1 180px;width:100%}.d input[type=range]{accent-color:var(--acc)}
+.n{white-space:nowrap}.az{display:inline-block;vertical-align:middle;font-size:.62em;line-height:1.08;text-align:right;margin-right:1px}.az i{display:block;font-style:normal}
+.P{color:var(--p)}.N{color:var(--n)}.nw{white-space:nowrap}
+.big{font:800 2.1em/1.15 Lexend,Arial,sans-serif;color:var(--main);display:block}.d .big{color:var(--acc)}
+.f{font:700 1.5em/1.35 Lexend,Arial,sans-serif;color:var(--main);background:var(--pale);border-radius:12px;padding:.4em .7em;margin:0 0 .5em}
+.k .f{background:#fff}
+table{border-collapse:collapse;width:100%}td,th{border-top:2px solid var(--line);padding:.4em .6em .4em 0;text-align:left}tr:first-child>*{border-top:0}
+small{font-size:max(14px,.78em)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.7em}.num b{display:block;font:800 1.7em/1.1 Lexend,Arial,sans-serif}.num span{font-size:max(14px,.85em)}
+/* bìa */
+.cov{position:relative}.cov>canvas{position:absolute;inset:0;width:100%;height:100%}.cov>div{position:relative;margin:auto auto 0;pointer-events:none}.cov .b{pointer-events:auto}
+.cov p{max-width:34em;font-size:1.12em}
+/* mở từng phần */
+.rv{border:0;border-radius:14px;background:var(--pale);padding:1em 1.1em;text-align:left;display:flex;flex-direction:column;gap:.5em;font-weight:500}
+.k .rv{background:#fff}.rv strong{font:700 1.2em/1.25 Lexend,Arial,sans-serif;color:var(--main)}
+.rv .a{visibility:hidden}.rv.on .a{visibility:visible}.rv .t{font-weight:700;color:var(--p)}.rv.on .t{display:none}.rv svg{width:100%;display:block}
+.op{display:grid;gap:10px;margin-top:.6em}.op button{min-height:50px;text-align:left;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:.55em .9em;font-weight:600}
+.op button:hover:not(:disabled){border-color:var(--main)}.op button:disabled{cursor:default}.op .g{background:var(--ok);border-color:var(--ok);color:#fff}.op .w{background:var(--no);border-color:var(--no);color:#fff}
+.fb{margin-top:.7em;padding:.6em .9em;border-radius:12px;background:var(--pale)}.fb:empty{display:none}.fb.g{background:var(--ok);color:#fff}.fb.w{background:var(--no);color:#fff}.k .fb:not(.g,.w){background:#fff}
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:.2em .8em;align-items:center;margin-bottom:.8em}.bar i{display:block;height:2em;border-radius:6px;min-width:2px}.bar span{grid-column:2;font-size:.9em}
+/* infographic */
+.ig{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink)}
+.ig header{background:var(--main);color:#fff;padding:1em 1.4em .4em}.ig header h2{color:#fff;margin:0 0 .2em}.ig header p{margin:0}.ig svg text{font:700 19px 'Be Vietnam Pro',Arial,sans-serif}
+.ig .ob{background:var(--main2);color:#fff;padding:.8em 1.4em}.ig .ob b.h{color:var(--acc);display:block}
+.ig .bd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1em 2em;padding:1.1em 1.4em}
+.ig .wr{background:var(--acc);padding:.9em 1.4em}.ig .wr ul{columns:2;column-gap:2.4em}.ig .wr li{break-inside:avoid}.ig p{margin-bottom:.35em}
+.ig .f{font-size:1.25em}.ig .sym{font-size:4.6em}
+u{text-decoration:none}.hide u{background:#0a2417;color:transparent!important;border-radius:5px;cursor:pointer}.hide u *{color:transparent!important}.hide u.on,.hide u.on *{background:none;color:inherit!important}
+/* bài mẫu, luyện tập */
+ol.sp{list-style:none;margin:0;padding:0}ol.sp li{background:#fff;border-radius:12px;padding:.6em 1em;margin-bottom:.5em}ol.sp b{color:var(--p)}
+.qn{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8em}.qn button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700}.qn button[aria-current=true]{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.qn .g{background:var(--ok);color:#fff}.qn .w{background:var(--no);color:#fff}.qn .h{background:var(--acc)}
+.qt{font-size:1.2em;font-weight:600;line-height:1.4}.op.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5em 1em;align-items:center;border-top:2px solid var(--line);padding:.5em 0}.ds .op{grid-template-columns:repeat(2,84px);margin:0}.ds .op button{text-align:center;padding:0}.ds small{grid-column:1/-1;font-size:.9em}
+.in{width:150px;min-height:48px;border:2px solid var(--main);border-radius:10px;background:#fff;padding:4px 12px;font-weight:700;font-size:1.15em}
+/* trò chơi */
+.tm{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:.6em}.tm div{flex:1 1 110px;background:var(--main2);border-radius:12px;padding:.35em .8em;border:3px solid transparent}.tm .on{border-color:var(--acc)}.tm b{display:block;font:800 1.5em/1.1 Lexend,Arial,sans-serif}
+.tb{height:10px;border-radius:9px;background:var(--main2);overflow:hidden;margin-bottom:.6em}.tb i{display:block;height:100%;background:var(--acc)}
+.ar{position:relative;background:#07291a;border-radius:14px;overflow:hidden;min-height:clamp(250px,42vh,520px);display:grid;padding:14px}.ar canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tg{width:58%;margin-left:auto;display:grid;gap:10px;grid-auto-rows:1fr}.tg button{border:3px solid #93d0ae;border-radius:999px;background:var(--main);color:#fff;font-weight:700;padding:.3em 1.2em;min-height:50px;text-align:left}.tg button:hover:not(:disabled){background:var(--main2);border-color:var(--acc)}.tg button:disabled{cursor:default}.tg .g{background:var(--ok);border-color:#8dffc0}.tg .w{background:var(--no);border-color:#ff9c9c}
+.d .fb:not(.g,.w){background:var(--main2)}@media(max-width:820px){.tg{width:70%}.tg button{border-radius:16px;padding:.3em .8em}}
+/* thanh điều khiển */
+#nt{background:var(--acc);padding:10px max(16px,3.4vw);max-height:34vh;overflow:auto}#nt p{margin:0}
+footer{background:#07291a;color:#fff;display:flex;gap:8px;padding:7px 12px;align-items:center;font-size:16px;border-top:4px solid var(--main2)}
+footer button,footer select{min-height:44px;border:0;border-radius:10px;background:var(--main2);color:#fff;font-weight:600;padding:0 14px}footer select{flex:1 1 60px;max-width:460px}#nx{background:var(--acc);color:var(--ink)}#pg{margin-right:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:inherit;font-weight:700}
+@media(max-width:820px){.s>div{margin-block:0}.cov>div{margin-top:auto}.two,.two.eq,.three,.ig .bd,.op.c2{grid-template-columns:minmax(0,1fr)}.ig .wr ul{columns:1}#fs{display:none}.iso{gap:8px}.iso div{padding:.5em .2em;font-size:14px}.iso svg{height:90px}.num b{font-size:1.4em}.rv .a{visibility:visible}.rv .t{display:none}.cnt{grid-template-columns:5.5em 44px minmax(0,1fr) 44px 2em}}
+@media(max-width:480px){#nb{font-size:0;padding:0 12px}#nb::after{content:"Gợi ý";font-size:15px}#pg{display:none}footer button{padding:0 11px}}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3em .9em;align-items:center;border-top:2px solid var(--line);padding:.4em 0}.cl:first-child{border-top:0}.cl .r{margin:0;gap:6px;flex-wrap:nowrap}.cl button{min-height:44px;padding:0 .7em;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-weight:600;font-size:max(14px,.86em)}.cl .g{background:var(--ok);border-color:var(--ok);color:#fff}.cl .w{background:var(--no);border-color:var(--no);color:#fff}.cl small{grid-column:1/-1}
+.d .cl{border-color:var(--main2)}
+.v{position:relative;display:inline-block;font-style:normal}.v::after{content:"→";position:absolute;left:50%;top:-.62em;transform:translateX(-50%) scaleX(1.1);font-size:.66em;line-height:1;font-weight:700}
+.bx{background:var(--pale);border-radius:14px;padding:.8em 1.1em;margin-bottom:.8em}.k .bx{background:#fff}.d .bx{background:var(--main2)}.bx p:last-child{margin:0}
+.d .f{background:var(--main2);color:#fff}.d td,.d th{border-color:var(--main2)}td.q,th.q{text-align:right;font-variant-numeric:tabular-nums;padding-right:0}
+label b{font-variant-numeric:tabular-nums}label{display:block}.r label,.ds label{display:inline}
+.lb b{float:right;white-space:nowrap;margin-left:1em}
+input[type=range]{display:block}
+.o0{--t:#ffd43a}.o1{--t:#7db4ff}.o2{--t:#8dffc0}.o3{--t:#ff9c9c}
+.tm div{border-color:transparent}.tm i{display:inline-block;width:.75em;height:.75em;border-radius:50%;background:var(--t);margin-right:.4em}
+.gs{position:relative;background:#07291a;border-radius:14px;overflow:hidden;height:clamp(150px,31vh,420px);margin-bottom:.6em}.gs canvas{position:absolute;inset:0;width:100%;height:100%}
+#gx .qt{margin-bottom:.4em}#gx .op{margin-top:.3em}#gx .op button{color:var(--ink)}#gx .op .g,#gx .op .w{color:#fff}
+.uv{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.uv button{aspect-ratio:1;border:0;border-radius:14px;background:var(--main2);color:#d5f2e0;font-weight:800;padding:0}.uv button:hover:not(:disabled){background:#259562}.uv button:disabled{cursor:default}.uv [class*=o]{background:var(--t);color:var(--ink)}.uv .x{background:#07291a;color:#4f9470}.uv .se{outline:4px solid #fff}
+.mt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:10px}.mt button{min-height:64px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-weight:600;padding:.5em .8em}.mt .se{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.mt .g{background:var(--ok);color:#fff;border-color:var(--ok)}
+.ig header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1em 2em;align-items:center;padding-block:.8em}.ig header svg{width:100%;display:block;max-height:30vh}.ig .bd{gap:.8em 2em;padding:.9em 1.4em}.ig .ob{padding:.65em 1.4em}.ig .wr{padding:.7em 1.4em}
+.ig svg text{fill:#fff}
+@media(max-width:820px){.ig header{grid-template-columns:minmax(0,1fr)}.cl{grid-template-columns:minmax(0,1fr)}.cl .r{flex-wrap:wrap}.uv{gap:5px}.gs{height:190px}}
+.r+label.lb{margin-top:.7em}.r+p{margin-top:.6em}
+.ov{text-decoration:overline}
+.fb+p{margin-top:.6em}
+</style></head><body>
+<main id="m" tabindex="-1">
+
+<section class="s d cov" id="mo-dau" data-t="Mở đầu"><canvas id="c0" aria-hidden="true"></canvas><div>
+<p><b>Team Vật lí cô Chang Chang</b><br>Vật lí 10, Chương II Động học</p>
+<h1>Bài 12. Chuyển&nbsp;động ném</h1>
+<p style="margin-top:.7em">Muốn đẩy tạ đi xa nhất, nên đẩy theo góc nào?</p>
+<div class="r"><button class="b" data-go="khoi-dong">Vào bài học</button><button class="b o" data-go="infographic">Infographic tóm tắt</button><button class="b o" data-go="tro-choi">Trò chơi</button><button class="b o" data-go="luyen-tap">Luyện tập</button></div></div></section>
+
+<section class="s d" id="khoi-dong" data-t="Khởi động: bi thả và bi bắn ngang"><div>
+<h2>Một viên thả rơi, một viên bắn ngang. Viên nào chạm đất trước?</h2>
+<div class="two"><div class="st"><canvas id="c1" aria-label="Hai viên bi rời mép bàn cùng lúc, một viên rơi thẳng, một viên bay ngang"></canvas></div><div>
+<label for="v1" class="lb">Vận tốc ngang của bi xanh <b id="v1o"></b></label><input type="range" id="v1" min="1" max="5" step="0.5" value="3"><button class="b" id="g1">Bắn!</button><div class="op" style="margin-top:.8em" data-ask><button data-v="0">Bi thả rơi chạm đất trước</button><button data-v="0">Bi bắn ngang chạm đất trước</button><button data-v="1">Cùng lúc</button></div><div class="fb" role="status" data-ok="Theo phương thẳng đứng hai viên bi rơi y hệt nhau. Chuyển động ngang không ảnh hưởng tới chuyển động rơi." data-no="Chạy lại, so độ cao hai viên bi trên từng vạch kẻ."></div></div></div></div></section>
+
+<section class="s d" id="nem-ngang" data-t="Chuyển động ném ngang"><div>
+<h2>Phân tích thành hai chuyển động thành phần</h2>
+<div class="two"><div class="st"><canvas id="c2" aria-label="Quỹ đạo ném ngang với các hình chiếu trên hai trục"></canvas></div><div>
+<label for="h2" class="lb">Độ cao H <b id="h2o"></b></label><input type="range" id="h2" min="5" max="45" step="5" value="45"><label for="v2" class="lb">Vận tốc ném v_(0) <b id="v2o"></b></label><input type="range" id="v2" min="5" max="25" step="5" value="15"><button class="b" id="g2">Ném</button><p id="k2" style="margin-top:.6em"></p><ul><li><b>Phương ngang Ox:</b> thẳng đều, d_(x) = v_(0)t.</li><li><b>Phương thẳng đứng Oy:</b> rơi tự do, h = ½gt^(2).</li></ul></div></div></div></section>
+
+<section class="s" id="cong-thuc" data-t="Công thức ném ngang"><div>
+<h2>Ném ngang: thời gian chỉ phụ thuộc độ cao</h2>
+<div class="two eq top"><div><div class="f">t = √(2H/g)</div><div class="f">L = v_(0)·√(2H/g)</div><div class="f">v = √(v_(0)^(2) + (gt)^(2))</div><p>L là <b>tầm xa</b>. Quỹ đạo là một phần đường <b>parabol</b>.</p></div><div><p>Bắn viên đạn theo phương ngang với v_(0) gấp đôi, cùng độ cao thì</p><div class="op" data-ask><button data-v="0">Bay lâu gấp đôi, xa gấp đôi</button><button data-v="1">Bay lâu như cũ, xa gấp đôi</button><button data-v="0">Bay lâu như cũ, xa như cũ</button></div><div class="fb" role="status" data-ok="t không chứa v₀, còn L tỉ lệ thuận với v₀." data-no="Xem trong công thức t có v₀ không."></div><p style="margin-top:.8em">Muốn rơi lâu gấp đôi, phải tăng độ cao lên</p><div class="op c2" data-ask><button data-v="0">2 lần</button><button data-v="1">4 lần</button></div><div class="fb" role="status" data-ok="t tỉ lệ với căn bậc hai của H." data-no="t = √(2H/g)."></div></div></div></div></section>
+
+<section class="s d" id="tha-hang" data-t="Máy bay thả hàng cứu trợ"><div>
+<h2>Thả hàng trúng vùng lũ: phải thả sớm bao nhiêu?</h2>
+<div class="two"><div class="st"><canvas id="c3" aria-label="Máy bay thả thùng hàng xuống mục tiêu"></canvas></div><div>
+<p>Máy bay bay ngang 50 m/s ở độ cao 125 m, g = 10 m/s^(2).</p><label for="d3" class="lb">Thả trước đích <b id="d3o"></b></label><input type="range" id="d3" min="0" max="400" step="10" value="100"><button class="b" id="g3">Thả hàng</button><p id="k3" style="margin-top:.7em"></p><p>Người lái nhìn thấy thùng hàng rơi thế nào? (bỏ qua lực cản)</p><div class="op" data-ask><button data-v="1">Luôn ở ngay phía dưới máy bay</button><button data-v="0">Tụt lại phía sau</button></div><div class="fb" role="status" data-ok="Thùng hàng giữ nguyên vận tốc ngang 50 m/s như máy bay." data-no="Theo phương ngang, không có lực nào làm thùng hàng chậm lại."></div></div></div></div></section>
+
+<section class="s d" id="nem-xien" data-t="Chuyển động ném xiên"><div>
+<h2>Góc nào ném xa nhất?</h2>
+<div class="two"><div class="st"><canvas id="c4" aria-label="Quỹ đạo ném xiên với các góc khác nhau"></canvas></div><div>
+<label for="a4" class="lb">Góc ném α <b id="a4o"></b></label><input type="range" id="a4" min="15" max="75" step="5" value="30"><label for="v4" class="lb">Vận tốc ném v_(0) <b id="v4o"></b></label><input type="range" id="v4" min="10" max="20" value="18"><div class="r"><button class="b" id="g4">Ném</button><button class="b o" id="x4">Xoá vết cũ</button></div><p id="k4" style="margin-top:.5em"></p><div class="f">H = v_(0)^(2)sin^(2)α/(2g)</div><div class="f">L = v_(0)^(2)sin2α/g</div></div></div></div></section>
+
+<section class="s k" id="infographic" data-t="Infographic tóm tắt"><div>
+<div class="r" style="margin:0 0 .6em"><button class="b" id="hd">Che từ khoá để tự nhớ</button><span id="ht" hidden>Chạm vào từng ô đen để mở.</span></div>
+<div class="ig" id="ig"><header><div><h2>Chuyển động ném</h2><p>Phân tích thành <u>hai chuyển động độc lập</u> theo hai phương.</p></div><svg id="isvg" viewBox="0 0 640 190" role="img" aria-label="Quỹ đạo ném ngang và ném xiên"></svg></header>
+<div class="ob three"><div><b class="h">Phương ngang</b>Thẳng <u>đều</u>, v_(x) không đổi.</div><div><b class="h">Phương thẳng đứng</b>Gia tốc <u>g</u>, hướng xuống.</div><div><b class="h">Quỹ đạo</b>Một phần đường <u>parabol</u>.</div></div>
+<div class="bd"><div><h3>Ném ngang: thời gian</h3><div class="f">t = <u>√(2H/g)</u></div></div><div><h3>Ném ngang: tầm xa</h3><div class="f">L = <u>v_(0)√(2H/g)</u></div></div><div><h3>Vận tốc chạm đất</h3><div class="f">v = <u>√(v_(0)^(2) + 2gH)</u></div></div>
+<div><h3>Ném xiên: tầm cao</h3><div class="f">H = <u>v_(0)^(2)sin^(2)α/(2g)</u></div></div><div><h3>Ném xiên: tầm xa</h3><div class="f">L = <u>v_(0)^(2)sin2α/g</u></div></div><div><h3>Xa nhất</h3><p>Khi α = <u>45°</u> (cùng độ cao, bỏ qua lực cản).</p></div></div>
+<div class="wr"><h3>Dễ nhầm</h3><ul><li>Thời gian rơi khi ném ngang không phụ thuộc v₀.</li><li>Tại đỉnh ném xiên v khác 0, chỉ có v thẳng đứng bằng 0.</li><li>Hai góc phụ nhau (30° và 60°) cho cùng tầm xa.</li><li>Không cộng trực tiếp vₓ và v thẳng đứng.</li></ul></div></div></div></section>
+
+<section class="s k" id="bai-mau" data-t="Bài mẫu giải từng bước"><div>
+<h2>Bài mẫu: nghĩ trước, rồi mở từng bước</h2><div class="r" id="xt" style="margin:0 0 .8em"></div><p class="qt" id="xq"></p><ol class="sp" id="xs"></ol><button class="b" id="xn">Mở bước tiếp theo</button></div></section>
+
+<section class="s d" id="tro-choi" data-t="Trò chơi: Pháo bắn trúng đích"><div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;margin-bottom:.5em"><h2 style="margin:0">Pháo bắn trúng đích</h2><button class="b o" id="gs">Tắt tiếng</button></div><div id="gx"></div></div></section>
+
+<section class="s" id="luyen-tap" data-t="Luyện tập 17 câu"><div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between"><h2 style="margin-bottom:.3em">Luyện tập</h2><span><b id="sc"></b> &nbsp;<button class="b o" id="rs">Làm lại từ đầu</button></span></div>
+<div class="qn" id="qn"></div><div id="qb"></div><div class="r"><button class="b o" id="qp">Câu trước</button><button class="b" id="qx">Câu tiếp</button></div></div></section>
+
+<section class="s y" id="ve-nha" data-t="Vận dụng và về nhà"><div>
+<h2>Vận dụng: góc đẩy tạ tốt nhất</h2>
+<div class="two eq top"><div><p><b>Nhóm 4 bạn, làm ở sân trường:</b></p><ul><li>Dùng vòi nước tưới cây, giữ nguyên lực nước, đổi góc 30°, 45°, 60°.</li><li>Đo tầm xa của tia nước mỗi góc, 3 lần.</li><li>So với công thức: 30° và 60° có bằng nhau không?</li><li>Vận động viên đẩy tạ thật thường đẩy ở góc nhỏ hơn 45°. Tìm lí do: quả tạ rời tay ở độ cao nào?</li></ul></div>
+<div><p><b>Về nhà</b></p><ul><li>Che từ khoá trên infographic và tự nhớ lại.</li><li>Ôn cả Chương II: vẽ một sơ đồ tư duy.</li></ul><p style="margin-top:1em"><b>Nghĩ trước cho Bài 13:</b> hai bạn cùng kéo một thùng hàng theo hai hướng khác nhau. Thùng đi về hướng nào?</p></div></div></div></section>
+</main>
+<div id="nt" hidden></div>
+<footer><button id="pv" aria-label="Trang trước">Trước</button><button id="nx">Tiếp</button><select id="sl" aria-label="Chọn trang"></select><span id="pg"></span><button id="nb" aria-pressed="false">Gợi ý giáo viên</button><button id="fs">Toàn màn hình</button></footer>
+<script>{
+"use strict";let NOTE={};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* ^(mũ), _(chỉ số dưới), ~F~ vectơ */
+const nu=s=>s.replace(/¯(.)/g,'<span class=ov>$1</span>').replace(/(\d) (?=\d{3}(?!\d))(?![^<]*>)/g,"$1\u00a0").replace(/\^\(([^)]*)\)/g,'<sup>$1</sup>').replace(/_\(([^)]*)\)/g,'<sub>$1</sub>').replace(/~([A-Za-zΔđ]+)~/g,'<span class=v>$1</span>');
+const m=$('#m');$$('.s>div',m).forEach(d=>d.innerHTML=nu(d.innerHTML));
+const fmt=(v,d=1)=>{let s=Math.abs(v).toFixed(d);const neg=v<0&&+s!==0;const[a,b]=s.split('.');return(neg?'−':'')+a.replace(/\B(?=(\d{3})+$)/g,'\u202f')+(b?','+b:'');};
+/* bỏ số 0 thừa sau dấu phẩy */
+const fx=(v,d=2)=>{const s=fmt(v,d);return s.includes(',')?s.replace(/,?0+$/,''):s;};
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={p:'#f0525c',n:'#5b98ea',y:'#ffd43a',w:'#fff',m:'#a3d9ba',bg:'#07291a',mid:'#116343',a:'#ff9c9c',g:'#8dffc0',gr:'#115038'};
+const TC=['#ffd43a','#7db4ff','#8dffc0','#ff9c9c'];
+/* ===== điều khiển trang ===== */
+const S=$$('.s'),TICK={},at=id=>S.findIndex(s=>s.id===id);let cur=0;
+$('#sl').innerHTML=S.map((s,i)=>`<option value="${i}">${i+1}. ${s.dataset.t}</option>`).join('');
+const ui=()=>{$('#sl').value=cur;$('#pg').textContent=`${cur+1} / ${S.length}`;$('#pv').disabled=!cur;$('#nx').disabled=cur===S.length-1;$('#nt').innerHTML=`<p>${nu(NOTE[S[cur].id]||'')}</p>`;try{history.replaceState(null,'','#'+S[cur].id);}catch{}};
+const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const f=q||calm||Math.abs(i-cur)>1;cur=i;m.scrollTo({left:i*m.clientWidth,behavior:f?'instant':'smooth'});ui();};
+let st;m.addEventListener('scroll',e=>{if(e.target!==m)return;clearTimeout(st);st=setTimeout(()=>{const i=Math.round(m.scrollLeft/m.clientWidth);if(i!==cur){cur=i;ui();}},140);});
+const roM=new ResizeObserver(()=>m.scrollTo({left:cur*m.clientWidth,behavior:'instant'}));roM.observe(m);
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#sl').onchange=e=>go(+e.target.value);
+$$('[data-go]').forEach(b=>b.onclick=()=>go(at(b.dataset.go)));
+$('#nb').onclick=()=>{const n=$('#nt');n.hidden=!n.hidden;$('#nb').setAttribute('aria-pressed',!n.hidden);};
+$('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen())?.catch?.(()=>{});};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d);}});
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)go(i,1);};addEventListener('hashchange',byHash);
+/* ===== hỗ trợ vẽ ===== */
+const mk=(id,w,h,vh)=>{const c=$(id),x=c.getContext('2d');c.style.aspectRatio=w+'/'+h;c.parentElement.style.cssText+=`;max-width:${(vh*w/h).toFixed(1)}vh;width:100%;margin-inline:auto`;x.fit=()=>{const cw=c.clientWidth,k=Math.min(2,devicePixelRatio||1),W=Math.round(cw*k);if(c.width!==W){c.width=W;c.height=Math.round(W*h/w);}x.setTransform(c.width/w,0,0,c.height/h,0,0);x.s=Math.min(1,cw/w);x.fillStyle=C.bg;x.fillRect(0,0,w,h);};x.pos=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height];};return x;};
+/* mô phỏng: chỉ chạy khi trang chứa nó đang mở */
+const sim=(id,w,h,vh,f)=>{const x=mk(id,w,h,vh),i=S.indexOf($(id).closest('.s')),o=TICK[i];TICK[i]=dt=>{o?.(dt);x.fit();f(x,dt);};return x;};
+/* bìa: khung vẽ nửa trên, f(x,W,H,t,dt) */
+const cover=f=>{const c=$('#c0'),x=c.getContext('2d');let t=0;TICK[0]=dt=>{const k=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight;if(c.width!==Math.round(W*k)||c.height!==Math.round(H*k)){c.width=Math.round(W*k);c.height=Math.round(H*k);}t+=calm?0:dt;x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.save();f(x,W,H*.44,t,dt);x.restore();};};
+const T=(x,s,a,b,o={})=>{const z=Math.min((o.z||17)*1.7,(o.z||17)/(x.s||1));x.font=`${o.b||600} ${z}px "Be Vietnam Pro",Arial,sans-serif`;x.fillStyle=o.c||C.w;x.textAlign=o.al||'left';x.textBaseline='middle';x.fillText(s,a,b);};
+const dot=(x,a,b,r,c)=>{x.beginPath();x.arc(a,b,Math.max(0,r),0,7);x.fillStyle=c;x.fill();};
+const ball=(x,a,b,r,c)=>{dot(x,a,b,r,c);if(r>4)dot(x,a-r*.3,b-r*.32,r*.28,'#ffffff90');};
+const ln=(x,p,c,w=2)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.strokeStyle=c;x.lineWidth=w;x.lineJoin=x.lineCap='round';x.stroke();};
+const dash=(x,p,c,w=2)=>{x.setLineDash([7,7]);ln(x,p,c,w);x.setLineDash([]);};
+const pl=(x,p,c)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.closePath();x.fillStyle=c;x.fill();};
+const bx=(x,a,b,w,h,c,r=6)=>{x.beginPath();x.roundRect(a,b,Math.max(0,w),Math.max(0,h),Math.min(r,Math.max(0,w)/2,Math.max(0,h)/2));x.fillStyle=c;x.fill();};
+/* mũi tên từ (a,b), độ dài (dx,dy), nhãn có dấu vectơ nếu o.v */
+const arr=(x,a,b,dx,dy,c,s,o={})=>{const L=Math.hypot(dx,dy);if(L<3)return;const ux=dx/L,uy=dy/L,h=Math.min(16,L*.5),w=o.w||5,X=a+dx,Y=b+dy;ln(x,[[a,b],[X-ux*h*.8,Y-uy*h*.8]],c,w);pl(x,[[X,Y],[X-ux*h-uy*h*.55,Y-uy*h+ux*h*.55],[X-ux*h+uy*h*.55,Y-uy*h-ux*h*.55]],c);if(s){const q=o.p||[ux*20-uy*4,uy*20+ux*4],tx=X+q[0],ty=Y+q[1];T(x,s,tx,ty,{c,al:'center',z:o.z||20,b:700});if(o.v!==0){const k=Math.min(1.7,1/(x.s||1)),z=(o.z||20)*k,ww=z*.34,y0=ty-z*.68,x0=tx-(s.length>1?z*.18:0);ln(x,[[x0-ww,y0],[x0+ww,y0]],c,1.8*k);ln(x,[[x0+ww-4*k,y0-3.5*k],[x0+ww,y0],[x0+ww-4*k,y0+3.5*k]],c,1.8*k);}}};
+const crate=(x,a,b,s,c='#c98a3c')=>{bx(x,a-s/2,b-s,s,s,c,s*.06);ln(x,[[a-s*.4,b-s*.9],[a+s*.4,b-s*.1]],'#8a5a20',s*.06);ln(x,[[a+s*.4,b-s*.9],[a-s*.4,b-s*.1]],'#8a5a20',s*.06);x.strokeStyle='#8a5a20';x.lineWidth=s*.07;x.strokeRect(a-s*.46,b-s*.96,s*.92,s*.92);};
+const wheel=(x,a,b,r,t=0)=>{dot(x,a,b,r,'#03100a');dot(x,a,b,r*.55,'#cfd6de');ln(x,[[a-Math.cos(t)*r*.5,b-Math.sin(t)*r*.5],[a+Math.cos(t)*r*.5,b+Math.sin(t)*r*.5]],'#6b7480',r*.16);};
+const car=(x,a,b,s,c=C.p,t=0)=>{pl(x,[[a-s*.28,b-s*.36],[a-s*.16,b-s*.56],[a+s*.14,b-s*.56],[a+s*.3,b-s*.36]],c);pl(x,[[a-s*.2,b-s*.37],[a-s*.12,b-s*.5],[a-s*.01,b-s*.5],[a-s*.01,b-s*.37]],'#d6ecff');pl(x,[[a+s*.03,b-s*.37],[a+s*.03,b-s*.5],[a+s*.11,b-s*.5],[a+s*.21,b-s*.37]],'#d6ecff');bx(x,a-s*.5,b-s*.38,s,s*.26,c,s*.08);dot(x,a+s*.47,b-s*.27,s*.035,C.y);wheel(x,a-s*.28,b-s*.11,s*.11,t);wheel(x,a+s*.28,b-s*.11,s*.11,t);};
+/* người: (a,b) là điểm đặt chân, s là chiều cao, h là vị trí hai bàn tay tính từ vai */
+const man=(x,a,b,s,c=C.n,h=[[.2,.1],[.24,.14]],leg=.1,lean=0)=>{const X=a+lean*s,ys=b-s*.74,yh=b-s*.42;const w=s*.085;ln(x,[[a-leg*s,b],[a-leg*s*.3,b-s*.2],[a+lean*s*.4,yh]],'#26324f',w);ln(x,[[a+leg*s,b],[a+leg*s*.9,b-s*.22],[a+lean*s*.4,yh]],'#34446b',w);ln(x,[[a+lean*s*.4,yh],[X,ys]],c,s*.15);h.forEach(q=>ln(x,[[X,ys+s*.03],[X+q[0]*s*.5+(q[1]>0?0:s*.03),ys+q[1]*s*.5+s*.05],[X+q[0]*s,ys+q[1]*s]],'#f3c19b',w*.8));dot(x,X+lean*s*.25,b-s*.89,s*.1,'#f3c19b');x.beginPath();x.arc(X+lean*s*.25,b-s*.91,s*.105,Math.PI,0);x.fillStyle='#3a1f16';x.fill();};
+const spring=(x,x1,y1,x2,y2,n,r,c='#cfd6de',w=3.5)=>{const L=Math.hypot(x2-x1,y2-y1)||1,ux=(x2-x1)/L,uy=(y2-y1)/L,p=[[x1,y1]],e=Math.min(10,L*.08);for(let i=0;i<=n*2;i++){const d=e+(L-2*e)*i/(n*2),k=i===0||i===n*2?0:i%2?r:-r;p.push([x1+ux*d-uy*k,y1+uy*d+ux*k]);}p.push([x2,y2]);ln(x,p,c,w);};
+const tree=(x,a,b,s)=>{bx(x,a-s*.05,b-s*.45,s*.1,s*.45,'#7a4a2b',2);dot(x,a,b-s*.66,s*.28,'#2f8f57');dot(x,a-s*.16,b-s*.5,s*.2,'#2a7f4d');dot(x,a+s*.17,b-s*.52,s*.2,'#37a165');};
+const house=(x,a,b,w,h,on,c='#0a3a26')=>{bx(x,a,b-h,w,h,c,3);const n=Math.max(1,w/16|0),r=Math.max(1,h/20|0);for(let i=0;i<n;i++)for(let j=0;j<r;j++)bx(x,a+(i+.5)*w/n-3.5,b-h+8+j*18,7,9,on(i,j)?C.y:'#1a6b49',1);};
+/* đồ thị: trả về hàm đổi (giá trị x, giá trị y) thành toạ độ trên hình */
+const gr=(x,o)=>{const P=(a,b)=>[o.l+o.w*a/o.X,o.t+o.h-o.h*b/o.Y];(o.yt||[]).forEach(v=>{ln(x,[P(0,v),P(o.X,v)],'#145c40',1);T(x,o.yf?o.yf(v):fx(v),o.l-9,P(0,v)[1],{al:'right',c:C.m,z:15});});(o.xt||[]).forEach(v=>{ln(x,[P(v,0),P(v,o.Y)],'#0f4430',1);T(x,o.xf?o.xf(v):fx(v),P(v,0)[0],o.t+o.h+17,{al:'center',c:C.m,z:15});});ln(x,[[o.l,o.t-6],[o.l,o.t+o.h],[o.l+o.w+6,o.t+o.h]],C.w,2.5);T(x,o.yl,o.l+(o.ylx??-4),o.t-20,{c:C.m,z:15});T(x,o.xl,o.l+o.w+4,o.t+o.h+(o.xly??36),{al:'right',c:C.m,z:15});return P;};
+const fn=(x,P,f,a,b,c,w=3.5,n=80)=>ln(x,Array.from({length:n+1},(_,i)=>{const v=a+(b-a)*i/n;return P(v,f(v));}),c,w);
+const key=(x,s,a,b,c)=>{dot(x,a,b,7,c);T(x,s,a+14,b,{z:15});};
+/* thanh năng lượng thẳng đứng */
+const vbar=(x,a,b,w,h,u,c,s,v)=>{bx(x,a,b-h,w,h,C.gr,6);const k=Math.max(0,Math.min(1,u))*h;if(k>1)bx(x,a,b-k,w,k,c,6);T(x,s,a+w/2,b+17,{al:'center',z:15,c});if(v)T(x,v,a+w/2,b-h-15,{al:'center',z:15});};
+/* ===== các hoạt động dùng chung ===== */
+const V=id=>+$(id).value,out=(id,s)=>{const e=$(id);if(e.dataset.h!==s){e.dataset.h=s;e.innerHTML=nu(s);}};
+const on=(ids,f)=>{ids.split(' ').forEach(i=>$(i).addEventListener('input',()=>f()));f();};
+const pick=(id,f,i=0)=>{const B=$$(id+' button'),s=j=>{B.forEach((b,k)=>b.setAttribute('aria-pressed',k===j));f(j);};B.forEach((b,j)=>b.onclick=()=>s(j));s(i);return s;};
+$$('[data-ask]').forEach(d=>{const f=d.nextElementSibling;d.onclick=e=>{const b=e.target.closest('button');if(!b)return;const ok=b.dataset.v==='1';$$('button',d).forEach(q=>q.className=q===b?(ok?'g':'w'):'');f.className='fb '+(ok?'g':'');f.innerHTML=(ok?'<b>Đúng.</b> ':'<b>Nghĩ lại nhé.</b> ')+(ok?f.dataset.ok:f.dataset.no);d.dispatchEvent(new CustomEvent('pick',{detail:ok}));};});
+$$('.rv').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+/* phân loại: mỗi dòng [nội dung, chỉ số nhóm đúng, lời giải thích] */
+const clas=(id,cats,L)=>{const d=$(id);d.innerHTML=L.map((q,i)=>`<div class="cl"><span>${nu(q[0])}</span><div class="r">${cats.map((c,j)=>`<button data-i="${i}" data-j="${j}">${nu(c)}</button>`).join('')}</div><small hidden></small></div>`).join('');d.onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,ok=+b.dataset.j===L[i][1],r=b.closest('.cl');$$('button',r).forEach(q=>q.className=q===b?(ok?'g':'w'):'');const s=$('small',r);s.hidden=!ok||!L[i][2];s.innerHTML=nu(L[i][2]||'');};};
+/* ghép cặp */
+const match=(id,L)=>{const d=$(id),n=L.length,o=[...Array(n).keys()].map(i=>(i*3+1)%n);const ord=new Set(o).size===n?o:[...Array(n).keys()].reverse();let s=-1;d.innerHTML=`<div class="two eq top"><div class="mt" style="grid-template-columns:1fr">${L.map((q,i)=>`<button data-a="${i}">${nu(q[0])}</button>`).join('')}</div><div class="mt" style="grid-template-columns:1fr">${ord.map(i=>`<button data-b="${i}">${nu(L[i][1])}</button>`).join('')}</div></div><div class="fb" role="status">Chạm một ô bên trái, rồi chạm ô tương ứng bên phải.</div>`;const f=$('.fb',d);d.onclick=e=>{const b=e.target.closest('button');if(!b||b.classList.contains('g'))return;if(b.dataset.a){s=+b.dataset.a;$$('[data-a]',d).forEach(q=>q.classList.toggle('se',q===b));}else if(s>=0){if(+b.dataset.b===s){b.classList.add('g');const a=$(`[data-a="${s}"]`,d);a.classList.remove('se');a.classList.add('g');f.innerHTML=$$('[data-a].g',d).length===n?'<b>Ghép đúng hết rồi.</b>':'<b>Đúng.</b> '+nu(L[s][2]||'');s=-1;}else f.innerHTML='Chưa khớp, thử ô khác.';}};};
+/* sắp thứ tự các bước: L theo đúng thứ tự, o là thứ tự hiện ra */
+const order=(id,L,o,end='Đúng thứ tự rồi.')=>{const d=$(id);let k=0;d.innerHTML='<div class="mt"></div><div class="fb" role="status"></div><div class="r"><button class="b o">Làm lại</button></div>';const f=$('.fb',d),g=$('.mt',d),w=()=>{g.innerHTML=o.map(i=>`<button data-i="${i}" class="${i<k?'g':''}">${i<k?i+1+'. ':''}${nu(L[i])}</button>`).join('');};g.onclick=e=>{const b=e.target.closest('button');if(!b||+b.dataset.i<k)return;if(+b.dataset.i===k){k++;w();f.textContent=k===L.length?end:`Đúng. Tiếp theo là bước ${k+1}?`;}else f.textContent='Chưa phải bước này. Có việc nào phải làm trước không?';};const z=()=>{k=0;w();f.textContent='Bước đầu tiên là gì?';};$('.r button',d).onclick=z;z();};
+/* cảnh trò chơi: đường đua ngang và leo lên; f(x,X,Y,cỡ,đội,t) */
+const lanes=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,h=H/n,x0=Math.min(70,W*.09),x1=W-Math.min(70,W*.1);T_.forEach((q,i)=>{const g=(i+1)*h-h*.14,X=x0+(x1-x0)*q.u,sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,0,i*h,W,h,'#ffffff14',0);if(!o.nr)bx(x,0,g,W,h*.14,o.c||C.mid,0);for(let k=0;k<=12;k++){const a=x0+(x1-x0)*k/12;ln(x,[[a,g],[a,g+h*.09]],k%3?'#ffffff50':'#ffffffb0',2);}ln(x,[[x1+14,g],[x1+14,g-h*.62]],'#fff',2.5);pl(x,[[x1+14,g-h*.62],[x1+40,g-h*.5],[x1+14,g-h*.38]],q.c);f(x,X+sh,g,Math.min(h*.72,95),q,t);});};
+const climb=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,g=H-10,top=H*.2;bx(x,0,g,W,10,o.c||C.mid,0);T_.forEach((q,i)=>{const X=W*(i+.5)/n,Y=g-(g-top)*q.u,w=Math.min(60,W/n*.3),sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,X-w*1.5,0,w*3,g,'#ffffff12',8);for(let k=0;k<=12;k++){const y=g-(g-top)*k/12;ln(x,[[X+w,y],[X+w+(k%3?8:16),y]],'#ffffff80',2);}ln(x,[[X+w,g],[X+w,top]],'#ffffff60',2);pl(x,[[X+w,top],[X+w+22,top-9],[X+w,top-18]],q.c);f(x,X+sh,Y,Math.min(H*.2,W/n*.4,60),q,t);});};
+const arc=(x,X,Y,r,a,b,c,w=3)=>{x.beginPath();x.arc(X,Y,r,a,b);x.strokeStyle=c;x.lineWidth=w;x.stroke();};
+/* hệ trục có phần âm */
+const ax=(x,{l,t,w,h,X=[0,10],Y=[0,10],xs=2,ys=2,xl='',yl='',d=0})=>{const P=(a,b)=>[l+(a-X[0])/(X[1]-X[0])*w,t+h-(b-Y[0])/(Y[1]-Y[0])*h],f=v=>fx(+v.toFixed(3));for(let a=X[0];a<=X[1]+1e-9;a+=xs){const[p]=P(a,0);ln(x,[[p,t],[p,t+h]],'#ffffff1e',1.5);if(a>X[0]+1e-9||X[0]===0)T(x,f(a),p,P(0,Math.max(0,Y[0]))[1]+18,{al:'center',z:14,c:C.m});}for(let b=Y[0];b<=Y[1]+1e-9;b+=ys){const q=P(0,b)[1];ln(x,[[l,q],[l+w,q]],'#ffffff1e',1.5);if(Math.abs(b)>1e-9)T(x,f(b),P(Math.max(0,X[0]),0)[0]-8,q,{al:'right',z:14,c:C.m});}const o=P(Math.max(0,X[0]),Math.max(0,Y[0]));arr(x,l-4,o[1],w+28,0,C.w,'',{w:2.5});arr(x,o[0],t+h+(Y[0]<0?6:0),0,-h-26-(Y[0]<0?6:0),C.w,'',{w:2.5});T(x,xl,l+w+22,o[1]+40,{al:'right',z:15});T(x,yl,o[0]+12,t-18,{z:15});return P;};
+
+/* ========== NỘI DUNG RIÊNG CỦA BÀI ========== */
+NOTE={'mo-dau':'Gợi ý chia 2 tiết: tiết 1 ném ngang, tiết 2 thả hàng và ném xiên.','khoi-dong':'6 phút. Có thể làm thật bằng hai đồng xu: một đồng bị búng, một đồng bị gạt rơi.','nem-ngang':'9 phút. Lấy g = 10 m/s². Nhìn hai hình chiếu: chấm trên trục ngang cách đều, chấm trên trục đứng thưa dần.','cong-thuc':'7 phút.','tha-hang':'7 phút. Đáp án 250 m. Cho lớp tính trước khi thử.','nem-xien':'10 phút. So 30° với 60°, rồi tìm góc xa nhất.','ve-nha':'3 phút.'};
+cover((x,W,H,t)=>{const g=H*.94;bx(x,0,g,W,H*.06,C.mid,0);const x0=W*.1,S=Math.min(W*.8,H*3.2);[[30,C.n],[45,C.y],[60,C.a]].forEach(([d,c],i)=>{const a=d*Math.PI/180,L=S*Math.sin(2*a)*.98,h=L*Math.tan(a)/4,k=Math.min(1,H*.84/(S*.98*Math.sin(2*Math.PI/3)*Math.tan(Math.PI/3)/4)),p=u=>[x0+L*u,g-H*.04-4*h*k*u*(1-u)];const q=[];for(let j=0;j<=40;j++)q.push(p(j/40));dash(x,q,c+'90',3);const u=calm?.3+i*.1:(t*.3+i*.1)%1;ball(x,...p(u),H*.042,c);});bx(x,x0-H*.16,g-H*.1,H*.16,H*.1,'#9aa3ad',4);ln(x,[[x0-H*.08,g-H*.08],[x0+H*.06,g-H*.22]],'#cfd6de',H*.08);});
+{let t=0;on('#v1',()=>{$('#v1o').textContent=fx(V('#v1'))+' m/s';t=0;});let r=0;$('#g1').onclick=()=>{t=0;r=1;};sim('#c1',680,470,62,(x,dt)=>{if(r)t+=dt*(calm?9:.45);const v=V('#v1'),k=230,y0=70,G=430,T0=Math.sqrt((G-y0-12)/k/4.9),q=Math.min(t,T0);for(let i=0;i<=8;i++){const u=T0*i/8,y=y0+4.9*u*u*k;if(u<=q){dash(x,[[130,y],[140+v*u*k*.55+20,y]],'#ffffff40',1.5);x.globalAlpha=.4;dot(x,140,y,12,C.p);dot(x,150+v*u*k*.55,y,12,C.n);x.globalAlpha=1;}}bx(x,0,y0+12,128,14,'#c98a3c',3);bx(x,14,y0+26,14,G-y0-26,'#8a5a20',2);bx(x,0,G,680,40,C.mid,0);const y=y0+4.9*q*q*k;ball(x,140,y,12,C.p);ball(x,150+v*q*k*.55,y,12,C.n);if(q>=T0)T(x,'Chạm đất cùng lúc',400,40,{al:'center',z:22,c:C.g});T(x,'chiếu chậm',660,452,{al:'right',z:13,c:C.m});});}
+{let t=99;on('#h2 #v2',()=>{const h=V('#h2'),v=V('#v2'),T0=Math.sqrt(h/5);$('#h2o').textContent=h+' m';$('#v2o').textContent=v+' m/s';t=99;out('#k2',`t = <b>${fmt(T0,2)} s</b>, L = ${v}·${fmt(T0,2)} = <b>${fmt(v*T0,1)} m</b><br>v chạm đất = <b>${fmt(Math.hypot(v,10*T0),1)} m/s</b>`);});$('#g2').onclick=()=>t=0;sim('#c2',680,480,64,(x,dt)=>{const H=V('#h2'),v=V('#v2'),T0=Math.sqrt(H/5);t=Math.min(T0,t+dt*(calm?99:1));const P=(a,b)=>[90+a*7,440-b*8.2];bx(x,0,440,680,40,C.mid,0);const o=P(0,H);arr(x,o[0],o[1],560,0,C.w,'',{w:2});arr(x,o[0],o[1],0,440-o[1]-2,C.w,'',{w:2});T(x,'x',660,o[1]-16,{z:17});T(x,'O',o[0]-22,o[1]-8,{al:'right',z:17});bx(x,0,o[1]+10,70,430-o[1]+0,'#115038',0);const L=[];for(let i=0;i<=40;i++){const u=t*i/40;L.push(P(v*u,H-5*u*u));}ln(x,L,C.y,4);for(let i=0;i<=6;i++){const u=i*.5;if(u>t+1e-9)break;dot(x,...P(v*u,H),6,C.n);dot(x,...P(0,H-5*u*u),6,C.g);}const p=P(v*t,H-5*t*t);dash(x,[p,P(v*t,H)],C.n,1.5);dash(x,[p,P(0,H-5*t*t)],C.g,1.5);const k=3.2;if(t<T0)arr(x,...p,v*k,0,C.n,'',{w:4});if(t>.05&&t<T0)arr(x,...p,0,10*t*k*.55,C.g,'',{w:4});ball(x,...p,11,C.p);T(x,'chấm xanh dương cách đều, chấm xanh lá thưa dần',340,464,{al:'center',z:14,c:C.m});});}
+{let t=-1,res='';on('#d3',()=>{$('#d3o').textContent=V('#d3')+' m';t=-1;out('#k3','Tính thử: thùng hàng rơi mất bao nhiêu giây?');});$('#g3').onclick=()=>{t=0;};sim('#c3',680,440,62,(x,dt)=>{const d=V('#d3'),k=1.3,X=m=>580+m*k,y=h=>390-h*2.35,g=390;if(t>=0&&t<5){t=Math.min(5,t+dt*(calm?99:1));if(t>=5){const e=250-d;out('#k3',Math.abs(e)<=10?'Rơi trong 5 s, bay xa 50·5 = 250 m. <b>Trúng đích!</b>':`Rơi cách đích ${Math.abs(e)} m, ${e>0?'quá đích. Hãy thả sớm hơn':'chưa tới đích. Hãy thả muộn hơn'}.`);}}const q=Math.max(0,t);bx(x,0,g,680,50,'#2f7fd0',0);for(let i=0;i<9;i++)ln(x,[[i*80+10,g+20],[i*80+44,g+20]],'#9cc6ff90',3);house(x,X(0)-34,g,68,34,()=>1);pl(x,[[X(0)-42,g-34],[X(0),g-62],[X(0)+42,g-34]],'#c98a3c');arr(x,X(0),g-120,0,44,C.y,'',{w:5});const px=X(-d+50*q),py=y(125);x.save();x.translate(px,py-16);x.beginPath();x.ellipse(0,0,44,12,0,0,7);x.fillStyle='#fff';x.fill();pl(x,[[-38,-4],[-52,-28],[-34,-26],[-22,-6]],C.p);pl(x,[[-8,2],[-22,20],[-4,20],[14,2]],'#cfd6de');x.restore();const Y=Math.min(g-10,y(125-5*q*q));crate(x,px,Y+10,20);dash(x,[[px,py],[px,Y]],'#ffffff50',1.5);for(let i=1;i<=5;i++)if(i<=q)dot(x,X(-d+50*i),y(125-5*i*i),4,C.y);ln(x,[[X(-d),g-4],[X(0),g-4]],C.a,3);T(x,d+' m',X(-d/2),g-18,{al:'center',z:15,c:C.a});T(x,'t = '+fmt(q,1)+' s',30,36,{z:20,c:C.y});});}
+{let O=[],t=99;const f=()=>[V('#a4')*Math.PI/180,V('#v4')];const up=()=>{const[a,v]=f();$('#a4o').textContent=V('#a4')+'°';$('#v4o').textContent=v+' m/s';t=99;out('#k4',`Tầm cao <b>${fmt((v*Math.sin(a))**2/19.6,1)} m</b>, tầm xa <b>${fmt(v*v*Math.sin(2*a)/9.8,1)} m</b>, bay <b>${fmt(2*v*Math.sin(a)/9.8,1)} s</b>`);};on('#a4 #v4',up);$('#g4').onclick=()=>{t=0;const k=V('#a4')+'/'+V('#v4');O=O.filter(o=>o[2]!==k);O.push([...f(),k]);if(O.length>6)O.shift();};$('#x4').onclick=()=>{O=[];t=99;};sim('#c4',700,460,62,(x,dt)=>{const[a,v]=f(),T0=2*v*Math.sin(a)/9.8;t=Math.min(T0,t+dt*(calm?99:1.2));const P=(p,q)=>[60+p*15,410-q*17.5];bx(x,0,410,700,50,C.mid,0);for(let i=0;i<=40;i+=5){const p=P(i,0);ln(x,[p,[p[0],p[1]+8]],C.w,2);if(i%10===0)T(x,i+' m',p[0],p[1]+24,{al:'center',z:14});}const K=[C.n,C.g,C.a,C.w,C.p,C.m],tr=(a,v,T1)=>{const L=[];for(let i=0;i<=40;i++){const u=T1*i/40;L.push(P(v*Math.cos(a)*u,v*Math.sin(a)*u-4.9*u*u));}return L;};O.forEach((o,i)=>{if(o[2]===V('#a4')+'/'+V('#v4'))return;const L=tr(o[0],o[1],2*o[1]*Math.sin(o[0])/9.8);ln(x,L,K[i%6]+'a0',2.5);const m=L[20];T(x,o[2].split('/')[0]+'°',m[0],m[1]-12,{al:'center',z:15,c:K[i%6]});});dash(x,tr(a,v,T0),'#ffffff50',2);ln(x,tr(a,v,t),C.y,5);const b=P(0,0);ln(x,[b,[b[0]+Math.cos(a)*44,b[1]-Math.sin(a)*44]],'#cfd6de',18);dot(x,b[0],b[1],16,'#9aa3ad');const p=P(v*Math.cos(a)*t,v*Math.sin(a)*t-4.9*t*t);if(t<T0){arr(x,...p,v*Math.cos(a)*3,0,C.n,'',{w:4});arr(x,...p,0,-(v*Math.sin(a)-9.8*t)*3-.01,C.g,'',{w:4});}ball(x,...p,10,C.p);});}
+$('#isvg').innerHTML=`<path d="M0 176H640" stroke="#ffffff80" stroke-width="4"/><path d="M20 176V40H90" fill="none" stroke="#9aa3ad" stroke-width="8"/><path d="M90 34Q190 34 260 170" fill="none" stroke="var(--acc)" stroke-width="6"/><circle cx="222" cy="106" r="11" fill="#f0525c"/><path d="M90 34H150" stroke="#9cc6ff" stroke-width="6"/><path d="M168 34L146 23V45Z" fill="#9cc6ff"/><text x="160" y="22" style="fill:#9cc6ff">v₀</text><path d="M340 172Q470 -110 600 172" fill="none" stroke="var(--acc)" stroke-width="6"/><path d="M340 172L378 104" stroke="#8dffc0" stroke-width="6"/><path d="M388 84L366 102L386 114Z" fill="#8dffc0"/><circle cx="470" cy="31" r="11" fill="#f0525c"/><path d="M470 46V170" stroke="#ffffff80" stroke-width="2" stroke-dasharray="6 6"/><text x="480" y="112">H</text>`;
+const X=[['Ném ngang','Từ độ cao 80 m ném ngang với v_(0) = 20 m/s, g = 10 m/s^(2). Tính thời gian, tầm xa, vận tốc chạm đất.',['<b>Thời gian:</b> t = √(2·80/10) = 4 s.','<b>Tầm xa:</b> L = 20·4 = 80 m.','<b>Vận tốc thẳng đứng:</b> v_(y) = 10·4 = 40 m/s.','<b>Vận tốc chạm đất:</b> v = √(20^(2) + 40^(2)) ≈ 44,7 m/s.']],
+['Tìm vận tốc ném','Viên bi lăn khỏi mép bàn cao 1,25 m, rơi cách chân bàn 1,50 m, g = 10 m/s^(2). Tính vận tốc lúc rời bàn.',['<b>Thời gian rơi:</b> t = √(2·1,25/10) = 0,5 s.','<b>Theo phương ngang:</b> L = v_(0)·t.','<b>Vận tốc:</b> v_(0) = 1,50/0,5 = 3,0 m/s.','<b>Ứng dụng:</b> chỉ cần thước mà đo được tốc độ.']],
+['Ném xiên','Đá quả bóng với v_(0) = 20 m/s, góc 30° so với mặt đất, g = 10 m/s^(2). Tính tầm cao, tầm xa.',['<b>Thành phần:</b> v_(0x) = 20cos30° ≈ 17,3 m/s; v_(0y) = 20sin30° = 10 m/s.','<b>Tầm cao:</b> H = 10^(2)/(2·10) = 5 m.','<b>Thời gian bay:</b> t = 2·10/10 = 2 s.','<b>Tầm xa:</b> L = 17,3·2 ≈ 34,6 m.']]];
+const MKF=()=>[[pool([['Khi ném ngang, theo phương ngang vật chuyển động','thẳng đều','nhanh dần đều','chậm dần đều','tròn đều','Không có lực theo phương ngang.'],['Khi ném ngang, theo phương thẳng đứng vật','rơi tự do','chuyển động đều','đứng yên','chậm dần','Chỉ chịu trọng lực.']],'nem-ngang'),
+pool([['Thả rơi và bắn ngang cùng độ cao, cùng lúc thì','chạm đất cùng lúc','bi thả tới trước','bi bắn tới trước','không so sánh được','Chuyển động đứng như nhau.'],['Quỹ đạo của vật ném ngang là','một phần parabol','đường thẳng','đường tròn','đường gấp khúc','y tỉ lệ x².']],'khoi-dong'),
+()=>{const v=rn([5,10,20]),t=rn([2,3]);return N(`Ném ngang ${v} m/s, bay ${t} s. Tầm xa?`,v*t,[v+t,5*t*t+1,v*t/2],'m',0,'L = v₀t.','cong-thuc');},
+pool([['Góc ném xiên cho tầm xa lớn nhất là','45°','30°','60°','90°','sin2α lớn nhất khi α = 45°.'],['Góc 30° có cùng tầm xa với góc','60°','45°','75°','15°','Hai góc phụ nhau.']],'nem-xien')],
+[()=>{const t=rn([2,3,4]),v=rn([10,15]);return N(`g = 10. Ném ngang ${v} m/s từ độ cao ${5*t*t} m. Tầm xa?`,v*t,[v*t*2,5*t*t,v*t/2],'m',0,`t = ${t} s.`,'cong-thuc');},
+()=>{const t=rn([1,2,3]);return N(`g = 10. Ném ngang từ ${5*t*t} m. Thời gian rơi?`,t,[t*2,t*t+.5,t/2],'s',1,'√(2H/g).','cong-thuc');},
+()=>{const[a,b,c]=rn([[30,40,50],[15,20,25],[40,30,50]]);return N(`Lúc chạm đất v ngang ${a} m/s, v thẳng đứng ${b} m/s. Vận tốc vật?`,c,[a+b,Math.abs(a-b),c+5],'m/s',0,'Cộng vectơ vuông góc.','cong-thuc');},
+()=>{const v=rn([10,20,30]);return N(`g = 10. Ném xiên ${v} m/s góc 30°. Tầm cao?`,v*v*.25/20,[v*v/20,v*v*.5/20,v*v*.75/20],'m',2,'v₀²sin²α/(2g).','nem-xien');}],
+[()=>{const t=rn([4,5]),v=rn([40,60]);return N(`g = 10. Máy bay ${v} m/s ở độ cao ${5*t*t} m. Thả hàng trước đích bao xa?`,v*t,[v*t/2,5*t*t,v*t*2],'m',0,`Rơi ${t} s.`,'tha-hang');},
+()=>{const v=rn([10,20,30]);return N(`g = 10. Ném xiên ${v} m/s góc 45°. Tầm xa?`,v*v/10,[v*v/20,v*v/10*1.41,v*v/40],'m',0,'sin90° = 1.','nem-xien');},
+()=>{const H=rn([.8,1.25,.45]),t=Math.sqrt(H/5),L=rn([1.2,2]);return N(`g = 10. Bi rời bàn cao ${fx(H)} m, rơi cách bàn ${fx(L)} m. v₀ = ?`,L/t,[L*t,L/H,L/t/2],'m/s',2,`t = ${fx(t)} s.`,'cong-thuc');}]];
+const GAME={kind:'race',unit:'bước',intro:'Mỗi đội có một khẩu pháo bắn bóng. Trả lời đúng để quả bóng bay xa hơn về phía lá cờ.',draw:(x,W,H,T_,t,ev)=>{const n=T_.length,h=H/n,x0=58,x1=W-60;T_.forEach((q,i)=>{const g=(i+1)*h-h*.12,sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,0,i*h,W,h,'#ffffff14',0);bx(x,0,g,W,h*.12,C.mid,0);const X=x0+(x1-x0)*q.u,st=(x1-x0)/12;for(let k=0;k<=12;k++)ln(x,[[x0+st*k,g],[x0+st*k,g+h*.08]],'#ffffff90',2);ln(x,[[x1,g],[x1,g-h*.62]],'#fff',2.5);pl(x,[[x1,g-h*.62],[x1+28,g-h*.5],[x1,g-h*.38]],q.c);const L=Math.floor(q.u*12+1e-6);for(let k=0;k<L;k++){const a=[];for(let j=0;j<=10;j++)a.push([x0+st*(k+j/10),g-h*.1-h*2*(j/10)*(1-j/10)]);dash(x,a,q.c+'90',2);}const f=q.u*12%1;ln(x,[[24,g-h*.16],[50,g-h*.42]],'#cfd6de',h*.2);dot(x,24,g-h*.14,h*.15,'#9aa3ad');ball(x,X+sh,g-h*.1-(q.mv?h*2*f*(1-f):0),h*.11,q.c);});}};
+const Q=[
+{q:'Vật ném ngang (bỏ qua lực cản) có vận tốc theo phương ngang',o:['không đổi','tăng dần','giảm dần','bằng 0'],e:'Không có lực theo phương ngang.'},
+{q:'Thời gian rơi của vật ném ngang phụ thuộc',o:['độ cao nơi ném','vận tốc ném','khối lượng vật','tầm xa'],e:'t = √(2H/g).'},
+{q:'Từ cùng độ cao, vật ném ngang với vận tốc lớn hơn sẽ',o:['rơi xa hơn nhưng cùng thời gian','rơi lâu hơn','chạm đất trước','rơi gần hơn'],e:'L tỉ lệ v_(0), t không đổi.'},
+{q:'Tại điểm cao nhất của chuyển động ném xiên',o:['vận tốc theo phương thẳng đứng bằng 0','vận tốc của vật bằng 0','gia tốc bằng 0','vật đứng yên một lúc'],e:'Thành phần ngang vẫn còn.'},
+{q:'Bỏ qua lực cản, ném xiên từ mặt đất đạt tầm xa lớn nhất khi góc ném bằng',o:['45°','30°','60°','90°'],e:'sin2α = 1.'},
+{q:'Gia tốc của vật đang bay trong chuyển động ném (bỏ qua lực cản)',o:['bằng g, hướng thẳng đứng xuống','bằng 0','hướng theo vận tốc','thay đổi theo góc ném'],e:'Chỉ chịu trọng lực.'},
+{q:'Ném xiên cùng vận tốc với góc 25° và góc nào thì cùng tầm xa?',o:['65°','45°','50°','75°'],e:'Hai góc cộng lại bằng 90°.'},
+{q:'Lấy g = 10 m/s^(2). Ném ngang 12 m/s từ độ cao 45 m, tầm xa là',o:['36 m','54 m','108 m','18 m'],k:36,e:'t = 3 s.'},
+{q:'Lấy g = 10 m/s^(2). Ném xiên 20 m/s, góc 45°. Tầm xa là',o:['40 m','20 m','28,3 m','80 m'],k:40,e:'400/10.'},
+{q:'Ném ngang 9 m/s, sau 1,2 s (g = 10 m/s^(2)) vận tốc của vật là',o:['15 m/s','21 m/s','12 m/s','9 m/s'],k:15,e:'√(81 + 144).'},
+{q:'Từ độ cao 20 m ném ngang quả bóng với 15 m/s, g = 10 m/s^(2).',d:[['Thời gian rơi là 2 s.',1,'√(40/10).'],['Tầm xa là 30 m.',1,'15·2.'],['Vận tốc chạm đất là 35 m/s.',0,'√(15^(2) + 20^(2)) = 25 m/s.'],['Ném với 30 m/s thì thời gian rơi vẫn 2 s.',1,'Không phụ thuộc v_(0).']]},
+{q:'Cầu thủ đá bóng với v_(0) = 20 m/s, góc 60°, g = 10 m/s^(2).',d:[['Thành phần ngang của vận tốc là 10 m/s.',1,'20cos60°.'],['Tầm cao là 15 m.',1,'(17,3)^(2)/20.'],['Tại đỉnh vận tốc bằng 0.',0,'Còn 10 m/s theo phương ngang.'],['Đá góc 30° sẽ có cùng tầm xa.',1,'60° + 30° = 90°.']]},
+{q:'Bi rời mép bàn cao 0,80 m, rơi cách chân bàn 1,0 m, g = 10 m/s^(2). Vận tốc lúc rời bàn là bao nhiêu m/s?',v:2.5,t:.02,u:'m/s',c:2.5,e:'t = 0,4 s; 1,0/0,4.'},
+{q:'Máy bay 70 m/s ở độ cao 500 m thả hàng, g = 10 m/s^(2). Phải thả trước đích bao nhiêu mét?',v:700,t:2,u:'m',c:700,e:'t = 10 s.'},
+{q:'Ném xiên 30 m/s, góc 30°, g = 10 m/s^(2). Tầm cao là bao nhiêu mét?',v:11.25,t:.05,u:'m',c:225/20,e:'15^(2)/20.'},
+{q:'Ném ngang từ độ cao 80 m, tầm xa 120 m, g = 10 m/s^(2). Vận tốc ném là bao nhiêu m/s?',v:30,t:.1,u:'m/s',c:30,e:'t = 4 s; 120/4.'},
+{l:'Trả lời ngắn, vận dụng cao',q:'Ném ngang từ độ cao H với v_(0) = 20 m/s. Lúc chạm đất, vận tốc hợp với phương ngang góc 45°. Lấy g = 10 m/s^(2). Độ cao H là bao nhiêu mét?',v:20,t:.1,u:'m',c:20,e:'tan45° = gt/v_(0) nên t = 2 s. H = ½·10·4 = 20 m.'}];
+/* gợi ý giáo viên cho các trang chung */
+Object.entries({'infographic':'5 phút. Bật chế độ che từ khoá, gọi lần lượt từng em mở một ô.','bai-mau':'10 phút. Cho học sinh làm nháp khoảng 2 phút trước khi mở bước đầu.','tro-choi':'10 đến 15 phút. Chia lớp 2 đến 4 đội. Phím 1 đến 4 để chọn đáp án. Số liệu đổi mỗi lần chơi nên chơi lại nhiều lần được.','luyen-tap':'Câu 1 đến 10 trắc nghiệm, câu 11 và 12 đúng sai, câu 13 đến 17 trả lời ngắn. Câu 17 dành cho học sinh khá giỏi. Kết quả mất khi tải lại trang.'}).forEach(([k,v])=>NOTE[k]??=v);
+/* ===== infographic: che từ khoá ===== */
+{$('#hd').onclick=()=>{const h=$('#ig').classList.toggle('hide');$$('#ig u').forEach(u=>{u.classList.remove('on');h?u.tabIndex=0:u.removeAttribute('tabindex');h?u.setAttribute('role','button'):u.removeAttribute('role');});$('#hd').textContent=h?'Hiện lại tất cả':'Che từ khoá để tự nhớ';$('#ht').hidden=!h;};
+const op=e=>{const u=e.target.closest('u');if(u&&$('#ig').classList.contains('hide')&&(e.type==='click'||e.key==='Enter'))u.classList.toggle('on');};$('#ig').addEventListener('click',op);$('#ig').addEventListener('keydown',op);}
+/* ===== bài mẫu ===== */
+{let i=0,k=0;$('#xt').innerHTML=X.map((q,j)=>`<button class="b o" data-j="${j}">${q[0]}</button>`).join('');
+const d=()=>{$$('#xt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#xq').innerHTML=nu(X[i][1]);$('#xs').innerHTML=X[i][2].slice(0,k).map(t=>`<li>${nu(t)}</li>`).join('');const e=k>=X[i][2].length;$('#xn').hidden=e&&i===X.length-1;$('#xn').textContent=e?'Sang bài mẫu tiếp theo':k?'Mở bước tiếp theo':'Mở bước đầu tiên';};
+$('#xt').onclick=e=>{const b=e.target.closest('button');if(b){i=+b.dataset.j;k=0;d();}};$('#xn').onclick=()=>{if(k<X[i][2].length)k++;else{i++;k=0;}d();$('#xn').scrollIntoView({block:'nearest'});};d();}
+/* ===== trò chơi ===== */
+let G=null;const GI=at('tro-choi');
+const rn=a=>a[Math.random()*a.length|0],shf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const mk4=(ok,w,fb)=>{const s=[ok];let i=1;for(const v of w)if(s.length<4&&!s.includes(v))s.push(v);while(s.length<4){const v=fb(i++);if(!s.includes(v))s.push(v);}return s;};
+/* câu tính toán: N(đề, đáp số, các đáp số sai, đơn vị, số chữ số thập phân, lời giải, trang nên xem lại) */
+const N=(q,v,w,u,d,e,g)=>{const f=t=>fx(t,d)+(u?' '+u:'');return{q,c:mk4(f(v),shf(w.filter(t=>isFinite(t)&&Math.abs(t)>=.5*10**-d)).map(f),i=>f(v*(1+i*.5)+(v?0:i))),e,g};};
+/* câu lí thuyết: kho [đề, đúng, sai, sai, sai, lời giải] */
+const pool=(L,g)=>()=>{const q=rn(L);return{q:q[0],c:q.slice(1,5),e:q[5],g:q[6]||g};};
+const MK=MKF();
+{const gx=$('#gx'),NM=['Đội Vàng','Đội Xanh','Đội Lục','Đội Hồng'],LV=['Dễ','Vừa','Khó'],BD=GAME.kind==='board',GOAL=12;let AC,cv=null,us=[0,0,0,0],ev={k:0,ok:false,t:9},tt=0,lk=[];
+const beep=(f,d=.13)=>{if(G?.mute)return;try{AC??=new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.13;g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch{}};
+const init=()=>G={on:0,np:1,tm:45,mute:G?.mute||false};
+const opt=(v,c,k,t)=>`<button class="b o" data-${k}="${v}" aria-pressed="${v===c}">${t}</button>`;
+window.VLgame=()=>G;
+const sco=i=>BD?G.own.filter(v=>v===i).length:G.T[i].s,free=()=>G.own.filter(v=>v===-1).length;
+const teams=()=>`<div class="tm">${G.T.map((t,i)=>`<div class="o${i} ${G.on===1&&i===G.k?'on':''}"><i></i>${t.n}<b>${sco(i)} ${GAME.unit}</b></div>`).join('')}</div>`;
+const board=()=>`<div class="uv">${G.own.map((v,i)=>`<button data-c="${i}" class="${v>=0?'o'+v:v===-2?'x':''} ${i===G.cell&&G.pick===null?'se':''}" ${v!==-1||G.q||G.on===2?'disabled':''} aria-label="Ô ${i+1}${v>=0?', của '+G.T[v].n:v===-2?', đã mất':''}">${v===-2?'✕':v>=0?GAME.mark:i+1}</button>`).join('')}</div>`;
+const scene=()=>`<div class="gs"><canvas id="gc" aria-hidden="true"></canvas></div>`;
+const again=()=>{const ms=[...new Set(G.miss)];return(ms.length?`<h3>Nên xem lại</h3><div class="r" style="margin:0 0 1em">${ms.map(g=>`<button class="b o" data-g="${g}">${S[at(g)].dataset.t}</button>`).join('')}</div>`:'')+`<div class="r"><button class="b" id="g0">Chơi lại</button><button class="b o" id="g1">Đổi cách chơi</button><button class="b o" data-g="luyen-tap">Sang phần luyện tập</button></div>`;};
+const draw=()=>{cv=null;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';
+ if(!G.on){gx.innerHTML=`<div class="two eq"><div><p style="font-size:1.15em">${GAME.intro}</p><ul>${BD?`<li>Chọn mức câu hỏi rồi chọn một ô. Trả lời đúng thì chiếm ô đó, và chiếm luôn các ô trống bên cạnh: câu dễ thêm 1 ô, câu vừa thêm 2, câu khó thêm 3.</li><li>Trả lời sai thì ô đó bị khoá, không ai chiếm được.</li><li>Hết ô trống thì hết trận. Ai có nhiều ô nhất sẽ thắng.</li>`:`<li>Trước mỗi câu, chọn mức: câu dễ tiến 1 bước, câu vừa 2 bước, câu khó 3 bước. Trả lời sai thì đứng yên.</li><li>Mỗi đội có 8 lượt. Đích ở bước thứ ${GOAL}.</li><li>Ai đi xa nhất sẽ thắng. Số liệu tự đổi mỗi lần chơi.</li>`}</ul></div><div><h3>Ai chơi?</h3><div class="r" style="margin:0 0 .8em">${[1,2,3,4].map(n=>opt(n,G.np,'np',n===1?'Một mình':n+' đội')).join('')}</div><h3>Thời gian mỗi câu</h3><div class="r" style="margin:0 0 1.2em">${[30,45,90,0].map(n=>opt(n,G.tm,'tm',n?n+' giây':'Không giới hạn')).join('')}</div><button class="b" id="g0" style="font-size:1.2em;padding-inline:1.6em">Bắt đầu</button></div></div>`;return;}
+ if(G.on===2){const s=G.T.map((t,i)=>sco(i)),mx=Math.max(...s),w=G.T.filter((t,i)=>s[i]===mx);const h=`<p class="big">${G.np===1?(BD?`${mx}/24 ${GAME.unit}`:mx>=GOAL?'Tới đích!':`${mx}/${GOAL} ${GAME.unit}`):w.length>1?'Đồng hạng nhất: '+w.map(t=>t.n).join(', '):w[0].n+' thắng!'}</p>`+(G.np>1?teams():'')+`<p>Đúng ${G.ok}/${G.n} câu.</p>`+again();
+  gx.innerHTML=BD?`<div class="two eq"><div>${board()}</div><div>${h}</div></div>`:scene()+h;cv=$('#gc');return;}
+ const q=G.q,d=G.pick!==null;
+ const lv=`<h3>${G.np>1?'Lượt của '+G.T[G.k].n+': chọn':'Chọn'} mức câu hỏi</h3>`;
+ const qh=!q?'':`<div class="tb" ${G.tm?'':'hidden'}><i id="gt" style="width:${G.tm?G.left/G.tm*100:0}%"></i></div><p class="qt"><small style="color:var(--acc)">${G.np>1?G.T[G.k].n+', câu':'Câu'} ${LV[q.l].toLowerCase()}</small><br>${nu(q.q)}</p><div class="op ${BD?'':'c2'}">${q.o.map((j,i)=>`<button data-i="${i}" ${d?'disabled':''} class="${d?(j===0?'g':G.pick===i?'w':''):''}">${i+1}. ${nu(q.c[j])}</button>`).join('')}</div>`+(d?`<div class="fb ${G.got?'g':'w'}" role="status"><b>${G.got?`Đúng, ${BD?'chiếm':'tiến'} ${G.got} ${GAME.unit}.`:G.pick<0?'Hết giờ.':'Chưa đúng.'}</b> ${nu(q.e)}</div><div class="r"><button class="b" id="gn">${over()?'Xem kết quả':'Lượt tiếp theo'}</button></div>`:'');
+ if(BD)gx.innerHTML=teams()+`<div class="two eq top"><div>${board()}</div><div id="gp">${q?qh:lv+`<div class="r" style="margin:0 0 .8em">${LV.map((t,i)=>opt(i,G.lv,'lv',`${t}: thêm ${i+1} ô`)).join('')}</div><p style="font-size:1.15em">Sau đó chạm vào một ô trống. Nên chọn chỗ còn nhiều ô trống xung quanh.</p><p>Còn ${free()} ô.</p>`}</div></div>`;
+ else{gx.innerHTML=teams()+scene()+(q?qh:lv+`<div class="r" style="margin:0">${LV.map((t,i)=>`<button class="b" data-lv="${i}">${t}: ${i+1} bước</button>`).join('')}</div><p style="margin-top:.6em">Lượt ${Math.floor(G.n/G.np)+1}/8</p>`);cv=$('#gc');}};
+const over=()=>BD?!free():G.n%G.np===0&&(G.n>=8*G.np||G.T.some(t=>t.s>=GOAL));
+const start=()=>{us=[0,0,0,0];ev.t=9;G={...G,on:1,k:0,n:0,ok:0,lv:0,T:Array.from({length:G.np},(_,i)=>({n:G.np===1?'Em':NM[i],s:0})),own:Array(24).fill(-1),cell:-1,q:null,pick:null,bag:[[],[],[]],miss:[]};draw();};
+const ask=(l,c)=>{if(!G.bag[l].length)G.bag[l]=shf(MK[l].map((_,i)=>i));G.q={...MK[l][G.bag[l].pop()](),l,o:shf([0,1,2,3])};G.cell=c;G.pick=null;G.left=G.tm;beep(420,.08);draw();if(innerWidth<821)$('#gp')?.scrollIntoView({block:'start'});};
+const ans2=i=>{if(!G.q||G.pick!==null)return;const ok=i>=0&&G.q.o[i]===0,c=G.cell;G.pick=i;G.n++;G.got=0;ev={k:G.k,ok,t:0};if(ok){G.ok++;if(BD){G.own[c]=G.k;const nb=shf(G.own.map((v,j)=>j).filter(j=>G.own[j]===-1&&Math.abs(j%6-c%6)<2&&Math.abs((j/6|0)-(c/6|0))<2)).slice(0,G.q.l+1);nb.forEach(j=>G.own[j]=G.k);G.got=1+nb.length;}else{const t=G.T[G.k];G.got=Math.min(G.q.l+1,GOAL-t.s)||G.q.l+1;t.s=Math.min(GOAL,t.s+G.q.l+1);}beep(660);setTimeout(()=>beep(990,.25),90);}else{if(BD)G.own[c]=-2;G.miss.push(G.q.g);beep(160,.35);}draw();const n=$('#gn');n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});};
+gx.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;if(D.np){G.np=+D.np;draw();}else if(D.tm){G.tm=+D.tm;draw();}else if(D.lv){if(BD){G.lv=+D.lv;draw();}else ask(+D.lv,0);}else if(D.g)go(at(D.g));else if(D.c)ask(G.lv,+D.c);else if(D.i)ans2(+D.i);else if(b.id==='g0')start();else if(b.id==='g1'){init();draw();}else if(b.id==='gn'){const o=over();G.q=null;G.pick=null;G.cell=-1;if(o)G.on=2;else G.k=(G.k+1)%G.np;draw();gx.closest('.s').scrollTop=0;}};
+$('#gs').onclick=()=>{G.mute=!G.mute;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';};
+addEventListener('keydown',e=>{if(cur===GI&&G.on===1&&/^[1-4]$/.test(e.key)&&!/INPUT|SELECT/.test(e.target.tagName))ans2(e.key-1);});
+TICK[GI]=dt=>{if(G.on===1&&G.q&&G.tm&&G.pick===null){G.left=Math.max(0,G.left-dt);$('#gt').style.width=G.left/G.tm*100+'%';if(!G.left)return ans2(-1);}
+ if(!cv)return;tt+=dt;ev.t+=dt;const k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight,x=cv.getContext('2d');if(cv.width!==Math.round(W*k)||cv.height!==Math.round(H*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k);}x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.s=1;
+ G.T.forEach((t,i)=>us[i]+=(t.s/GOAL-us[i])*Math.min(1,dt*(calm?60:2.6)));
+ x.save();GAME.draw(x,W,H,G.T.map((t,i)=>({u:us[i],mv:Math.abs(t.s/GOAL-us[i])>.004,c:TC[i],n:t.n,on:G.on===1&&i===G.k})),tt,ev);x.restore();};
+window.VLset=g=>{if(g){G=g;us=[0,0,0,0];(G.T||[]).forEach((t,i)=>us[i]=t.s/GOAL);}else init();draw();};VLset();}
+/* ===== luyện tập: phương án đầu tiên trong dữ liệu là đáp án, khi hiện ra được đổi chỗ ===== */
+const PO=[2,0,3,1,1,3,0,2,3,1];Q.forEach((q,i)=>{if(q.o){const[r,...w]=q.o;q.a=PO[i%10];w.splice(q.a,0,r);q.o=w;}});
+const LT=i=>Q[i].l||(Q[i].d?'Đúng sai':Q[i].o?(i<3?'Nhận biết':i<7?'Thông hiểu':'Vận dụng'):'Trả lời ngắn');
+let ans=Q.map(q=>q.d?[null,null,null,null]:null),qi=0;
+const okN=i=>{const q=Q[i],a=ans[i];if(q.o)return a===q.a?1:0;if(q.d)return a.filter((v,j)=>v!==null&&v===q.d[j][1]).length;return a!==null&&Math.abs(a-q.v)<=q.t+1e-9?1:0;},mx=q=>q.d?4:1,done=i=>Q[i].d?ans[i].every(v=>v!==null):ans[i]!==null;
+const nav=()=>{$('#qn').innerHTML=Q.map((q,i)=>{const c=!done(i)?'':okN(i)===mx(q)?'g':okN(i)?'h':'w';return `<button class="${c}" aria-current="${i===qi}" data-i="${i}" aria-label="Câu ${i+1}${c==='g'?', đúng':c==='w'?', sai':c==='h'?', đúng một phần':''}">${i+1}</button>`;}).join('');$('#sc').textContent=`Đúng ${Q.reduce((t,q,i)=>t+okN(i),0)}/${Q.reduce((t,q)=>t+mx(q),0)} ý`;$('#qp').disabled=!qi;$('#qx').disabled=qi===Q.length-1;};
+const show=()=>{const q=Q[qi],a=ans[qi];let h=`<p class="qt"><b style="color:var(--p)">Câu ${qi+1}.</b> ${nu(q.q)} <small style="color:var(--main2)">(${LT(qi)})</small></p>`;
+ if(q.o)h+=`<div class="op c2">${q.o.map((t,j)=>`<button data-j="${j}" ${a!==null?'disabled':''} class="${a===null?'':j===q.a?'g':j===a?'w':''}">${'ABCD'[j]}. ${nu(t)}</button>`).join('')}</div>`+(a!==null?`<div class="fb" role="status">${a===q.a?'<b>Đúng.</b> ':'<b>Chưa đúng.</b> '}${nu(q.e)}</div>`:'');
+ else if(q.d)h+=q.d.map((t,j)=>`<div class="ds"><span>${'abcd'[j]}) ${nu(t[0])}</span><div class="op">${[1,0].map(v=>`<button data-r="${j}" data-v="${v}" ${a[j]!==null?'disabled':''} class="${a[j]===null?'':v===t[1]?'g':v===a[j]?'w':''}">${v?'Đúng':'Sai'}</button>`).join('')}</div>${a[j]!==null?`<small>${nu(t[2])}</small>`:''}</div>`).join('');
+ else h+=`<form class="r" id="sf"><label for="iv">Đáp số</label><input class="in" id="iv" inputmode="decimal" autocomplete="off" ${a!==null?`disabled value="${String(a).replace('.',',')}"`:''}><span>${nu(q.u)}</span><button class="b" ${a!==null?'disabled':''}>Kiểm tra</button></form>`+(a!==null?`<div class="fb ${okN(qi)?'g':'w'}" role="status"><b>${okN(qi)?'Đúng.':'Chưa đúng, đáp số '+String(q.v).replace('.',',')+'.'}</b> ${nu(q.e)}</div>`:'');
+ $('#qb').innerHTML=h;const f=$('#sf');if(f)f.onsubmit=e=>{e.preventDefault();const v=parseFloat($('#iv').value.replace(/\s/g,'').replace('−','-').replace(',','.'));if(!isNaN(v)){ans[qi]=v;show();}};nav();};
+$('#qb').onclick=e=>{const b=e.target.closest('.op button');if(!b||b.disabled)return;if(b.dataset.r)ans[qi][b.dataset.r]=+b.dataset.v;else ans[qi]=+b.dataset.j;show();};
+$('#qn').onclick=e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.i;show();}};$('#qp').onclick=()=>{qi--;show();};$('#qx').onclick=()=>{qi++;show();};$('#rs').onclick=()=>{ans=Q.map(q=>q.d?[null,null,null,null]:null);qi=0;show();};show();
+window.VLtest=()=>({Q,MK,NOTE,ids:S.map(s=>s.id)});
+/* ===== chạy ===== */
+let last=performance.now();const loop=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;TICK[cur]?.(dt);requestAnimationFrame(loop);};
+const hot=window.claude?.hot,ui0=()=>{if(location.hash)byHash();ui();requestAnimationFrame(loop);},boot=d=>{if(d?.ans?.length===Q.length){ans=d.ans;qi=d.qi|0;show();}if(d?.G)VLset(d.G);ui0();};
+hot?.snapshot?.(()=>({ans,qi,G}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}</script></body></html>
