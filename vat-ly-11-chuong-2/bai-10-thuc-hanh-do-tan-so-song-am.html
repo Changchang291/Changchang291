@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài giảng Bài 10 Thực hành: Đo tần số sóng âm</title>
+<meta name="claude:search" content="Bài giảng điện tử Bài 10 Thực hành: Đo tần số của sóng âm, Vật lí 11, dạng trình chiếu lật từng trang. Có dao động kí ảo chỉnh được thang thời gian, đọc chu kì, phòng thí nghiệm ảo với âm thoa và micro, tính sai số và mẫu báo cáo. Có infographic che từ khoá, bài mẫu giải từng bước, trò chơi Đua âm thoa cho 1 đến 4 đội và 17 câu tự chấm. Nền xanh cổ vịt đậm, điểm nhấn cam đồng.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--sea:#07424d;--sea2:#0d6472;--mist:#e1f2f2;--cop:#ffb44a;--ink:#06242b;--p:#d42a36;--n:#2766ba;--line:#b5d6d8;--ok:#0d7350;--no:#b8261b}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--sea);color:var(--ink);font:500 clamp(16px,min(1.45vw,2.55vh),30px)/1.45 'Be Vietnam Pro',Arial,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+main{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:#fff;display:flex}
+.s>div{margin:auto;width:100%;max-width:min(1700px,170vh);padding:clamp(18px,3.2vh,44px) max(16px,3.4vw)}
+.s.d{background:var(--sea);color:#fff}.s.k{background:var(--mist)}.s.y{background:var(--cop)}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,84px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,min(2.9vw,5.2vh),58px);line-height:1.12;font-weight:700;margin-bottom:.45em;color:var(--sea)}.d h2{color:#fff}
+h3{font-size:1.2em;line-height:1.25;color:var(--sea);margin-bottom:.3em}.d h3{color:var(--cop)}
+p{margin:0 0 .6em;text-wrap:pretty}ul{margin:0;padding-left:1.15em}li{margin-bottom:.35em}
+sup,sub{font-size:.68em;line-height:0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}.two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,32px)}
+.st{background:#042a32;border-radius:14px;overflow:hidden}.st canvas{display:block;width:100%;touch-action:pan-x pan-y}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}.d :focus-visible,footer :focus-visible{outline-color:#fff}
+.b{min-height:46px;padding:.4em 1em;border:0;border-radius:10px;background:var(--sea);color:#fff;font-weight:700}.b:hover{background:var(--sea2)}
+.d .b,.b.y{background:var(--cop);color:var(--ink)}.d .b:hover,.b.y:hover{background:#ffca7f}
+.b.o{background:#fff;color:var(--sea);box-shadow:inset 0 0 0 2px var(--sea)}.d .b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #7fb9c0}
+.b[aria-pressed=true]{background:var(--p);color:#fff;box-shadow:none}.d .b[aria-pressed=true]{background:#fff;color:var(--sea);box-shadow:none}
+.b:disabled{opacity:.45;cursor:default}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:.7em}
+input[type=range]{accent-color:var(--p);height:44px;flex:1 1 180px;width:100%}.d input[type=range]{accent-color:var(--cop)}
+.n{white-space:nowrap}.az{display:inline-block;vertical-align:middle;font-size:.62em;line-height:1.08;text-align:right;margin-right:1px}.az i{display:block;font-style:normal}
+.P{color:var(--p)}.N{color:var(--n)}.nw{white-space:nowrap}
+.big{font:800 2.1em/1.15 Lexend,Arial,sans-serif;color:var(--sea);display:block}.d .big{color:var(--cop)}
+.f{font:700 1.5em/1.35 Lexend,Arial,sans-serif;color:var(--sea);background:var(--mist);border-radius:12px;padding:.4em .7em;margin:0 0 .5em}
+.k .f{background:#fff}
+table{border-collapse:collapse;width:100%}td,th{border-top:2px solid var(--line);padding:.4em .6em .4em 0;text-align:left}tr:first-child>*{border-top:0}
+small{font-size:max(14px,.78em)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.7em}.num b{display:block;font:800 1.7em/1.1 Lexend,Arial,sans-serif}.num span{font-size:max(14px,.85em)}
+/* bìa */
+.cov{position:relative}.cov>canvas{position:absolute;inset:0;width:100%;height:100%}.cov>div{position:relative;margin:auto auto 0;pointer-events:none}.cov .b{pointer-events:auto}
+.cov p{max-width:34em;font-size:1.12em}
+/* mở từng phần */
+.rv{border:0;border-radius:14px;background:var(--mist);padding:1em 1.1em;text-align:left;display:flex;flex-direction:column;gap:.5em;font-weight:500}
+.k .rv{background:#fff}.rv strong{font:700 1.2em/1.25 Lexend,Arial,sans-serif;color:var(--sea)}
+.rv .a{visibility:hidden}.rv.on .a{visibility:visible}.rv .t{font-weight:700;color:var(--p)}.rv.on .t{display:none}.rv svg{width:100%;display:block}
+.op{display:grid;gap:10px;margin-top:.6em}.op button{min-height:50px;text-align:left;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:.55em .9em;font-weight:600}
+.op button:hover:not(:disabled){border-color:var(--sea)}.op button:disabled{cursor:default}.op .g{background:var(--ok);border-color:var(--ok);color:#fff}.op .w{background:var(--no);border-color:var(--no);color:#fff}
+.fb{margin-top:.7em;padding:.6em .9em;border-radius:12px;background:var(--mist)}.fb:empty{display:none}.fb.g{background:var(--ok);color:#fff}.fb.w{background:var(--no);color:#fff}.k .fb:not(.g,.w){background:#fff}
+/* thanh khối lượng */
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:.2em .8em;align-items:center;margin-bottom:.8em}.bar>i{display:block;height:2em;border-radius:6px;min-width:2px}.bar span{grid-column:2;font-size:.9em}
+.cnt label{white-space:nowrap}.cnt{display:grid;grid-template-columns:5.8em 48px minmax(0,1fr) 48px 2.4em;gap:8px;align-items:center;font-weight:700}.cnt button{height:48px;border:0;border-radius:10px;font-size:1.4em;background:var(--cop);color:var(--ink);font-weight:700}.cnt output{font:800 1.5em Lexend,Arial,sans-serif;text-align:right}
+.sym{font:800 clamp(64px,7vw,130px)/1 Lexend,Arial,sans-serif}.sym .az{font-size:.44em;line-height:1.15}
+.iso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.iso div{background:#fff;border-radius:14px;padding:.8em;text-align:center}.iso svg{height:clamp(110px,22vh,260px);max-width:100%}
+/* infographic */
+.ig{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink)}
+.ig header{background:var(--sea);color:#fff;padding:1em 1.4em .4em}.ig header h2{color:#fff;margin:0 0 .2em}.ig header p{margin:0}.ig svg text{font:700 19px 'Be Vietnam Pro',Arial,sans-serif}
+.ig .ob{background:var(--sea2);color:#fff;padding:.8em 1.4em}.ig .ob b.h{color:var(--cop);display:block}
+.ig .bd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1em 2em;padding:1.1em 1.4em}
+.ig .wr{background:var(--cop);padding:.9em 1.4em}.ig .wr ul{columns:2;column-gap:2.4em}.ig .wr li{break-inside:avoid}.ig p{margin-bottom:.35em}
+.ig .f{font-size:1.25em}.ig .sym{font-size:4.6em}
+u{text-decoration:none}.hide u{background:#06242b;color:transparent!important;border-radius:5px;cursor:pointer}.hide u *{color:transparent!important}.hide u.on,.hide u.on *{background:none;color:inherit!important}
+/* bài mẫu, luyện tập */
+ol.sp{list-style:none;margin:0;padding:0}ol.sp li{background:#fff;border-radius:12px;padding:.6em 1em;margin-bottom:.5em}ol.sp b{color:var(--p)}
+.qn{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8em}.qn button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700}.qn button[aria-current=true]{border-color:var(--sea);box-shadow:0 0 0 2px var(--sea)}.qn .g{background:var(--ok);color:#fff}.qn .w{background:var(--no);color:#fff}.qn .h{background:var(--cop)}
+.qt{font-size:1.2em;font-weight:600;line-height:1.4}.op.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5em 1em;align-items:center;border-top:2px solid var(--line);padding:.5em 0}.ds .op{grid-template-columns:repeat(2,84px);margin:0}.ds .op button{text-align:center;padding:0}.ds small{grid-column:1/-1;font-size:.9em}
+.in{width:150px;min-height:48px;border:2px solid var(--sea);border-radius:10px;background:#fff;padding:4px 12px;font-weight:700;font-size:1.15em}
+/* trò chơi */
+.tm{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:.6em}.tm div{flex:1 1 110px;background:var(--sea2);border-radius:12px;padding:.35em .8em;border:3px solid transparent}.tm .on{border-color:var(--cop)}.tm b{display:block;font:800 1.5em/1.1 Lexend,Arial,sans-serif}
+.tb{height:10px;border-radius:9px;background:var(--sea2);overflow:hidden;margin-bottom:.6em}.tb i{display:block;height:100%;background:var(--cop)}
+.ar{position:relative;background:#042a32;border-radius:14px;overflow:hidden;min-height:clamp(250px,42vh,520px);display:grid;padding:14px}.ar canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tg{width:58%;margin-left:auto;display:grid;gap:10px;grid-auto-rows:1fr}.tg button{border:3px solid #7fb9c0;border-radius:999px;background:var(--sea);color:#fff;font-weight:700;padding:.3em 1.2em;min-height:50px;text-align:left}.tg button:hover:not(:disabled){background:var(--sea2);border-color:var(--cop)}.tg button:disabled{cursor:default}.tg .g{background:var(--ok);border-color:#8dffc0}.tg .w{background:var(--no);border-color:#ff9c9c}
+.d .fb:not(.g,.w){background:var(--sea2)}@media(max-width:820px){.tg{width:70%}.tg button{border-radius:16px;padding:.3em .8em}}
+/* thanh điều khiển */
+#nt{background:var(--cop);padding:10px max(16px,3.4vw);max-height:34vh;overflow:auto}#nt p{margin:0}
+footer{background:#042a32;color:#fff;display:flex;gap:8px;padding:7px 12px;align-items:center;font-size:16px;border-top:4px solid var(--sea2)}
+footer button,footer select{min-height:44px;border:0;border-radius:10px;background:var(--sea2);color:#fff;font-weight:600;padding:0 14px}footer select{flex:1 1 60px;max-width:460px}#nx{background:var(--cop);color:var(--ink)}#pg{margin-right:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:inherit;font-weight:700}
+@media(max-width:820px){.s>div{margin-block:0}.cov>div{margin-top:auto}.two,.two.eq,.three,.ig .bd,.op.c2{grid-template-columns:minmax(0,1fr)}.ig .wr ul{columns:1}#fs{display:none}.iso{gap:8px}.iso div{padding:.5em .2em;font-size:14px}.iso svg{height:90px}.num b{font-size:1.4em}.rv .a{visibility:visible}.rv .t{display:none}.cnt{grid-template-columns:5.5em 44px minmax(0,1fr) 44px 2em}}
+@media(max-width:480px){#nb{font-size:0;padding:0 12px}#nb::after{content:"Gợi ý";font-size:15px}#pg{display:none}footer button{padding:0 11px}}
+.bx{background:var(--mist);border-radius:14px;padding:.8em 1.1em;margin-bottom:.8em}.bx p{margin-bottom:.3em}
+.pt{font-weight:700;font-size:1.2em}.pt .n{margin-inline:.1em}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3em .9em;align-items:center;border-top:2px solid var(--line);padding:.4em 0}.cl:first-child{border-top:0}.cl .r{margin:0;gap:6px;flex-wrap:nowrap}.cl button{min-height:44px;padding:0 .7em;border:2px solid var(--line);border-radius:10px;background:#fff;font-weight:600;font-size:max(14px,.86em)}.cl .g{background:var(--ok);border-color:var(--ok);color:#fff}.cl .w{background:var(--no);border-color:var(--no);color:#fff}
+.lv{display:grid;white-space:nowrap;grid-template-columns:4.3em minmax(0,1fr) 3.4em;gap:.3em .7em;align-items:center;margin-bottom:.5em;font-weight:700}.lv i{display:block;height:1.7em;border-radius:6px;transition:width .3s}.lv output{text-align:right}
+.uv{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,.8vw,14px);background:#042a32;border-radius:14px;padding:clamp(8px,1vw,18px);max-width:88vh;margin-inline:auto}.uv canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.uv button{aspect-ratio:1;border:0;border-radius:50%;padding:0;font-weight:700;background:radial-gradient(circle at 34% 30%,#7fb9c0,#2b7f8c 60%);color:#fff}.uv button:hover:not(:disabled){box-shadow:0 0 0 4px var(--cop)}.uv button:disabled{cursor:default}.uv .se{box-shadow:0 0 0 4px var(--cop)}.uv .x{background:#123b43;color:#5d8a91}
+.o0{background:#ffb44a!important;color:#06242b!important}.o1{background:#6fb0ff!important;color:#06242b!important}.o2{background:#ff9ccb!important;color:#06242b!important}.o3{background:#8dffc0!important;color:#06242b!important}.tm .on{box-shadow:inset 0 0 0 2px var(--cop)}.tm span{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.4em}
+@keyframes pop{from{transform:scale(.4)}}.uv .nw2{animation:pop .5s}@media(prefers-reduced-motion:reduce){.uv .nw2{animation:none}}
+#gx .op{gap:8px}#gx .op button:not(.g,.w){color:var(--ink)}
+.tm b{white-space:nowrap}@media(max-width:820px){.tm b{font-size:1em}.cl{grid-template-columns:minmax(0,1fr)}}
+
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;font-size:.9em;margin:0 .15em}.fr i{font-style:normal;padding:0 .25em}.fr i+i{border-top:2px solid}
+.ve{position:relative;display:inline-block}.ve::before{content:"→";position:absolute;left:50%;top:-.5em;transform:translateX(-50%);font-size:.72em;line-height:1;font-weight:400}
+.op button .fr,.qt .fr,.fb .fr{font-size:.86em}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,.8vw,14px)}.cd button{min-height:clamp(64px,13vh,130px);border:0;border-radius:12px;padding:.3em .4em;font-weight:700;font-size:max(13px,.82em);line-height:1.25;background:#2b7f8c;color:#fff;overflow-wrap:break-word}.cd button:hover:not(:disabled){box-shadow:0 0 0 4px var(--cop)}.cd .up{background:#fff;color:var(--ink)}.cd .bk{font:800 1.6em Lexend,Arial,sans-serif}.cd button:disabled{cursor:default}
+.ln{position:relative;height:clamp(44px,8.4vh,84px);background:#042a32;border-radius:12px;margin-bottom:10px;display:grid;grid-template-columns:repeat(21,minmax(0,1fr));overflow:hidden}.ln i{border-right:1px solid #ffffff1f}.ln i.bn{background:#ffb44a40}.ln i:last-of-type{background:repeating-conic-gradient(#fff 0 25%,#06242b 0 50%) 0 0/14px 14px}.ln b{position:absolute;top:50%;width:clamp(28px,5.4vh,54px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);transition:left .7s;font:800 1.1em Lexend,Arial,sans-serif}
+.tk{display:flex;gap:14px;height:clamp(190px,38vh,420px)}.tk div{flex:1;position:relative;background:#042a32;border-radius:12px;overflow:hidden;display:flex;align-items:flex-end}.tk i{display:block;width:100%;transition:height .6s}.tk s{position:absolute;inset:auto 0;text-decoration:none;width:100%;opacity:.45;transition:height .6s,bottom .6s;background:repeating-linear-gradient(45deg,#fff 0 6px,transparent 6px 12px)}.tk b{position:absolute;top:8px;left:0;right:0;text-align:center;text-shadow:0 1px 3px #000}
+.sl{font-weight:600;display:block;margin-top:.5em}.sl b{color:var(--p)}.d .sl b{color:var(--cop)}
+.tw{overflow-x:auto}.tw td,.tw th{padding:.3em .5em;text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:820px){.cd button{min-height:60px;font-size:12.5px;padding:2px}}
+@media(prefers-reduced-motion:reduce){.ln b,.tk i,.tk s{transition:none}}
+
+.rv{color:var(--ink);cursor:pointer}.rv .z{display:none;line-height:1.65}.rv.on .z{display:block}.rv .z strong{font-size:1.08em}
+div.rv .t{display:block!important}div.rv.on .t{display:none!important}
+</style></head><body>
+<main id="m" tabindex="-1">
+
+<section class="s d cov" id="mo-dau" data-t="Mở đầu" data-n="Gợi ý 1 đến 2 tiết: học lí thuyết và tập trên phòng thí nghiệm ảo trước, sau đó làm thí nghiệm thật. Chuyển trang bằng phím mũi tên hoặc bút trình chiếu."><canvas id="c0" aria-hidden="true"></canvas><div>
+<p><b>Team Vật lí cô Chang Chang</b><br>Vật lí 11, Chương II Sóng</p>
+<h1 style="font-size:clamp(32px,4.1vw,74px)">Bài 10. Thực hành: Đo tần số của sóng âm</h1>
+<p style="margin-top:.7em">Âm thanh không nhìn thấy được. Vậy mà dao động kí vẽ được nó lên màn hình, và ta đếm được nó rung bao nhiêu lần mỗi giây.</p>
+<div class="r"><button class="b" data-go="khoi-dong">Vào bài học</button><button class="b o" data-go="infographic">Infographic tóm tắt</button><button class="b o" data-go="tro-choi">Trò chơi</button><button class="b o" data-go="luyen-tap">Luyện tập</button></div></div></section>
+
+<section class="s d" id="khoi-dong" data-t="Khởi động: nhìn thấy âm thanh" data-n="6 phút. Nếu có điện thoại cài ứng dụng dao động kí, cho học sinh huýt sáo và xem hình ngay."><div>
+<h2>Âm nào có tần số lớn hơn?</h2>
+<div class="two">
+<div class="st"><canvas id="c1" aria-label="Hai tín hiệu âm trên màn hình cùng thang thời gian"></canvas></div>
+<div><p>Hai âm được hiện trên cùng một thang thời gian. Âm có tần số lớn hơn là</p>
+<div class="op" id="pre"><button data-v="0">âm A, vì đường cao hơn</button><button data-v="1">âm B, vì lặp lại nhiều lần hơn</button><button data-v="0">hai âm bằng nhau</button></div><div class="fb" role="status"></div>
+<p style="margin-top:.8em">Tần số lớn thì âm <b>cao</b>. Biên độ lớn thì âm <b>to</b>.</p></div></div>
+</div></section>
+
+<section class="s" id="nguyen-li" data-t="Nguyên lí phép đo" data-n="7 phút. Vẽ chuỗi biến đổi lên bảng. Hỏi: nếu không có micro thì dao động kí có nhận được âm không?"><div>
+<h2>Biến âm thanh thành tín hiệu điện rồi đo chu kì</h2>
+<div class="three"><div class="bx"><h3>1. Âm thoa</h3><p>Gõ vào âm thoa, hai nhánh rung và phát ra âm có tần số <b>xác định</b>, ghi trên thân.</p></div><div class="bx"><h3>2. Micro</h3><p>Chuyển dao động <b>âm</b> thành dao động <b>điện</b> có cùng tần số.</p></div><div class="bx"><h3>3. Dao động kí</h3><p>Vẽ tín hiệu điện theo <b>thời gian</b>. Từ đó đọc được chu kì T.</p></div></div><div class="f" style="margin-top:1em">f = [[1//T]]</div><p><b>Dụng cụ:</b> âm thoa, búa cao su, micro, bộ khuếch đại, dao động kí điện tử (hoặc máy tính, điện thoại có phần mềm dao động kí), dây nối, giá đỡ.</p>
+</div></section>
+
+<section class="s d" id="man-hinh" data-t="Cách đọc màn hình dao động kí" data-n="11 phút. Cho học sinh chỉnh thang để thấy 2 đến 4 chu kì trên màn hình. Nhấn mạnh: chỉnh thang không làm đổi tần số âm."><div>
+<h2>Đếm số ô của một chu kì rồi nhân với thang đo</h2>
+<div class="two">
+<div class="st"><canvas id="c3" aria-label="Màn hình dao động kí với lưới ô và tín hiệu hình sin"></canvas></div>
+<div><div id="s3"></div>
+<label class="sl" for="d3">Dời ngang <b id="d3-o"></b></label><input type="range" id="d3" min="0" max="2" value="0" step="0.1">
+<div class="f">T = (số ô) · (thời gian mỗi ô)</div><p id="t3" style="min-height:5.8em;margin-top:.5em"></p></div></div>
+</div></section>
+
+<section class="s k" id="cac-buoc" data-t="Các bước tiến hành" data-n="6 phút. Học sinh tự sắp xếp rồi đối chiếu. Phân công: người gõ, người đọc, người ghi."><div>
+<h2>Tiến hành thế nào để đo chính xác?</h2>
+<div class="two eq top"><div><ol><li>Nối micro với bộ khuếch đại, nối tới dao động kí.</li><li>Bật máy, chỉnh để có vạch sáng ở giữa màn hình.</li><li>Đặt micro <b>gần</b> âm thoa, gõ nhẹ bằng búa cao su.</li><li>Chỉnh thang đo để thấy <b>2 đến 4 chu kì</b>, chốt hình.</li><li>Đếm số ô của nhiều chu kì, tính T.</li><li>Lặp lại <b>ít nhất 3 lần</b>, tính trung bình và sai số.</li></ol></div><div><h3>Nên hay không nên?</h3><div id="so4"></div></div></div>
+</div></section>
+
+<section class="s d" id="thi-nghiem" data-t="Phòng thí nghiệm ảo" data-n="13 phút. Giao mỗi nhóm một âm thoa. Cho hai nhóm đo cùng một âm thoa để so kết quả."><div>
+<h2>Gõ âm thoa, chốt hình, đọc chu kì</h2>
+<div class="two">
+<div class="st"><canvas id="c5" aria-label="Âm thoa, micro và dao động kí ảo"></canvas></div>
+<div><div id="s5"></div><div class="r"><button class="b" id="g5">Gõ âm thoa</button><button class="b o" id="h5">Chốt hình</button></div>
+<label class="sl" for="n5">Số ô của 2 chu kì = <b id="n5-o"></b></label><input type="range" id="n5" min="1" max="10" value="5" step="0.1">
+<div class="r"><button class="b" id="l5">Ghi kết quả</button><button class="b o" id="x5">Xoá</button></div><p id="t5" style="min-height:3em;margin:.4em 0"></p><div class="tw"><table id="tb5" style="font-size:.84em"></table></div></div></div>
+</div></section>
+
+<section class="s k" id="sai-so" data-t="Tính sai số" data-n="9 phút. Cho học sinh tính với số liệu của nhóm. Nhắc lại cách làm tròn sai số."><div>
+<h2>Xử lí số liệu và viết kết quả</h2>
+<div class="two eq top"><div><div class="tw"><table><tr><th>Lần đo</th><th>1</th><th>2</th><th>3</th></tr><tr><th>T (ms)</th><td>2,25</td><td>2,30</td><td>2,26</td></tr><tr><th>f (Hz)</th><td>444</td><td>435</td><td>442</td></tr></table></div><div class="rv" style="margin-top:.8em" role="button" tabindex="0"><span class="t">Chạm để xem lời giải</span><div class="a z"><span>Trung bình: (444 + 435 + 442) : 3 ≈ 440 Hz</span><br><span>Độ lệch từng lần: 4; 5; 2 Hz</span><br><span>Sai số trung bình: (4 + 5 + 2) : 3 ≈ 4 Hz</span><br><strong>f = 440 ± 4 Hz</strong><br><span>Sai số tỉ đối: 4 : 440 ≈ 0,9%</span></div></div></div><div><div class="bx" style="background:#fff"><h3>Nguyên nhân sai số</h3><ul><li>Đọc số ô không chính xác, đường vẽ dày.</li><li>Tạp âm trong phòng lẫn vào tín hiệu.</li><li>Chọn thang đo làm mỗi chu kì quá ngắn trên màn hình.</li></ul></div><div class="bx" style="background:#fff"><h3>Cách giảm sai số</h3><p>Đo độ dài của <b>nhiều chu kì</b> rồi chia, lặp lại nhiều lần, giữ phòng yên tĩnh.</p></div></div></div>
+</div></section>
+
+<section class="s" id="bao-cao" data-t="Báo cáo và cách đo khác" data-n="6 phút. Nếu lớp không có dao động kí, dùng điện thoại hoặc máy tính với phần mềm phân tích âm."><div>
+<h2>Báo cáo thực hành</h2>
+<div class="two eq top"><div><h3>Mẫu báo cáo</h3><ol><li>Mục đích thí nghiệm</li><li>Cơ sở lí thuyết: f = 1 : T</li><li>Dụng cụ và sơ đồ bố trí</li><li>Bảng số liệu ít nhất 3 lần đo</li><li>Tính f trung bình, sai số, viết kết quả</li><li>So sánh với số ghi trên âm thoa, nhận xét</li></ol></div><div><div class="bx"><h3>Cách khác</h3><p>Dùng điện thoại: ứng dụng dao động kí hoặc phân tích phổ cho biết ngay tần số của âm.</p></div><div class="bx"><h3>Mở rộng</h3><ul><li>Hai bạn cùng hát nốt La, hình trên màn hình giống nhau chu kì nhưng khác <b>dạng</b>: đó là âm sắc.</li><li>Đổ thêm nước vào chai rồi thổi, âm cao lên.</li></ul></div></div></div>
+</div></section>
+
+<section class="s k" id="infographic" data-t="Infographic tóm tắt" data-n="5 phút. Bật chế độ che từ khoá, gọi lần lượt từng em mở một ô."><div>
+<div class="r" style="margin:0 0 .7em"><button class="b" id="hd">Che từ khoá để tự nhớ</button><span id="ht" hidden>Chạm vào từng ô đen để mở.</span></div>
+<div class="ig" id="ig"><header><h2>Đo tần số của sóng âm</h2><p>Micro biến <u>dao động âm</u> thành <u>tín hiệu điện</u>, dao động kí vẽ tín hiệu theo <u>thời gian</u>.</p><svg id="traj" viewBox="0 0 1120 250" style="width:100%;display:block" role="img" aria-label="Âm thoa, micro, dao động kí"></svg></header>
+<div class="ob three"><div><b class="h">Đọc chu kì</b>T = <u>số ô</u> × <u>thời gian mỗi ô</u></div><div><b class="h">Tính tần số</b>f = <u>1 : T</u></div><div><b class="h">Viết kết quả</b>f = <u>f trung bình ± sai số</u></div></div>
+<div class="bd"><div><h3>Chỉnh thang đo</h3><p>Thấy <u>2 đến 4</u> chu kì</p></div><div><h3>Số lần đo</h3><p>Ít nhất <u>3 lần</u></p></div><div><h3>Gõ âm thoa</h3><p>Bằng <u>búa cao su</u>, gõ nhẹ</p></div>
+<div><h3>Đơn vị</h3><p>1 ms = <u>10^(−3) s</u></p></div><div><h3>Giảm sai số</h3><p>Đo <u>nhiều chu kì</u> rồi chia</p></div><div><h3>Sai số tỉ đối</h3><p>δf = <u>Δf : f</u></p></div></div>
+<div class="wr"><h3>Dễ nhầm</h3><ul><li>Chỉnh thang thời gian chỉ đổi hình vẽ, không đổi tần số âm.</li><li>Quên đổi ms ra s: 1 : 2,5 ms = 400 Hz, không phải 0,4 Hz.</li><li>Chiều cao của đường cho biết độ to, không cho biết tần số.</li><li>Một chu kì là từ đỉnh tới đỉnh kế tiếp, không phải tới đáy.</li></ul></div></div>
+</div></section>
+
+<section class="s k" id="bai-mau" data-t="Bài mẫu giải từng bước" data-n="10 đến 15 phút. Cho học sinh làm nháp mỗi bài khoảng 2 phút trước khi mở bước đầu."><div>
+<h2>Bài mẫu: nghĩ trước, rồi mở từng bước</h2><div class="r" id="xt" style="margin:0 0 .8em"></div><p class="qt" id="xq"></p><ol class="sp" id="xs"></ol><button class="b" id="xn">Mở bước tiếp theo</button>
+</div></section>
+
+<section class="s d" id="tro-choi" data-t="Trò chơi: Đua âm thoa" data-n="12 phút. Chia lớp 2 đến 4 đội. Câu khó đi xa hơn nhưng sai thì đứng yên. Phím 1 đến 4 để chọn đáp án."><div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;margin-bottom:.5em"><h2 style="margin:0">Đua âm thoa</h2><button class="b o" id="gs">Tắt tiếng</button></div><div id="gx"></div>
+</div></section>
+
+<section class="s" id="luyen-tap" data-t="Luyện tập 17 câu" data-n="Câu 1 đến 10 trắc nghiệm, câu 11 và 12 đúng sai, câu 13 đến 17 trả lời ngắn. Câu 17 dành cho học sinh khá giỏi. Kết quả mất khi tải lại trang."><div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between"><h2 style="margin-bottom:.3em">Luyện tập</h2><span><b id="sc"></b> &nbsp;<button class="b o" id="rs">Làm lại từ đầu</button></span></div>
+<div class="qn" id="qn"></div><div id="qb"></div><div class="r"><button class="b o" id="qp">Câu trước</button><button class="b" id="qx">Câu tiếp</button></div>
+</div></section>
+
+<section class="s y" id="ve-nha" data-t="Vận dụng và về nhà" data-n="5 phút giao nhiệm vụ. Câu hỏi cuối dẫn sang bài sau."><div>
+<h2>Vận dụng: phòng thu của em</h2>
+<div class="two eq top"><div><p><b>Nhóm chọn một việc:</b></p><ul><li>Làm đàn chai nước 5 nốt, dùng ứng dụng đo tần số từng chai và chỉnh mực nước cho đúng nốt.</li><li>Đo dải tần số giọng nói của các bạn trong nhóm.</li><li>So sánh dạng đồ thị âm của sáo, guitar và giọng người cùng một nốt.</li></ul></div><div><p><b>Về nhà</b></p><ul><li>Hoàn thành báo cáo thực hành.</li><li>Che từ khoá trên infographic và tự nhớ lại.</li></ul><p style="margin-top:1em"><b>Nghĩ trước cho Bài 11:</b> sóng âm cần không khí. Vậy sóng điện thoại và ánh sáng Mặt Trời đi qua chân không bằng cách nào?</p></div></div>
+</div></section>
+
+</main>
+<div id="nt" hidden></div>
+<footer><button id="pv" aria-label="Trang trước">Trước</button><button id="nx">Tiếp</button><select id="sl" aria-label="Chọn trang"></select><span id="pg"></span><button id="nb" aria-pressed="false">Gợi ý giáo viên</button><button id="fs">Toàn màn hình</button></footer>
+<script>{
+"use strict";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const nu=s=>s.replace(/\[\[(.+?)\/\/(.+?)\]\]/g,'<span class="fr"><i>$1</i><i>$2</i></span>').replace(/~([^~<>]{1,3})~/g,'<span class="ve">$1</span>').replace(/\^\(([^)]*)\)/g,'<sup>$1</sup>').replace(/_\(([^)]*)\)/g,'<sub>$1</sub>');
+const m=$('#m');$$('.s>div',m).forEach(d=>d.innerHTML=nu(d.innerHTML));
+const fmt=(v,d=1)=>{const[a,b]=Math.abs(v).toFixed(d).split('.');const z=!/[1-9]/.test(a+(b||''));return(v<0&&!z?'−':'')+a.replace(/\B(?=(\d{3})+$)/g,' ')+(b?','+b:'');};
+const num=(v,d=3)=>{const s=String(+v.toPrecision(d));return /e/.test(s)?sci(v):fmt(v,(s.split('.')[1]||'').length);};
+const sci=(v,d=2)=>{if(!v)return'0';let e=Math.floor(Math.log10(Math.abs(v))),m=+(v/10**e).toPrecision(d+1);if(Math.abs(m)>=10){m/=10;e++;}return fmt(m,(String(m).split('.')[1]||'').length)+'·10^('+String(e).replace('-','−')+')';};
+const sup=n=>String(n).replace(/[-\d]/g,c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={p:'#f0525c',n:'#5b98ea',y:'#ffb44a',w:'#fff',m:'#93cdd3',bg:'#042a32',mid:'#0d6472',a:'#ff9c9c'};
+/* ===== điều khiển trang ===== */
+const S=$$('.s'),TICK={};let cur=0;
+$('#sl').innerHTML=S.map((s,i)=>`<option value="${i}">${i+1}. ${s.dataset.t}</option>`).join('');
+const ui=()=>{$('#sl').value=cur;$('#pg').textContent=`${cur+1} / ${S.length}`;$('#pv').disabled=!cur;$('#nx').disabled=cur===S.length-1;$('#nt').innerHTML=`<p>${nu(S[cur].dataset.n||"")}</p>`;try{history.replaceState(null,'','#'+S[cur].id);}catch{}};
+const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const f=q||calm||Math.abs(i-cur)>1;cur=i;m.scrollTo({left:i*m.clientWidth,behavior:f?'instant':'smooth'});ui();};
+let st;m.addEventListener('scroll',e=>{if(e.target!==m)return;clearTimeout(st);st=setTimeout(()=>{const i=Math.round(m.scrollLeft/m.clientWidth);if(i!==cur){cur=i;ui();}},140);});
+const roM=new ResizeObserver(()=>m.scrollTo({left:cur*m.clientWidth,behavior:'instant'}));roM.observe(m);
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#sl').onchange=e=>go(+e.target.value);
+$$('[data-go]').forEach(b=>b.onclick=()=>go(S.findIndex(s=>s.id===b.dataset.go)));
+$('#nb').onclick=()=>{const n=$('#nt');n.hidden=!n.hidden;$('#nb').setAttribute('aria-pressed',!n.hidden);};
+$('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen())?.catch?.(()=>{});};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d);}});
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)go(i,1);};addEventListener('hashchange',byHash);
+/* ===== hỗ trợ vẽ ===== */
+const mk=(id,w,h,vh)=>{const c=$(id),x=c.getContext('2d');c.style.aspectRatio=w+'/'+h;c.parentElement.style.cssText+=`;max-width:${(vh*w/h).toFixed(1)}vh;width:100%;margin-inline:auto`;x.fit=()=>{const cw=c.clientWidth,k=Math.min(2,devicePixelRatio||1),W=Math.round(cw*k);if(c.width!==W){c.width=W;c.height=Math.round(W*h/w);}x.setTransform(c.width/w,0,0,c.height/h,0,0);x.s=Math.min(1,cw/w);x.fillStyle=C.bg;x.fillRect(0,0,w,h);};x.pos=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height];};return x;};
+const T=(x,s,a,b,o={})=>{const z=Math.min((o.z||17)*1.7,(o.z||17)/(x.s||1));x.font=`600 ${z}px "Be Vietnam Pro",Arial,sans-serif`;x.fillStyle=o.c||C.w;x.textAlign=o.al||'left';x.textBaseline='middle';x.fillText(s,a,b);};
+const dot=(x,a,b,r,c)=>{x.beginPath();x.arc(a,b,r,0,7);x.fillStyle=c;x.fill();};
+const ball=(x,a,b,r,c)=>{dot(x,a,b,r,c);if(r>4)dot(x,a-r*.3,b-r*.32,r*.28,'#ffffff90');};
+const ln=(x,p,c,w=2)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.strokeStyle=c;x.lineWidth=w;x.stroke();};
+/* ===== hỗ trợ cho bài học ===== */
+const cap=s=>s[0].toUpperCase()+s.slice(1),PI=Math.PI,K9=9e9;
+const sim=(id,f)=>{const i=S.findIndex(s=>s.id===id);if(i<0)throw Error('thiếu trang '+id);TICK[i]=f;};
+const R=id=>+$('#'+id).value,O=(id,h)=>{const e=$('#'+id);h=nu(String(h));if(e._h!==h){e._h=h;e.innerHTML=h;}};
+/* vẽ bìa: f(x,W,H,t) ở phần trên trang đầu */
+const cover=f=>{const c=$('#c0'),x=c.getContext('2d');let t=0;x.s=1;TICK[0]=dt=>{const k=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight;if(c.width!==Math.round(W*k)||c.height!==Math.round(H*k)){c.width=Math.round(W*k);c.height=Math.round(H*k);}t+=calm?0:dt;x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.save();const h=H*(W<821?.36:.43);x.beginPath();x.rect(0,0,W,h);x.clip();f(x,W,h,t);x.restore();};};
+const arr=(x,a,b,c,d,col,w=5)=>{const L=Math.hypot(c-a,d-b);if(L<2)return;const u=(c-a)/L,v=(d-b)/L,h=Math.min(L*.6,w*3.2);ln(x,[[a,b],[c-u*h*.8,d-v*h*.8]],col,w);x.beginPath();x.moveTo(c,d);x.lineTo(c-u*h-v*h*.55,d-v*h+u*h*.55);x.lineTo(c-u*h+v*h*.55,d-v*h-u*h*.55);x.fillStyle=col;x.fill();};
+const chg=(x,a,b,r,s)=>{ball(x,a,b,r,s>0?C.p:s<0?C.n:'#9aa8aa');if(r<5||!s)return;const k=r*.5,w=Math.max(1.5,r*.17);ln(x,[[a-k,b],[a+k,b]],C.w,w);if(s>0)ln(x,[[a,b-k],[a,b+k]],C.w,w);};
+/* kéo thả các điểm P=[{x,y}] trên khung vẽ */
+const drag=(x,id,P,cb,box=[20,20,740,440])=>{const c=$(id);let k=-1;c.style.touchAction='none';c.style.cursor='grab';const mv=e=>{if(k<0)return;const p=x.pos(e);P[k].x=Math.max(box[0],Math.min(box[2],p[0]));if(!P[k].fy)P[k].y=Math.max(box[1],Math.min(box[3],p[1]));cb?.(k);};
+c.addEventListener('pointerdown',e=>{const p=x.pos(e);let b=70;P.forEach((q,i)=>{const d=Math.hypot(q.x-p[0],q.y-p[1]);if(!q.no&&d<b){b=d;k=i;}});if(k>=0){c.setPointerCapture(e.pointerId);mv(e);}});c.addEventListener('pointermove',mv);for(const t of['pointerup','pointercancel'])c.addEventListener(t,()=>{k=-1;});};
+/* mạch điện */
+const box=(x,a,b,w,h,f,s)=>{x.beginPath();x.roundRect(a-w/2,b-h/2,w,h,6);x.fillStyle=f;x.fill();if(s){x.strokeStyle=s;x.lineWidth=3;x.stroke();}};
+const res=(x,a,b,t,v,o={})=>{box(x,a,b,v?26:84,v?84:26,o.f||C.bg,o.c||C.w);if(t)T(x,t,v?a+(o.dx||24):a,v?b:b-(o.dy||30),{al:v?(o.dx<0?'right':'left'):'center',c:o.c});};
+const bulb=(x,a,b,r,k=0)=>{if(k>0){x.globalAlpha=Math.min(.55,k*.55);dot(x,a,b,r*(1.3+k*1.1),C.y);x.globalAlpha=1;}dot(x,a,b,r,k>0?`rgb(255,${Math.round(150+Math.min(1,k)*80)},${Math.round(60+Math.min(1,k)*90)})`:'#27525b');x.beginPath();x.arc(a,b,r,0,7);x.strokeStyle=C.w;x.lineWidth=3;x.stroke();const q=r*.7;ln(x,[[a-q,b-q],[a+q,b+q]],k>0?'#06242b':C.w,2.5);ln(x,[[a-q,b+q],[a+q,b-q]],k>0?'#06242b':C.w,2.5);};
+/* pin nằm ngang, cực dương bên phải nếu s>0 */
+const bat=(x,a,b,t,s=1,o={})=>{x.fillStyle=C.bg;x.fillRect(a-9,b-8,18,16);ln(x,[[a+8*s,b-26],[a+8*s,b+26]],C.p,4);ln(x,[[a-8*s,b-14],[a-8*s,b+14]],C.n,8);T(x,'+',a+26*s,b-20,{al:'center',c:C.a,z:20});T(x,'−',a-26*s,b-20,{al:'center',c:'#9cc6ff',z:20});if(t)T(x,t,a,b+(o.dy||44),{al:'center'});};
+const met=(x,a,b,n,v,c=C.y)=>{dot(x,a,b,27,C.bg);x.beginPath();x.arc(a,b,27,0,7);x.strokeStyle=c;x.lineWidth=3.5;x.stroke();T(x,n,a,b,{al:'center',c,z:22});if(v)T(x,v,a,b-44,{al:'center',c,z:18});};
+/* hạt chạy dọc đường gấp khúc P, pha u (đơn vị hình), cách nhau g */
+const flow=(x,P,u,g,f)=>{const L=[];let s=0;for(let i=1;i<P.length;i++){const d=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);L.push(d);s+=d;}const n=Math.floor(s/g);g=s/n;for(let j=0;j<n;j++){let d=(((j*g+u)%s)+s)%s,i=0;while(d>L[i]&&i<L.length-1)d-=L[i++];const k=d/L[i];f(P[i][0]+(P[i+1][0]-P[i][0])*k,P[i][1]+(P[i+1][1]-P[i][1])*k);}};
+/* đồ thị trên khung vẽ: trục và hàm đổi toạ độ */
+const axes=(x,b,o)=>{const X=v=>b[0]+(v-(o.x0||0))/(o.x1-(o.x0||0))*b[2],Y=v=>b[1]+b[3]-(v-(o.y0||0))/(o.y1-(o.y0||0))*b[3];for(const v of o.ty||[]){ln(x,[[b[0],Y(v)],[b[0]+b[2],Y(v)]],'#ffffff22',1.5);T(x,num(v),b[0]-8,Y(v),{al:'right',c:C.m,z:15});}for(const v of o.tx||[])T(x,num(v),X(v),b[1]+b[3]+18,{al:'center',c:C.m,z:15});ln(x,[[b[0],b[1]-14],[b[0],b[1]+b[3]],[b[0]+b[2]+10,b[1]+b[3]]],C.w,2.5);T(x,o.ly,b[0]+8,b[1]-14,{c:C.m,z:16});T(x,o.lx,b[0]+b[2]+8,b[1]+b[3]+(o.ld||42),{al:'right',c:C.m,z:16});return[X,Y];};
+/* đường sức của các điện tích điểm Q=[{x,y,q}] */
+const fld=(Q,a,b)=>{let X=0,Y=0;for(const c of Q){const dx=a-c.x,dy=b-c.y,r=Math.hypot(dx,dy)||1;X+=c.q*dx/r**3;Y+=c.q*dy/r**3;}return[X,Y];};
+const lines=(Q,n,W,H)=>{const L=[],pos=Q.some(c=>c.q>0);for(const c of Q){if(pos&&c.q<0&&Q.reduce((s,k)=>s+k.q,0)>=0)continue;const s=Math.sign(c.q),m=Math.round(n*Math.abs(c.q));for(let i=0;i<m;i++){const t=(i+.5)/m*2*PI;let a=c.x+20*Math.cos(t),b=c.y+20*Math.sin(t);const P=[[a,b]];for(let k=0;k<420;k++){const[u,v]=fld(Q,a,b),e=Math.hypot(u,v);if(e<1e-9)break;a+=s*u/e*5;b+=s*v/e*5;P.push([a,b]);if(a<-160||b<-160||a>W+160||b>H+160||Q.some(d=>d!==c&&d.q*c.q<0&&Math.hypot(d.x-a,d.y-b)<18))break;}L.push({P,s});}}return L;};
+const draL=(x,L,c='#ffffffb0')=>{for(const{P,s}of L){ln(x,P,c,2.2);const i=Math.min(P.length-2,Math.max(6,Math.min(24,P.length>>1)));if(P.length<12)continue;const a=P[i],b=P[i+1],u=s*(b[0]-a[0]),v=s*(b[1]-a[1]),h=Math.hypot(u,v)||1;arr(x,a[0]-u/h*8,a[1]-v/h*8,a[0]+u/h*9,a[1]+v/h*9,C.y,4);}};
+/* lò xo nằm ngang từ a tới c ở độ cao b; đứng nếu v; đồ thị hàm f trên đoạn [p,q] */
+const spr=(x,a,b,c,v,col=C.m,n=14,r=13)=>{const P=[],L=c-a,g=(u,w)=>v?[b+w,u]:[u,b+w];P.push(g(a,0),g(a+L*.06,0));for(let i=0;i<n;i++)P.push(g(a+L*(.06+.88*(i+.5)/n),i%2?r:-r));P.push(g(a+L*.94,0),g(c,0));ln(x,P,col,3);};
+const plot=(x,f,p,q,X,Y,c,w=5,n=240)=>{const P=[];for(let i=0;i<=n;i++){const u=p+(q-p)*i/n;P.push([X(u),Y(f(u))]);}ln(x,P,c,w);};
+const dash=(x,P,c,w=2)=>{x.setLineDash([7,6]);ln(x,P,c,w);x.setLineDash([]);};
+/* câu hỏi dự đoán, bảng phân loại, thẻ mở */
+const ask=(id,ok,no)=>{const b=$('#'+id),f=b.nextElementSibling;b.onclick=e=>{const c=e.target.closest('button');if(!c)return;const v=c.dataset.v==='1';$$('button',b).forEach(q=>q.className=q===c?(v?'g':'w'):'');f.className='fb '+(v?'g':'w');f.innerHTML=nu(v?'<b>Đúng.</b> '+ok:'<b>Chưa đúng.</b> '+no);};};
+const clas=(id,opt,L)=>{const b=$('#'+id);b.innerHTML=L.map((q,i)=>`<div class="cl"><span>${nu(q[0])}</span><div class="r">${opt.map((o,j)=>`<button data-i="${i}" data-j="${j}">${nu(o)}</button>`).join('')}</div></div>`).join('');b.onclick=e=>{const c=e.target.closest('button');if(!c)return;$$('button',c.parentNode).forEach(q=>q.className='');c.className=L[c.dataset.i][1]===+c.dataset.j?'g':'w';};};
+const pick=(id,L,f,i0=0)=>{const b=$('#'+id);b.classList.add('r');b.innerHTML=L.map((t,i)=>`<button class="b o" data-i="${i}">${nu(t)}</button>`).join('');const s=i=>{$$('button',b).forEach((q,j)=>q.setAttribute('aria-pressed',i===j));f(i);};b.onclick=e=>{const c=e.target.closest('button');if(c)s(+c.dataset.i);};s(i0);};
+$$('.rv').forEach(b=>{b.onclick=()=>b.classList.add('on');b.onkeydown=e=>{if(e.key==='Enter')b.click();};});
+const rn=a=>a[Math.random()*a.length|0],shf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const mk4=(ok,w,fb=i=>['không đổi','không đủ dữ kiện'][i%2])=>{const s=[ok];let i=1;for(const v of w)if(s.length<4&&!s.includes(v))s.push(v);while(s.length<4&&i<40){const v=fb(i++);if(!s.includes(v))s.push(v);}return s;};
+/* câu lí thuyết: [hỏi, đúng, sai, sai, sai, giải thích, trang cần xem lại] */
+const pool=L=>()=>{const q=rn(L);return{q:q[0],c:q.slice(1,5),e:q[5],g:q[6]};};
+/* câu tính toán: v đáp số, w các đáp số sai hay gặp, u đơn vị */
+const cal=(q,v,w,u,e,g)=>{const f=t=>num(t)+(u?' '+u:'');return{q,c:mk4(f(v),shf(w.map(f)),i=>f(v*[1,1.5,.5,3,.25,5,.2][i%7]*(i>6?i:1))),e,g};};
+/* trục có giá trị âm: kẻ thêm đường 0 */
+const axz=(x,b,o)=>{const r=axes(x,b,o);ln(x,[[b[0],r[1](0)],[b[0]+b[2],r[1](0)]],'#ffffff99',2);return r;};
+const V='#8dffc0',AC='#ff9ccb';
+const block=(x,a,b,w=54,h=46,c='#ffb44a')=>{x.beginPath();x.roundRect(a-w/2,b-h/2,w,h,7);x.fillStyle=c;x.fill();x.strokeStyle='#fff';x.lineWidth=2;x.stroke();};
+const wall=(x,a,b,h)=>{x.fillStyle='#5f7f86';x.fillRect(a-12,b-h/2,12,h);};
+/* ===== nội dung bài 10 ===== */
+const scr=(x,a,b,w,h,f,col=V,nx=10,ny=8)=>{x.fillStyle='#03161b';x.fillRect(a,b,w,h);for(let i=0;i<=nx;i++)ln(x,[[a+i*w/nx,b],[a+i*w/nx,b+h]],i===nx/2?'#ffffff55':'#ffffff22',1.5);for(let i=0;i<=ny;i++)ln(x,[[a,b+i*h/ny],[a+w,b+i*h/ny]],i===ny/2?'#ffffff55':'#ffffff22',1.5);if(f){const P=[];for(let i=0;i<=420;i++)P.push([a+i/420*w,b+h/2-f(i/420*nx)*h/ny]);ln(x,P,col,3.5);}};
+const fork=(x,a,b,s,d)=>{x.strokeStyle='#c9d3d6';x.lineWidth=11*s;x.lineCap='round';for(const k of[-1,1]){x.beginPath();x.moveTo(a+k*22*s+k*d,b-150*s);x.quadraticCurveTo(a+k*24*s,b-60*s,a+k*22*s,b-30*s);x.quadraticCurveTo(a+k*20*s,b,a,b);x.stroke();}x.beginPath();x.moveTo(a,b);x.lineTo(a,b+70*s);x.stroke();};
+cover((x,W,h,t)=>{const a=W*.4,w=W*.58;for(let i=0;i<=12;i++)ln(x,[[a+i*w/12,h*.05],[a+i*w/12,h*.97]],'#ffffff22',1.5);for(let i=0;i<=6;i++)ln(x,[[a,h*(.05+i*.153)],[a+w,h*(.05+i*.153)]],'#ffffff22',1.5);const P=[];for(let i=0;i<=240;i++)P.push([a+i/240*w,h*.51-h*.36*Math.sin(i/240*26-t*2)]);ln(x,P,'#8dffc0',6);});
+{const x=mk('#c1',760,470,62);sim('khoi-dong',()=>{x.fit();T(x,'Âm A',40,30,{c:C.y,z:20});scr(x,40,48,680,175,u=>3.2*Math.sin(2*PI*u/4),C.y,10,8);T(x,'Âm B',40,250,{c:V,z:20});scr(x,40,268,680,175,u=>1.6*Math.sin(2*PI*u/1.6),V,10,8);});ask('pre','Chu kì ngắn hơn nên tần số lớn hơn.','Chiều cao của đường là biên độ. Tần số xem ở số lần lặp lại.');}
+{const x=mk('#c3',760,470,62);let m=1;const S=[.2,.5,1,2],F=[1000,440,250,125],Tt=2.5;pick('s3',S.map(s=>num(s)+' ms/ô'),i=>{m=i;},1);sim('man-hinh',()=>{x.fit();const d=R('d3');O('d3-o',fmt(d)+' ô');const n=Tt/S[m];scr(x,40,30,680,400,u=>2.4*Math.sin(2*PI*(u-d)/n));T(x,num(S[m])+' ms mỗi ô',706,54,{al:'right',c:C.y});if(n<=7.5){const a=40+(n/4+d)*68,b=a+n*68;if(b<722){dash(x,[[a,110],[a,400]],C.a);dash(x,[[b,110],[b,400]],C.a);arr(x,(a+b)/2,396,a,396,C.a,4);arr(x,(a+b)/2,396,b,396,C.a,4);T(x,fmt(n,n%1?2:0)+' ô',(a+b)/2,374,{al:'center',c:C.a,z:20});}}O('t3',`Một chu kì chiếm ${num(n)} ô.<br>T = ${num(n)}·${num(S[m])} = <b>2,5 ms</b><br>f = 1 : 0,0025 = <b>400 Hz</b><br>${n>6?'Chưa thấy đủ 2 chu kì, nên chọn thang lớn hơn.':n<2?'Các chu kì quá sít, khó đọc chính xác.':'Thang này dễ đọc.'}`);});}
+clas('so4',['Nên','Không nên'],[['Gõ âm thoa bằng búa sắt thật mạnh',1],['Đo chiều dài của 3 chu kì rồi chia 3',0],['Cầm tay vào hai nhánh âm thoa khi đo',1],['Giữ phòng yên tĩnh',0],['Chỉ đo một lần cho nhanh',1]]);
+{const x=mk('#c5',760,480,63);const F=[['Âm thoa 1',256,1],['Âm thoa 2',440,.5],['Âm thoa 3',512,.5]];let m=0,a=0,ph=0,fz=0,D=[];const tb=()=>{$('#tb5').innerHTML=D.length?nu(`<tr><th>Lần</th>${D.map((_,i)=>`<td>${i+1}</td>`).join('')}</tr><tr><th>f (Hz)</th>${D.map(d=>`<td>${fmt(d,0)}</td>`).join('')}</tr>`):'';};pick('s5',F.map(f=>f[0]),i=>{m=i;a=0;fz=0;D=[];tb();$('#h5').textContent='Chốt hình';O('t5',`Thang đo: ${num(F[i][2])} ms mỗi ô. Gõ âm thoa để bắt đầu.`);});$('#g5').onclick=()=>{a=1;fz=0;$('#h5').textContent='Chốt hình';O('t5','Bấm Chốt hình, sau đó đếm số ô của 2 chu kì.');};$('#h5').onclick=()=>{if(a<.05)return O('t5','Chưa có tín hiệu. Hãy gõ âm thoa trước.');fz=!fz;$('#h5').textContent=fz?'Chạy tiếp':'Chốt hình';};$('#l5').onclick=()=>{if(!fz)return O('t5','Hãy gõ âm thoa và chốt hình trước khi ghi.');const T2=R('n5')*F[m][2]/2,f=1e3/T2;if(D.length>=5)return O('t5','Đủ 5 lần đo.');D.push(f);tb();const k=D.reduce((s,v)=>s+v,0)/D.length,e=D.reduce((s,v)=>s+Math.abs(v-k),0)/D.length,er=Math.abs(k-F[m][1])/F[m][1];O('t5',`T = ${num(R('n5'))}·${num(F[m][2])} : 2 = ${fmt(T2,2)} ms, f ≈ ${fmt(f,0)} Hz.${D.length>2?`<br>Trung bình <b>${fmt(k,0)} ± ${fmt(e,0)} Hz</b>. Số ghi trên âm thoa: ${F[m][1]} Hz${er<.03?', rất sát!':', hãy đọc lại số ô.'}`:`<br>Cần ít nhất 3 lần đo.`}`);};$('#x5').onclick=()=>{D=[];tb();};sim('thi-nghiem',dt=>{x.fit();O('n5-o',fmt(R('n5'))+' ô');if(!fz){ph+=dt*.9;a*=1-dt*.05;if(a<.03)a=0;}const n=1e3/F[m][1]/F[m][2],d=.4+(Math.sin(ph*1.7)+1)*.5;fork(x,90,260,1,a?Math.sin(performance.now()/28)*4*a:0);T(x,F[m][0],90,356,{al:'center',z:17});box(x,176,170,54,26,'#8aa4ab');T(x,'micro',176,206,{al:'center',c:C.m,z:15});x.beginPath();x.moveTo(203,170);x.quadraticCurveTo(228,170,232,210);x.strokeStyle='#9fd6dd';x.lineWidth=3;x.stroke();x.fillStyle='#31545c';x.beginPath();x.roundRect(232,26,510,426,14);x.fill();const A=fz?2.6:2.9*a;scr(x,247,42,480,384,u=>A*Math.sin(2*PI*(u-d)/n)+(a?.05*Math.sin(u*37):0));if(fz){const X0=247+(d+n/4)*48,X1=X0+R('n5')*48;dash(x,[[X0,60],[X0,420]],C.a);dash(x,[[Math.min(X1,727),60],[Math.min(X1,727),420]],C.y);}T(x,num(F[m][2])+' ms/ô',716,62,{al:'right',c:C.y,z:16});});}
+{let P='';for(let i=0;i<=120;i++){const u=i/120;P+=(i?'L':'M')+(752+u*276).toFixed(1)+' '+(118-52*Math.sin(u*6*PI)).toFixed(1);}let g='';for(let i=1;i<8;i++)g+=`M${752+i*34.5} 40V196`;for(let i=1;i<5;i++)g+=`M752 ${40+i*31.2}H1028`;$('#traj').innerHTML='<path d="M118 40V120Q118 150 145 150Q172 150 172 120V40M145 150V206" fill="none" stroke="#c9d3d6" stroke-width="13" stroke-linecap="round"/><text x="145" y="242" text-anchor="middle" fill="#fff" style="font-size:25px">âm thoa</text><path d="M205 70Q225 95 205 120M228 58Q256 95 228 132M251 46Q288 95 251 144" fill="none" stroke="#ffb44a" stroke-width="5"/><rect x="330" y="76" width="100" height="38" rx="19" fill="#8aa4ab"/><text x="380" y="242" text-anchor="middle" fill="#fff" style="font-size:25px">micro</text><path d="M430 95H520M610 95H735" stroke="#9fd6dd" stroke-width="5"/><rect x="520" y="62" width="110" height="66" rx="8" fill="#0d6472" stroke="#fff" stroke-width="3"/><text x="575" y="242" text-anchor="middle" fill="#fff" style="font-size:25px">khuếch đại</text><rect x="735" y="24" width="310" height="188" rx="12" fill="#31545c"/><rect x="752" y="40" width="276" height="156" fill="#03161b"/><path d="'+g+'" stroke="#ffffff33" stroke-width="2"/><path d="'+P+'" fill="none" stroke="#8dffc0" stroke-width="5"/><text x="890" y="242" text-anchor="middle" fill="#fff" style="font-size:25px">dao động kí</text>';}
+const X=[['Đọc chu kì','Trên màn hình, một chu kì chiếm 4 ô, thang 0,5 ms mỗi ô. Tính tần số âm.',['<b>Chu kì:</b> T = 4·0,5 = 2 ms = 0,002 s.','<b>Tần số:</b> f = 1 : 0,002 = 500 Hz.']],
+['Đo nhiều chu kì','Ba chu kì chiếm 7,5 ô, thang 1 ms mỗi ô. Tính f. Vì sao nên đo ba chu kì thay vì một?',['<b>Ba chu kì:</b> 7,5 ms nên T = 2,5 ms.','<b>Tần số:</b> f = 1 : 0,0025 = 400 Hz.','<b>Lí do:</b> sai số đọc được chia cho 3 nên kết quả chính xác hơn.']],
+['Chọn thang đo','Âm có tần số khoảng 100 Hz, màn hình rộng 10 ô. Muốn thấy khoảng 2 chu kì thì chọn thang nào?',['<b>Chu kì:</b> T = 1 : 100 = 10 ms.','<b>Hai chu kì:</b> 20 ms trải trên 10 ô.','<b>Thang đo:</b> 20 : 10 = 2 ms mỗi ô.']],
+['Viết kết quả','Ba lần đo f được 510 Hz, 516 Hz, 513 Hz. Viết kết quả và so với số ghi 512 Hz.',['<b>Trung bình:</b> (510 + 516 + 513) : 3 = 513 Hz.','<b>Sai số trung bình:</b> (3 + 3 + 0) : 3 = 2 Hz.','<b>Kết quả:</b> f = 513 ± 2 Hz.','<b>So sánh:</b> 512 Hz nằm trong khoảng từ 511 đến 515 Hz nên phép đo phù hợp.']]];
+const GAME={kind:'dua',sym:'♪',boost:'nốt chuẩn',lead:'Mỗi đội là một <b>nốt nhạc</b> chạy tới phòng thu. Trả lời đúng để tiến lên.'};
+const MK=[[pool([['Thiết bị biến dao động âm thành tín hiệu điện là','micro','loa','âm thoa','búa cao su','Loa làm ngược lại.','nguyen-li'],['Dao động kí dùng để','hiển thị tín hiệu điện theo thời gian','phát ra âm chuẩn','khuếch đại âm thanh ra loa','đo cường độ dòng điện','Từ đó đọc được chu kì.','nguyen-li']]),
+pool([['Tần số tính từ chu kì bằng','f = 1 : T','f = T','f = 2πT','f = T²','Ví dụ T = 0,01 s thì f = 100 Hz.','man-hinh'],['Trên màn hình, chiều cao của đường cho biết','độ to của âm','tần số','chu kì','tốc độ âm','Biên độ lớn thì âm to.','khoi-dong']]),
+pool([['Nên gõ âm thoa bằng','búa cao su','búa sắt','thanh thép','hòn đá','Tránh làm hỏng và tạo âm tạp.','cac-buoc'],['Nên đo mỗi âm thoa ít nhất','3 lần','1 lần','0 lần','20 lần mới được dùng','Để tính trung bình và sai số.','cac-buoc']])],
+[()=>{const n=rn([2,4,5,8]),s=rn([.5,1,2]);return cal(`Một chu kì chiếm ${n} ô, thang ${num(s)} ms/ô. Chu kì là`,n*s,[n/s,n+s,n*s/2],'ms','Số ô nhân thời gian mỗi ô.','man-hinh');},
+()=>{const T=rn([2,2.5,4,5,10]);return cal(`T = ${num(T)} ms. Tần số là`,1e3/T,[1/T,1e2/T,T*100],'Hz','Đổi ms ra s rồi lấy nghịch đảo.','man-hinh');},
+pool([['Chỉnh thang thời gian từ 1 ms/ô sang 2 ms/ô thì tần số âm','không đổi','tăng 2 lần','giảm 2 lần','giảm 4 lần','Chỉ hình vẽ bị co lại.','man-hinh'],['Để giảm sai số khi đọc chu kì, nên','đo nhiều chu kì rồi chia','chỉ đo nửa chu kì','tăng độ to của âm','đọc thật nhanh','Sai số đọc được chia đều.','sai-so']])],
+[()=>{const n=rn([2,3,4]),T=rn([2,2.5,4]);return cal(`${n} chu kì chiếm ${num(n*T)} ô, thang 1 ms/ô. Tần số âm là`,1e3/T,[1e3/(n*T),1e2/T,n*1e3/T],'Hz',`T = ${num(T)} ms.`,'bai-mau');},
+()=>{const a=rn([438,441,510]),d=rn([2,3,4]);return cal(`Ba lần đo: ${a-d}; ${a}; ${a+d} Hz. Sai số trung bình là`,2*d/3,[d,2*d,d/3],'Hz','Trung bình của ba độ lệch.','sai-so');},
+()=>{const f=rn([200,250,500]);return cal(`Âm ${f} Hz, màn hình 10 ô. Để thấy đúng 2 chu kì, thang đo là`,2e3/f/10,[1e3/f,2e3/f,1e3/f/10],'ms/ô','2T chia cho 10 ô.','bai-mau');}]];
+const Q=[
+{l:'Nhận biết',q:'Trong thí nghiệm đo tần số âm, micro có vai trò',o:['phát ra âm','chuyển dao động âm thành dao động điện','hiển thị đồ thị','làm âm cao hơn'],a:1,e:'Cùng tần số với âm.'},
+{l:'Nhận biết',q:'Đại lượng đọc trực tiếp trên màn hình dao động kí để tính tần số là',o:['chu kì','bước sóng','tốc độ âm','cường độ âm'],a:0,e:'f = 1 : T.'},
+{l:'Nhận biết',q:'Số ghi trên âm thoa 440 Hz cho biết',o:['khối lượng âm thoa','tốc độ âm','tần số âm do nó phát ra','thời gian âm kéo dài'],a:2,e:'Mỗi âm thoa phát một tần số xác định.'},
+{l:'Thông hiểu',q:'Đổi thang thời gian từ 0,5 ms/ô sang 1 ms/ô, số chu kì thấy trên màn hình',o:['giảm một nửa','không đổi','tăng 4 lần','tăng gấp đôi'],a:3,e:'Màn hình chứa khoảng thời gian dài gấp đôi.'},
+{l:'Thông hiểu',q:'Gõ âm thoa mạnh hơn thì trên màn hình',o:['đường cao hơn, chu kì không đổi','chu kì ngắn lại','chu kì dài ra','không có gì thay đổi'],a:0,e:'Biên độ tăng, tần số không đổi.'},
+{l:'Thông hiểu',q:'Đo độ dài của nhiều chu kì rồi chia giúp',o:['tăng tần số','âm to hơn','giảm sai số đọc','bỏ được micro'],a:2,e:'Sai số đọc chia cho số chu kì.'},
+{l:'Thông hiểu',q:'Giá trị nào là nguyên nhân gây sai số ngẫu nhiên?',o:['Âm thoa ghi sai tần số','Đọc vị trí đỉnh mỗi lần hơi khác nhau','Máy luôn báo lớn hơn 2%','Dùng sai công thức'],a:1,e:'Sai khác không theo quy luật giữa các lần đọc.'},
+{l:'Vận dụng',q:'Một chu kì chiếm 2,5 ô, thang 2 ms/ô. Tần số là',o:['200 Hz','400 Hz','500 Hz','5 Hz'],a:0,e:'T = 5 ms.'},
+{l:'Vận dụng',q:'Hai đỉnh liên tiếp cách nhau 3,9 ms. Âm thoa nhiều khả năng ghi',o:['128 Hz','512 Hz','440 Hz','256 Hz'],a:3,e:'1 : 0,0039 ≈ 256 Hz.'},
+{l:'Vận dụng',q:'f = 512 ± 4 Hz. Sai số tỉ đối khoảng',o:['4%','0,4%','0,8%','8%'],a:2,e:'4 : 512 ≈ 0,8%.'},
+{l:'Đúng sai',q:'Trên màn hình dao động kí, thang 1 ms/ô, tín hiệu có 4 chu kì chiếm đúng 10 ô.',d:[['Chu kì của âm là 2,5 ms.',1,'10 : 4 = 2,5.'],['Tần số của âm là 400 Hz.',1,'1 : 0,0025.'],['Chuyển sang 0,5 ms/ô thì một chu kì chiếm 1,25 ô.',0,'2,5 : 0,5 = 5 ô.'],['Khi âm nhỏ dần, chu kì trên màn hình dài ra.',0,'Chỉ biên độ giảm.']]},
+{l:'Đúng sai',q:'Một nhóm đo tần số âm thoa ba lần được 438 Hz, 444 Hz, 441 Hz.',d:[['Giá trị trung bình là 441 Hz.',1,'1 323 : 3.'],['Sai số trung bình là 2 Hz.',1,'(3 + 3 + 0) : 3.'],['Kết quả viết là 441 ± 2 Hz.',1,'Đúng cách viết.'],['Âm thoa ghi 440 Hz nên phép đo sai hoàn toàn.',0,'440 nằm trong khoảng 439 đến 443.']]},
+{l:'Trả lời ngắn',q:'Một chu kì chiếm 4 ô, thang 0,25 ms/ô. Tần số là bao nhiêu héc?',v:1000,t:3,u:'Hz',e:'T = 1 ms.'},/*=1000/(4*.25)*/
+{l:'Trả lời ngắn',q:'5 chu kì kéo dài 20 ms. Tần số là bao nhiêu héc?',v:250,t:1,u:'Hz',e:'T = 4 ms.'},/*=5/.02*/
+{l:'Trả lời ngắn',q:'Âm 440 Hz, thang 0,5 ms/ô. Một chu kì chiếm bao nhiêu ô? Làm tròn đến một chữ số thập phân.',v:4.5,t:.06,u:'ô',e:'T ≈ 2,27 ms, chia 0,5 được 4,5 ô.'},/*=1000/440/.5*/
+{l:'Trả lời ngắn',q:'Bốn lần đo: 250, 254, 256, 260 Hz. Giá trị trung bình là bao nhiêu héc?',v:255,t:.2,u:'Hz',e:'1 020 : 4 = 255.'},/*=(250+254+256+260)/4*/
+{l:'Trả lời ngắn, vận dụng cao',q:'Một chu kì của âm chiếm 4 ô ở thang 1 ms/ô. Nếu mỗi lần đọc lệch 0,1 ô, đọc gộp 2 chu kì thì sai số tỉ đối của T là bao nhiêu phần trăm?',v:1.25,t:.02,u:'%',e:'2 chu kì dài 8 ô, lệch 0,1 ô: 0,1 : 8 = 1,25%.'}];/*=.1/8*100*/
+/* ===== infographic: che từ khoá ===== */
+{$('#hd').onclick=()=>{const h=$('#ig').classList.toggle('hide');$$('#ig u').forEach(u=>{u.classList.remove('on');h?u.tabIndex=0:u.removeAttribute('tabindex');h?u.setAttribute('role','button'):u.removeAttribute('role');});$('#hd').textContent=h?'Hiện lại tất cả':'Che từ khoá để tự nhớ';$('#ht').hidden=!h;};
+const op=e=>{const u=e.target.closest('u');if(u&&$('#ig').classList.contains('hide')&&(e.type==='click'||e.key==='Enter'))u.classList.toggle('on');};$('#ig').addEventListener('click',op);$('#ig').addEventListener('keydown',op);}
+/* ===== bài mẫu ===== */
+{let i=0,k=0;$('#xt').innerHTML=X.map((q,j)=>`<button class="b o" data-j="${j}">${q[0]}</button>`).join('');
+const d=()=>{$$('#xt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#xq').innerHTML=nu(X[i][1]);$('#xs').innerHTML=X[i][2].slice(0,k).map(t=>`<li>${nu(t)}</li>`).join('');const e=k>=X[i][2].length;$('#xn').hidden=e&&i===X.length-1;$('#xn').textContent=e?'Sang bài mẫu tiếp theo':k?'Mở bước tiếp theo':'Mở bước đầu tiên';};
+$('#xt').onclick=e=>{const b=e.target.closest('button');if(b){i=+b.dataset.j;k=0;d();}};$('#xn').onclick=()=>{if(k<X[i][2].length)k++;else{i++;k=0;}d();$('#xn').scrollIntoView({block:'nearest'});};d();}
+/* ===== trò chơi ===== */
+let G=null;const GI=S.findIndex(s=>s.id==='tro-choi');
+{const gx=$('#gx'),NM=['Đội Cam','Đội Xanh','Đội Hồng','Đội Ngọc'],LV=['Dễ','Vừa','Khó'],ST=[2,3,5],PT=[1,2,4],GOAL=12;let AC,fx=[],cv=null;
+const beep=(f,d=.13)=>{if(G?.mute)return;try{AC??=new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.13;g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch{}};
+const init=()=>G={on:0,np:GAME.kind==='lat'?2:1,tm:45,mute:G?.mute||false};
+const opt=(v,c,k,t)=>`<button class="b o" data-${k}="${v}" aria-pressed="${v===c}">${t}</button>`;
+const cnt=i=>G.own.filter(v=>v===i).length;
+/* mỗi kiểu chơi: luật, bàn chơi, điểm, xử lí đúng sai, kết thúc */
+const KIND={
+chiem:{rule:[`Chọn mức câu hỏi rồi chạm vào một ${GAME.cell} còn trống. Trả lời đúng thì chiếm được ${GAME.cell} đó.`,`Câu dễ lan thêm sang 1 ${GAME.cell} bên cạnh, câu vừa 2, câu khó 3.`,`Trả lời sai thì ${GAME.cell} đó bị khoá, không đội nào lấy được.`,'Hết chỗ trống là hết trận, ai chiếm nhiều nhất sẽ thắng.'],
+ lv:i=>`${LV[i]}: lan ${i+1}`,start:()=>({own:Array(24).fill(-1),fresh:[],cell:-1}),score:i=>cnt(i)+' '+GAME.cell,val:cnt,over:()=>!cnt(-1),
+ board:()=>`<div class="uv">${G.own.map((v,i)=>`<button data-c="${i}" class="${v>=0?'o'+v:v===-2?'x':''} ${G.fresh.includes(i)?'nw2':''} ${i===G.cell&&G.q&&G.pick===null?'se':''}" ${v!==-1||G.q||G.on===2?'disabled':''} aria-label="Ô ${i+1}${v>=0?', của '+G.T[v].n:v===-2?', bị khoá':''}">${v===-2?'✕':v>=0?GAME.won:GAME.sym}</button>`).join('')}<canvas id="gc" aria-hidden="true"></canvas></div>`,
+ pre:()=>`<p style="font-size:1.15em">Chạm vào một ${GAME.cell} trên bàn. Nên chọn chỗ còn nhiều ${GAME.cell} trống xung quanh.</p><p>Còn ${cnt(-1)} ${GAME.cell}.</p>`,
+ res:ok=>{const c=G.cell;G.fresh=[c];if(!ok){G.own[c]=-2;return`Mất ${GAME.cell} này.`;}G.own[c]=G.k;const nb=shf(G.own.map((v,j)=>j).filter(j=>G.own[j]===-1&&Math.abs(j%6-c%6)<2&&Math.abs((j/6|0)-(c/6|0))<2)).slice(0,G.q.l+1);nb.forEach(j=>{G.own[j]=G.k;G.fresh.push(j);});fx=nb.map(j=>({a:c,b:j,t:0}));G.fresh.forEach((j,n)=>setTimeout(()=>beep(500+n*150,.2),n*110));return`Chiếm ${1+nb.length} ${GAME.cell}.`;},next:()=>{G.fresh=[];G.cell=-1;G.k=(G.k+1)%G.np;}},
+dua:{rule:['Câu dễ tiến 2 ô, câu vừa 3 ô, câu khó 5 ô.','Trả lời sai câu khó thì lùi 2 ô, sai câu dễ và câu vừa thì đứng yên.',`Dừng đúng ô cam được đẩy thêm 2 ô: ${GAME.boost}.`,'Ai về đích ở ô 20 thì thắng. Các đội cùng vòng được chơi nốt lượt của mình.'],
+ lv:i=>`${LV[i]}: ${ST[i]} ô`,start:()=>({pos:Array(G.np).fill(0),turn:0}),score:i=>G.pos[i]>=20?'Về đích':'Ô '+G.pos[i],val:i=>G.pos[i],over:()=>G.k===0&&G.pos.some(p=>p>=20),
+ board:()=>G.pos.map((p,i)=>`<div class="ln" role="img" aria-label="${G.T[i].n} ở ô ${p}">${Array.from({length:21},(_,j)=>`<i class="${[4,9,13,17].includes(j)?'bn':''}"></i>`).join('')}<b class="o${i}" style="left:${(p+.5)/21*100}%">${GAME.sym}</b></div>`).join(''),
+ pre:()=>'',res:ok=>{const l=G.q.l,k=G.k,a=G.pos[k];if(!ok){if(l===2&&a){G.pos[k]=Math.max(0,a-2);return'Lùi 2 ô.';}return'Đứng yên.';}let p=a+ST[l],s=`Tiến ${ST[l]} ô.`;if([4,9,13,17].includes(p)){p+=2;s+=` Vào ô cam, ${GAME.boost}: thêm 2 ô.`;}G.pos[k]=Math.min(20,p);beep(620,.2);setTimeout(()=>beep(880,.25),140);return s;},next:()=>{G.k=(G.k+1)%G.np;}},
+nap:{rule:[`Mỗi lượt, đội trả lời liên tiếp để ${GAME.verb}: câu dễ 1 điểm, câu vừa 2, câu khó 4.`,'Sau mỗi câu đúng, đội chọn <b>cất điểm</b> rồi nhường lượt, hoặc <b>chơi tiếp</b> để lấy thêm.',`Trả lời sai thì mất hết phần chưa cất: ${GAME.lose}.`,`Đội đầu tiên cất đủ ${GOAL} điểm sẽ thắng.`],
+ lv:i=>`${LV[i]}: ${PT[i]} điểm`,start:()=>({bank:Array(G.np).fill(0),pot:0}),score:i=>G.bank[i]+' điểm',val:i=>G.bank[i],over:()=>G.bank.some(b=>b>=GOAL),
+ board:()=>`<div class="tk">${G.bank.map((b,i)=>{const h=v=>Math.min(100,v/GOAL*86);return`<div role="img" aria-label="${G.T[i].n}: ${b} điểm"><i class="o${i}" style="height:${h(b)}%"></i>${i===G.k&&G.pot?`<s style="bottom:${h(b)}%;height:${Math.min(100-h(b),h(G.pot))}%"></s>`:''}<b>${GAME.sym} ${b}${i===G.k&&G.pot?' + '+G.pot:''}</b></div>`;}).join('')}</div><p style="margin:.5em 0 0"><small>Phần sọc là điểm chưa cất. Đích: ${GOAL} điểm.</small></p>`,
+ pre:()=>G.pot?`<p style="font-size:1.15em">Đang giữ <b>${G.pot} điểm</b> chưa cất.</p><button class="b" id="gb">Cất ${G.pot} điểm, nhường lượt</button>`:'',
+ res:ok=>{if(!ok){const p=G.pot;G.pot=0;G.end=1;return p?`Mất ${p} điểm chưa cất: ${GAME.lose}.`:'Chưa có điểm nào để mất.';}G.pot+=PT[G.q.l];G.end=0;beep(520+G.pot*50,.22);return`Đang giữ ${G.pot} điểm.`;},next:()=>{if(G.end){G.end=0;G.k=(G.k+1)%G.np;}}}};
+const KD=KIND[GAME.kind];
+const teams=()=>`<div class="tm">${G.T.map((t,i)=>`<div class="${G.on===1&&i===G.k?'on':''}"><span class="o${i}"></span>${t.n}<b>${GAME.kind==='lat'?G.sc[i]+' cặp':KD.score(i)}</b></div>`).join('')}</div>`;
+const intro=rule=>`<div class="two eq"><div><p style="font-size:1.15em">${GAME.lead}</p><ul>${rule.map(r=>`<li>${r}</li>`).join('')}</ul></div><div><h3>Ai chơi?</h3><div class="r" style="margin:0 0 .8em">${[1,2,3,4].map(n=>opt(n,G.np,'np',n===1?'Một mình':n+' đội')).join('')}</div>${GAME.kind==='lat'?'':`<h3>Thời gian mỗi câu</h3><div class="r" style="margin:0 0 1.2em">${[30,45,90,0].map(n=>opt(n,G.tm,'tm',n?n+' giây':'Không giới hạn')).join('')}</div>`}<button class="b" id="g0" style="font-size:1.2em;padding-inline:1.6em">Vào trận</button></div></div>`;
+const fin=(left,val,sub)=>{const s=G.T.map((t,i)=>val(i)),mx=Math.max(...s),w=G.T.filter((t,i)=>s[i]===mx),ms=[...new Set(G.miss)];return`<div class="two eq"><div>${left}</div><div><p class="big">${G.np===1?'Hoàn thành!':w.length>1?'Đồng hạng nhất: '+w.map(t=>t.n).join(', '):w[0].n+' thắng!'}</p>${teams()}<p>${sub}</p>`+(ms.length?`<h3>Nên xem lại</h3><div class="r" style="margin:0 0 1em">${ms.map(g=>`<button class="b o" data-g="${g}">${S.find(s=>s.id===g).dataset.t}</button>`).join('')}</div>`:'')+`<div class="r"><button class="b" id="g0">Chơi lại</button><button class="b o" id="g1">Đổi cách chơi</button><button class="b o" data-g="luyen-tap">Sang phần luyện tập</button></div></div></div>`;};
+const draw=()=>{cv=null;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';if(GAME.kind==='lat')return drawLat();
+ if(!G.on){gx.innerHTML=intro(KD.rule);return;}
+ if(G.on===2){gx.innerHTML=fin(KD.board(),KD.val,`Đúng ${G.ok}/${G.n} câu.`);return;}
+ const q=G.q,d=G.pick!==null;
+ gx.innerHTML=teams()+`<div class="two eq top"><div>${KD.board()}</div><div id="gp">`+(!q?`<h3>${G.np>1?'Lượt của '+G.T[G.k].n:'Chọn mức câu hỏi'}</h3><div class="r" style="margin:0 0 .8em">${LV.map((t,i)=>opt(i,GAME.kind==='chiem'?G.lv:-1,'lv',KD.lv(i))).join('')}</div>${KD.pre()}`:`<div class="tb" ${G.tm?'':'hidden'}><i id="gt" style="width:${G.tm?G.left/G.tm*100:0}%"></i></div><p class="qt"><small style="color:var(--cop)">Câu ${LV[q.l].toLowerCase()}</small><br>${nu(q.q)}</p><div class="op">${q.o.map((j,i)=>`<button data-i="${i}" ${d?'disabled':''} class="${d?(j===0?'g':G.pick===i?'w':''):''}">${i+1}. ${nu(q.c[j])}</button>`).join('')}</div>`+(d?`<div class="fb ${G.got?'g':'w'}" role="status"><b>${G.got?'Đúng!':G.pick<0?'Hết giờ.':'Chưa đúng.'} ${G.msg}</b> ${nu(q.e)}</div><div class="r"><button class="b" id="gn">${GAME.kind==='nap'&&G.got?'Chọn: cất hay chơi tiếp':'Tiếp tục'}</button></div>`:''))+'</div></div>';cv=$('#gc');};
+const start=()=>{fx=[];G={on:1,np:G.np,tm:G.tm,mute:G.mute,k:0,n:0,ok:0,lv:0,T:Array.from({length:G.np},(_,i)=>({n:G.np===1?'Em':NM[i]})),q:null,pick:null,bag:[[],[],[]],miss:[]};if(GAME.kind==='lat'){const P=shf(GAME.pairs.map((_,i)=>i)).slice(0,8);G.C=shf(P.flatMap(i=>[[i,0],[i,1]]));G.up=[];G.won=Array(16).fill(-1);G.sc=Array(G.np).fill(0);G.say='';}else Object.assign(G,KD.start());draw();};
+const askq=(l,c)=>{if(!G.bag[l].length)G.bag[l]=shf(MK[l].map((_,i)=>i));G.q={...MK[l][G.bag[l].pop()](),l,o:shf([0,1,2,3])};if(c!==undefined)G.cell=c;G.pick=null;G.left=G.tm;if(G.fresh)G.fresh=[];beep(420,.08);draw();if(innerWidth<821)$('#gp').scrollIntoView({block:'start'});};
+const ans2=i=>{if(!G.q||G.pick!==null)return;const ok=i>=0&&G.q.o[i]===0;G.pick=i;G.n++;G.got=ok?1:0;if(ok)G.ok++;else{G.miss.push(G.q.g);beep(160,.35);}G.msg=KD.res(ok);draw();const n=$('#gn');n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});};
+const end=()=>{if(KD.over()){G.on=2;[523,659,784].forEach((f,i)=>setTimeout(()=>beep(f,.3),i*150));}};
+/* lật thẻ ghép cặp */
+const drawLat=()=>{if(!G.on){gx.innerHTML=intro(['Có 16 thẻ úp, tạo thành 8 cặp. Mỗi lượt lật hai thẻ.','Hai thẻ khớp nhau thì đội ăn cặp đó và được lật tiếp. Không khớp thì úp lại, đến lượt đội sau.','Khi ăn được cặp, đội phải đọc to và giải thích vì sao hai thẻ khớp nhau.','Hết thẻ là hết trận, đội nhiều cặp nhất sẽ thắng.']);return;}
+ const bd=`<div class="cd">${G.C.map(([p,s],i)=>{const o=G.won[i],u=o>=0||G.up.includes(i);return`<button data-f="${i}" class="${o>=0?'o'+o:u?'up':''}" ${u||G.up.length===2||G.on===2?'disabled':''} ${u?'':`aria-label="Thẻ ${i+1}, đang úp"`}>${u?nu(GAME.pairs[p][s]):'<span class="bk">?</span>'}</button>`;}).join('')}</div>`;
+ if(G.on===2){gx.innerHTML=fin(bd,i=>G.sc[i],`Đã ghép đủ 8 cặp sau ${G.n} lượt lật.`);return;}
+ gx.innerHTML=teams()+`<div class="two top"><div>${bd}</div><div><h3>${G.np>1?'Lượt của '+G.T[G.k].n:'Lật hai thẻ'}</h3>${G.say?`<div class="fb ${G.hit?'g':''}" role="status">${nu(G.say)}</div>`:'<p>Chạm vào hai thẻ bất kì để bắt đầu.</p>'}${G.up.length===2?'<div class="r"><button class="b" id="gu">Úp lại, lượt tiếp theo</button></div>':''}</div></div>`;};
+const flip=i=>{if(G.up.length===2)return;G.up.push(i);beep(440,.08);if(G.up.length===2){G.n++;const[a,b]=G.up;if(G.C[a][0]===G.C[b][0]){G.won[a]=G.won[b]=G.k;G.sc[G.k]++;G.hit=1;G.say=`<b>Khớp!</b> ${GAME.pairs[G.C[a][0]][2]}`;G.up=[];beep(660,.2);setTimeout(()=>beep(880,.25),130);if(G.won.every(v=>v>=0))G.on=2;}else{G.hit=0;G.say='<b>Không khớp.</b> Ghi nhớ vị trí hai thẻ này rồi úp lại.';beep(180,.25);}}draw();};
+gx.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;if(D.np){G.np=+D.np;draw();}else if(D.tm){G.tm=+D.tm;draw();}else if(D.lv){if(GAME.kind==='chiem'){G.lv=+D.lv;draw();}else askq(+D.lv);}else if(D.g)go(S.findIndex(s=>s.id===D.g));else if(D.c)askq(G.lv,+D.c);else if(D.f)flip(+D.f);else if(D.i)ans2(+D.i);else if(b.id==='g0')start();else if(b.id==='g1'){init();draw();}
+else if(b.id==='gu'){G.up=[];G.say='';G.k=(G.k+1)%G.np;draw();}else if(b.id==='gb'){G.bank[G.k]+=G.pot;G.pot=0;beep(740,.25);end();if(G.on===1)G.k=(G.k+1)%G.np;draw();}else if(b.id==='gn'){KD.next();G.q=null;G.pick=null;if(GAME.kind!=='nap')end();draw();gx.closest('.s').scrollTop=0;}};
+$('#gs').onclick=()=>{G.mute=!G.mute;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';};
+addEventListener('keydown',e=>{if(cur===GI&&G.on===1&&G.q&&/^[1-4]$/.test(e.key)&&!/INPUT|SELECT/.test(e.target.tagName))ans2(e.key-1);});
+TICK[GI]=dt=>{if(G.on===1&&G.q&&G.tm&&G.pick===null){G.left=Math.max(0,G.left-dt);$('#gt').style.width=G.left/G.tm*100+'%';if(!G.left)return ans2(-1);}if(!cv)return;
+ const k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight,x=cv.getContext('2d');if(cv.width!==Math.round(W*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k);}x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);const B=$$('.uv button',gx),P=i=>[B[i].offsetLeft+B[i].offsetWidth/2,B[i].offsetTop+B[i].offsetHeight/2];
+ for(const f of fx){f.t+=dt*1.5;const a=P(f.a),b=P(f.b),u=Math.min(1,f.t);x.globalAlpha=Math.max(0,Math.min(1,2-f.t));const X=a[0]+(b[0]-a[0])*u,Y=a[1]+(b[1]-a[1])*u;ln(x,[a,[X,Y]],C.y,3);ball(x,X,Y,W*.014+3,C.y);x.globalAlpha=1;}fx=fx.filter(f=>f.t<2);};
+window.TCset=g=>{if(g)G=g;else init();draw();};TCset();}
+/* ===== luyện tập ===== */
+let ans=Q.map(q=>q.d?[null,null,null,null]:null),qi=0;
+const okN=i=>{const q=Q[i],a=ans[i];if(q.o)return a===q.a?1:0;if(q.d)return a.filter((v,j)=>v!==null&&v===q.d[j][1]).length;return a!==null&&Math.abs(a-q.v)<=q.t?1:0;},mx=q=>q.d?4:1,done=i=>Q[i].d?ans[i].every(v=>v!==null):ans[i]!==null;
+const nav=()=>{$('#qn').innerHTML=Q.map((q,i)=>{const c=!done(i)?'':okN(i)===mx(q)?'g':okN(i)?'h':'w';return `<button class="${c}" aria-current="${i===qi}" data-i="${i}" aria-label="Câu ${i+1}${c==='g'?', đúng':c==='w'?', sai':c==='h'?', đúng một phần':''}">${i+1}</button>`;}).join('');$('#sc').textContent=`Đúng ${Q.reduce((t,q,i)=>t+okN(i),0)}/${Q.reduce((t,q)=>t+mx(q),0)} ý`;$('#qp').disabled=!qi;$('#qx').disabled=qi===Q.length-1;};
+const show=()=>{const q=Q[qi],a=ans[qi];let h=`<p class="qt"><b style="color:var(--p)">Câu ${qi+1}.</b> ${nu(q.q)} <small style="color:var(--sea2)">(${q.l})</small></p>`;
+ if(q.o)h+=`<div class="op c2">${q.o.map((t,j)=>`<button data-j="${j}" ${a!==null?'disabled':''} class="${a===null?'':j===q.a?'g':j===a?'w':''}">${'ABCD'[j]}. ${nu(t)}</button>`).join('')}</div>`+(a!==null?`<div class="fb" role="status">${a===q.a?'<b>Đúng.</b> ':'<b>Chưa đúng.</b> '}${nu(q.e)}</div>`:'');
+ else if(q.d)h+=q.d.map((t,j)=>`<div class="ds"><span>${'abcd'[j]}) ${nu(t[0])}</span><div class="op">${[1,0].map(v=>`<button data-r="${j}" data-v="${v}" ${a[j]!==null?'disabled':''} class="${a[j]===null?'':v===t[1]?'g':v===a[j]?'w':''}">${v?'Đúng':'Sai'}</button>`).join('')}</div>${a[j]!==null?`<small>${nu(t[2])}</small>`:''}</div>`).join('');
+ else h+=`<form class="r" id="sf"><label for="iv">Đáp số</label><input class="in" id="iv" inputmode="decimal" autocomplete="off" ${a!==null?`disabled value="${String(a).replace('.',',')}"`:''}><span>${q.u}</span><button class="b" ${a!==null?'disabled':''}>Kiểm tra</button></form>`+(a!==null?`<div class="fb ${okN(qi)?'g':'w'}" role="status"><b>${okN(qi)?'Đúng.':'Chưa đúng, đáp số '+String(q.v).replace('.',',')+'.'}</b> ${nu(q.e)}</div>`:'');
+ $('#qb').innerHTML=h;const f=$('#sf');if(f)f.onsubmit=e=>{e.preventDefault();const v=parseFloat($('#iv').value.replace(/\s/g,'').replace(',','.'));if(!isNaN(v)){ans[qi]=v;show();}};nav();};
+$('#qb').onclick=e=>{const b=e.target.closest('.op button');if(!b||b.disabled)return;if(b.dataset.r)ans[qi][b.dataset.r]=+b.dataset.v;else ans[qi]=+b.dataset.j;show();};
+$('#qn').onclick=e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.i;show();}};$('#qp').onclick=()=>{qi--;show();};$('#qx').onclick=()=>{qi++;show();};$('#rs').onclick=()=>{ans=Q.map(q=>q.d?[null,null,null,null]:null);qi=0;show();};show();
+/* ===== chạy ===== */
+let last=performance.now();const loop=t=>{const dt=Math.max(0,Math.min(.05,(t-last)/1000));last=t;TICK[cur]?.(dt);requestAnimationFrame(loop);};
+const hot=window.claude?.hot,boot=d=>{if(d?.ans?.length===Q.length){ans=d.ans;qi=d.qi|0;show();}if(d?.G)TCset(d.G);if(location.hash)byHash();ui();requestAnimationFrame(loop);};
+hot?.snapshot?.(()=>({ans,qi,G}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script></body></html>

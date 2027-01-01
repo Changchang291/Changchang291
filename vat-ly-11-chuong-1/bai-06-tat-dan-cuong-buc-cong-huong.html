@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài giảng Bài 6 Tắt dần, cưỡng bức, cộng hưởng</title>
+<meta name="claude:search" content="Bài giảng điện tử Bài 6 Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng, Vật lí 11, dạng trình chiếu lật từng trang. Có mô phỏng dao động tắt dần với độ cản khác nhau, dao động cưỡng bức, đường cong cộng hưởng và các ví dụ cộng hưởng có lợi, có hại. Có infographic che từ khoá, bài mẫu giải từng bước, trò chơi Giữ nhịp cây cầu cho 1 đến 4 đội và 17 câu tự chấm. Nền xanh cổ vịt đậm, điểm nhấn cam đồng.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--sea:#07424d;--sea2:#0d6472;--mist:#e1f2f2;--cop:#ffb44a;--ink:#06242b;--p:#d42a36;--n:#2766ba;--line:#b5d6d8;--ok:#0d7350;--no:#b8261b}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--sea);color:var(--ink);font:500 clamp(16px,min(1.45vw,2.55vh),30px)/1.45 'Be Vietnam Pro',Arial,sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+main{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:#fff;display:flex}
+.s>div{margin:auto;width:100%;max-width:min(1700px,170vh);padding:clamp(18px,3.2vh,44px) max(16px,3.4vw)}
+.s.d{background:var(--sea);color:#fff}.s.k{background:var(--mist)}.s.y{background:var(--cop)}
+h1,h2,h3{font-family:Lexend,Arial,sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,84px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,min(2.9vw,5.2vh),58px);line-height:1.12;font-weight:700;margin-bottom:.45em;color:var(--sea)}.d h2{color:#fff}
+h3{font-size:1.2em;line-height:1.25;color:var(--sea);margin-bottom:.3em}.d h3{color:var(--cop)}
+p{margin:0 0 .6em;text-wrap:pretty}ul{margin:0;padding-left:1.15em}li{margin-bottom:.35em}
+sup,sub{font-size:.68em;line-height:0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}.two.eq{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,32px)}
+.st{background:#042a32;border-radius:14px;overflow:hidden}.st canvas{display:block;width:100%;touch-action:pan-x pan-y}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}.d :focus-visible,footer :focus-visible{outline-color:#fff}
+.b{min-height:46px;padding:.4em 1em;border:0;border-radius:10px;background:var(--sea);color:#fff;font-weight:700}.b:hover{background:var(--sea2)}
+.d .b,.b.y{background:var(--cop);color:var(--ink)}.d .b:hover,.b.y:hover{background:#ffca7f}
+.b.o{background:#fff;color:var(--sea);box-shadow:inset 0 0 0 2px var(--sea)}.d .b.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #7fb9c0}
+.b[aria-pressed=true]{background:var(--p);color:#fff;box-shadow:none}.d .b[aria-pressed=true]{background:#fff;color:var(--sea);box-shadow:none}
+.b:disabled{opacity:.45;cursor:default}
+.r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:.7em}
+input[type=range]{accent-color:var(--p);height:44px;flex:1 1 180px;width:100%}.d input[type=range]{accent-color:var(--cop)}
+.n{white-space:nowrap}.az{display:inline-block;vertical-align:middle;font-size:.62em;line-height:1.08;text-align:right;margin-right:1px}.az i{display:block;font-style:normal}
+.P{color:var(--p)}.N{color:var(--n)}.nw{white-space:nowrap}
+.big{font:800 2.1em/1.15 Lexend,Arial,sans-serif;color:var(--sea);display:block}.d .big{color:var(--cop)}
+.f{font:700 1.5em/1.35 Lexend,Arial,sans-serif;color:var(--sea);background:var(--mist);border-radius:12px;padding:.4em .7em;margin:0 0 .5em}
+.k .f{background:#fff}
+table{border-collapse:collapse;width:100%}td,th{border-top:2px solid var(--line);padding:.4em .6em .4em 0;text-align:left}tr:first-child>*{border-top:0}
+small{font-size:max(14px,.78em)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.7em}.num b{display:block;font:800 1.7em/1.1 Lexend,Arial,sans-serif}.num span{font-size:max(14px,.85em)}
+/* bìa */
+.cov{position:relative}.cov>canvas{position:absolute;inset:0;width:100%;height:100%}.cov>div{position:relative;margin:auto auto 0;pointer-events:none}.cov .b{pointer-events:auto}
+.cov p{max-width:34em;font-size:1.12em}
+/* mở từng phần */
+.rv{border:0;border-radius:14px;background:var(--mist);padding:1em 1.1em;text-align:left;display:flex;flex-direction:column;gap:.5em;font-weight:500}
+.k .rv{background:#fff}.rv strong{font:700 1.2em/1.25 Lexend,Arial,sans-serif;color:var(--sea)}
+.rv .a{visibility:hidden}.rv.on .a{visibility:visible}.rv .t{font-weight:700;color:var(--p)}.rv.on .t{display:none}.rv svg{width:100%;display:block}
+.op{display:grid;gap:10px;margin-top:.6em}.op button{min-height:50px;text-align:left;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:.55em .9em;font-weight:600}
+.op button:hover:not(:disabled){border-color:var(--sea)}.op button:disabled{cursor:default}.op .g{background:var(--ok);border-color:var(--ok);color:#fff}.op .w{background:var(--no);border-color:var(--no);color:#fff}
+.fb{margin-top:.7em;padding:.6em .9em;border-radius:12px;background:var(--mist)}.fb:empty{display:none}.fb.g{background:var(--ok);color:#fff}.fb.w{background:var(--no);color:#fff}.k .fb:not(.g,.w){background:#fff}
+/* thanh khối lượng */
+.bar{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:.2em .8em;align-items:center;margin-bottom:.8em}.bar>i{display:block;height:2em;border-radius:6px;min-width:2px}.bar span{grid-column:2;font-size:.9em}
+.cnt label{white-space:nowrap}.cnt{display:grid;grid-template-columns:5.8em 48px minmax(0,1fr) 48px 2.4em;gap:8px;align-items:center;font-weight:700}.cnt button{height:48px;border:0;border-radius:10px;font-size:1.4em;background:var(--cop);color:var(--ink);font-weight:700}.cnt output{font:800 1.5em Lexend,Arial,sans-serif;text-align:right}
+.sym{font:800 clamp(64px,7vw,130px)/1 Lexend,Arial,sans-serif}.sym .az{font-size:.44em;line-height:1.15}
+.iso{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.iso div{background:#fff;border-radius:14px;padding:.8em;text-align:center}.iso svg{height:clamp(110px,22vh,260px);max-width:100%}
+/* infographic */
+.ig{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink)}
+.ig header{background:var(--sea);color:#fff;padding:1em 1.4em .4em}.ig header h2{color:#fff;margin:0 0 .2em}.ig header p{margin:0}.ig svg text{font:700 19px 'Be Vietnam Pro',Arial,sans-serif}
+.ig .ob{background:var(--sea2);color:#fff;padding:.8em 1.4em}.ig .ob b.h{color:var(--cop);display:block}
+.ig .bd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1em 2em;padding:1.1em 1.4em}
+.ig .wr{background:var(--cop);padding:.9em 1.4em}.ig .wr ul{columns:2;column-gap:2.4em}.ig .wr li{break-inside:avoid}.ig p{margin-bottom:.35em}
+.ig .f{font-size:1.25em}.ig .sym{font-size:4.6em}
+u{text-decoration:none}.hide u{background:#06242b;color:transparent!important;border-radius:5px;cursor:pointer}.hide u *{color:transparent!important}.hide u.on,.hide u.on *{background:none;color:inherit!important}
+/* bài mẫu, luyện tập */
+ol.sp{list-style:none;margin:0;padding:0}ol.sp li{background:#fff;border-radius:12px;padding:.6em 1em;margin-bottom:.5em}ol.sp b{color:var(--p)}
+.qn{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8em}.qn button{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700}.qn button[aria-current=true]{border-color:var(--sea);box-shadow:0 0 0 2px var(--sea)}.qn .g{background:var(--ok);color:#fff}.qn .w{background:var(--no);color:#fff}.qn .h{background:var(--cop)}
+.qt{font-size:1.2em;font-weight:600;line-height:1.4}.op.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5em 1em;align-items:center;border-top:2px solid var(--line);padding:.5em 0}.ds .op{grid-template-columns:repeat(2,84px);margin:0}.ds .op button{text-align:center;padding:0}.ds small{grid-column:1/-1;font-size:.9em}
+.in{width:150px;min-height:48px;border:2px solid var(--sea);border-radius:10px;background:#fff;padding:4px 12px;font-weight:700;font-size:1.15em}
+/* trò chơi */
+.tm{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:.6em}.tm div{flex:1 1 110px;background:var(--sea2);border-radius:12px;padding:.35em .8em;border:3px solid transparent}.tm .on{border-color:var(--cop)}.tm b{display:block;font:800 1.5em/1.1 Lexend,Arial,sans-serif}
+.tb{height:10px;border-radius:9px;background:var(--sea2);overflow:hidden;margin-bottom:.6em}.tb i{display:block;height:100%;background:var(--cop)}
+.ar{position:relative;background:#042a32;border-radius:14px;overflow:hidden;min-height:clamp(250px,42vh,520px);display:grid;padding:14px}.ar canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tg{width:58%;margin-left:auto;display:grid;gap:10px;grid-auto-rows:1fr}.tg button{border:3px solid #7fb9c0;border-radius:999px;background:var(--sea);color:#fff;font-weight:700;padding:.3em 1.2em;min-height:50px;text-align:left}.tg button:hover:not(:disabled){background:var(--sea2);border-color:var(--cop)}.tg button:disabled{cursor:default}.tg .g{background:var(--ok);border-color:#8dffc0}.tg .w{background:var(--no);border-color:#ff9c9c}
+.d .fb:not(.g,.w){background:var(--sea2)}@media(max-width:820px){.tg{width:70%}.tg button{border-radius:16px;padding:.3em .8em}}
+/* thanh điều khiển */
+#nt{background:var(--cop);padding:10px max(16px,3.4vw);max-height:34vh;overflow:auto}#nt p{margin:0}
+footer{background:#042a32;color:#fff;display:flex;gap:8px;padding:7px 12px;align-items:center;font-size:16px;border-top:4px solid var(--sea2)}
+footer button,footer select{min-height:44px;border:0;border-radius:10px;background:var(--sea2);color:#fff;font-weight:600;padding:0 14px}footer select{flex:1 1 60px;max-width:460px}#nx{background:var(--cop);color:var(--ink)}#pg{margin-right:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:inherit;font-weight:700}
+@media(max-width:820px){.s>div{margin-block:0}.cov>div{margin-top:auto}.two,.two.eq,.three,.ig .bd,.op.c2{grid-template-columns:minmax(0,1fr)}.ig .wr ul{columns:1}#fs{display:none}.iso{gap:8px}.iso div{padding:.5em .2em;font-size:14px}.iso svg{height:90px}.num b{font-size:1.4em}.rv .a{visibility:visible}.rv .t{display:none}.cnt{grid-template-columns:5.5em 44px minmax(0,1fr) 44px 2em}}
+@media(max-width:480px){#nb{font-size:0;padding:0 12px}#nb::after{content:"Gợi ý";font-size:15px}#pg{display:none}footer button{padding:0 11px}}
+.bx{background:var(--mist);border-radius:14px;padding:.8em 1.1em;margin-bottom:.8em}.bx p{margin-bottom:.3em}
+.pt{font-weight:700;font-size:1.2em}.pt .n{margin-inline:.1em}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3em .9em;align-items:center;border-top:2px solid var(--line);padding:.4em 0}.cl:first-child{border-top:0}.cl .r{margin:0;gap:6px;flex-wrap:nowrap}.cl button{min-height:44px;padding:0 .7em;border:2px solid var(--line);border-radius:10px;background:#fff;font-weight:600;font-size:max(14px,.86em)}.cl .g{background:var(--ok);border-color:var(--ok);color:#fff}.cl .w{background:var(--no);border-color:var(--no);color:#fff}
+.lv{display:grid;white-space:nowrap;grid-template-columns:4.3em minmax(0,1fr) 3.4em;gap:.3em .7em;align-items:center;margin-bottom:.5em;font-weight:700}.lv i{display:block;height:1.7em;border-radius:6px;transition:width .3s}.lv output{text-align:right}
+.uv{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,.8vw,14px);background:#042a32;border-radius:14px;padding:clamp(8px,1vw,18px);max-width:88vh;margin-inline:auto}.uv canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.uv button{aspect-ratio:1;border:0;border-radius:50%;padding:0;font-weight:700;background:radial-gradient(circle at 34% 30%,#7fb9c0,#2b7f8c 60%);color:#fff}.uv button:hover:not(:disabled){box-shadow:0 0 0 4px var(--cop)}.uv button:disabled{cursor:default}.uv .se{box-shadow:0 0 0 4px var(--cop)}.uv .x{background:#123b43;color:#5d8a91}
+.o0{background:#ffb44a!important;color:#06242b!important}.o1{background:#6fb0ff!important;color:#06242b!important}.o2{background:#ff9ccb!important;color:#06242b!important}.o3{background:#8dffc0!important;color:#06242b!important}.tm .on{box-shadow:inset 0 0 0 2px var(--cop)}.tm span{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-right:.4em}
+@keyframes pop{from{transform:scale(.4)}}.uv .nw2{animation:pop .5s}@media(prefers-reduced-motion:reduce){.uv .nw2{animation:none}}
+#gx .op{gap:8px}#gx .op button:not(.g,.w){color:var(--ink)}
+.tm b{white-space:nowrap}@media(max-width:820px){.tm b{font-size:1em}.cl{grid-template-columns:minmax(0,1fr)}}
+
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;font-size:.9em;margin:0 .15em}.fr i{font-style:normal;padding:0 .25em}.fr i+i{border-top:2px solid}
+.ve{position:relative;display:inline-block}.ve::before{content:"→";position:absolute;left:50%;top:-.5em;transform:translateX(-50%);font-size:.72em;line-height:1;font-weight:400}
+.op button .fr,.qt .fr,.fb .fr{font-size:.86em}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,.8vw,14px)}.cd button{min-height:clamp(64px,13vh,130px);border:0;border-radius:12px;padding:.3em .4em;font-weight:700;font-size:max(13px,.82em);line-height:1.25;background:#2b7f8c;color:#fff;overflow-wrap:break-word}.cd button:hover:not(:disabled){box-shadow:0 0 0 4px var(--cop)}.cd .up{background:#fff;color:var(--ink)}.cd .bk{font:800 1.6em Lexend,Arial,sans-serif}.cd button:disabled{cursor:default}
+.ln{position:relative;height:clamp(44px,8.4vh,84px);background:#042a32;border-radius:12px;margin-bottom:10px;display:grid;grid-template-columns:repeat(21,minmax(0,1fr));overflow:hidden}.ln i{border-right:1px solid #ffffff1f}.ln i.bn{background:#ffb44a40}.ln i:last-of-type{background:repeating-conic-gradient(#fff 0 25%,#06242b 0 50%) 0 0/14px 14px}.ln b{position:absolute;top:50%;width:clamp(28px,5.4vh,54px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);transition:left .7s;font:800 1.1em Lexend,Arial,sans-serif}
+.tk{display:flex;gap:14px;height:clamp(190px,38vh,420px)}.tk div{flex:1;position:relative;background:#042a32;border-radius:12px;overflow:hidden;display:flex;align-items:flex-end}.tk i{display:block;width:100%;transition:height .6s}.tk s{position:absolute;inset:auto 0;text-decoration:none;width:100%;opacity:.45;transition:height .6s,bottom .6s;background:repeating-linear-gradient(45deg,#fff 0 6px,transparent 6px 12px)}.tk b{position:absolute;top:8px;left:0;right:0;text-align:center;text-shadow:0 1px 3px #000}
+.sl{font-weight:600;display:block;margin-top:.5em}.sl b{color:var(--p)}.d .sl b{color:var(--cop)}
+.tw{overflow-x:auto}.tw td,.tw th{padding:.3em .5em;text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:820px){.cd button{min-height:60px;font-size:12.5px;padding:2px}}
+@media(prefers-reduced-motion:reduce){.ln b,.tk i,.tk s{transition:none}}
+
+.rv{color:var(--ink);cursor:pointer}.rv .z{display:none;line-height:1.65}.rv.on .z{display:block}.rv .z strong{font-size:1.08em}
+div.rv .t{display:block!important}div.rv.on .t{display:none!important}
+</style></head><body>
+<main id="m" tabindex="-1">
+
+<section class="s d cov" id="mo-dau" data-t="Mở đầu" data-n="Gợi ý chia 2 tiết: tiết 1 tới “Dao động cưỡng bức”, tiết 2 là phần còn lại. Chuyển trang bằng phím mũi tên hoặc bút trình chiếu."><canvas id="c0" aria-hidden="true"></canvas><div>
+<p><b>Team Vật lí cô Chang Chang</b><br>Vật lí 11, Chương I Dao động</p>
+<h1 style="font-size:clamp(32px,4.1vw,74px)">Bài 6. Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng</h1>
+<p style="margin-top:.7em">Một giọng hát làm vỡ ly thuỷ tinh, một đoàn quân đi đều làm gãy cầu. Chuyện đó có thể xảy ra không?</p>
+<div class="r"><button class="b" data-go="khoi-dong">Vào bài học</button><button class="b o" data-go="infographic">Infographic tóm tắt</button><button class="b o" data-go="tro-choi">Trò chơi</button><button class="b o" data-go="luyen-tap">Luyện tập</button></div></div></section>
+
+<section class="s d" id="khoi-dong" data-t="Khởi động: đẩy xích đu" data-n="7 phút. Cho thử ba nhịp đẩy. Học sinh mô tả nhịp nào làm xích đu lên cao nhất dù lực đẩy như nhau."><div>
+<h2>Cùng một lực đẩy, nhịp nào đưa xích đu lên cao nhất?</h2>
+<div class="two">
+<div class="st"><canvas id="c1" aria-label="Xích đu được đẩy với ba nhịp khác nhau"></canvas></div>
+<div><div id="s1"></div><p id="t1" style="margin-top:.7em;min-height:3em"></p><p>Nên đẩy xích đu</p>
+<div class="op" id="pre"><button data-v="0">càng nhanh càng tốt</button><button data-v="0">càng chậm càng tốt</button><button data-v="1">đúng nhịp dao động của xích đu</button></div><div class="fb" role="status"></div>
+</div></div>
+</div></section>
+
+<section class="s d" id="tat-dan" data-t="Dao động tắt dần" data-n="10 phút. Tăng độ cản từ từ. Hỏi: năng lượng mất đi đã thành gì?"><div>
+<h2>Có lực cản, biên độ giảm dần</h2>
+<div class="two">
+<div class="st"><canvas id="c2" aria-label="Đồ thị li độ của dao động tắt dần với độ cản thay đổi"></canvas></div>
+<div>
+<label class="sl" for="b2">Độ cản của môi trường <b id="b2-o"></b></label><input type="range" id="b2" min="0" max="10" value="2" step="1">
+<p id="t2" style="margin-top:.6em;min-height:3em"></p><p><b>Dao động tắt dần</b>: biên độ giảm dần theo thời gian.</p><p><b>Nguyên nhân</b>: lực ma sát và lực cản sinh công âm, <b>cơ năng</b> chuyển dần thành <b>nhiệt năng</b>.</p><p>Lực cản càng lớn, tắt càng nhanh.</p></div></div>
+</div></section>
+
+<section class="s" id="ung-dung" data-t="Tắt dần: muốn hay không muốn?" data-n="6 phút. Yêu cầu học sinh nói rõ lí do chứ không chỉ chọn."><div>
+<h2>Lúc nào ta muốn dao động tắt thật nhanh?</h2>
+<div class="two eq top"><div><div id="so3"></div></div><div><div class="bx"><h3>Bộ giảm xóc</h3><p>Lò xo làm xe êm, còn pít-tông trong dầu làm dao động <b>tắt nhanh</b>, xe không nhún nhảy mãi sau khi qua ổ gà.</p></div><div class="bx"><h3>Cửa tự khép</h3><p>Bản lề có dầu giúp cửa khép lại từ từ, không đập qua đập lại.</p></div><div class="bx"><h3>Đồng hồ quả lắc</h3><p>Ngược lại, phải bù năng lượng (bằng lò xo, pin hay quả tạ) để dao động <b>không tắt</b>.</p></div></div></div>
+</div></section>
+
+<section class="s d" id="cuong-buc" data-t="Dao động cưỡng bức" data-n="11 phút. Cho quan sát giai đoạn đầu lộn xộn rồi ổn định. Đếm nhịp để thấy vật dao động theo tần số của ngoại lực."><div>
+<h2>Vật phải dao động theo nhịp của ngoại lực</h2>
+<div class="two">
+<div class="st"><canvas id="c4" aria-label="Con lắc lò xo treo vào tay quay, chịu ngoại lực tuần hoàn"></canvas></div>
+<div>
+<label class="sl" for="f4">Tần số ngoại lực f = <b id="f4-o"></b></label><input type="range" id="f4" min="0.2" max="2" value="0.6" step="0.1">
+<p id="t4" style="margin-top:.6em;min-height:4.4em"></p><p><b>Dao động cưỡng bức</b>: dao động dưới tác dụng của ngoại lực biến thiên tuần hoàn. Khi ổn định:</p><ul><li><b>Tần số</b> bằng tần số ngoại lực.</li><li><b>Biên độ</b> phụ thuộc biên độ ngoại lực, lực cản và <b>độ chênh lệch</b> giữa f và f_(0).</li></ul></div></div>
+</div></section>
+
+<section class="s d" id="cong-huong" data-t="Hiện tượng cộng hưởng" data-n="11 phút. Dò tần số để tìm đỉnh. Sau đó tăng lực cản, hỏi đỉnh thay đổi thế nào."><div>
+<h2>Khi f = f₀, biên độ tăng vọt</h2>
+<div class="two">
+<div class="st"><canvas id="c5" aria-label="Đường cong biên độ dao động cưỡng bức theo tần số ngoại lực"></canvas></div>
+<div>
+<label class="sl" for="f5">Tần số ngoại lực f = <b id="f5-o"></b></label><input type="range" id="f5" min="0.2" max="2" value="0.5" step="0.05">
+<label class="sl" for="d5">Lực cản <b id="d5-o"></b></label><input type="range" id="d5" min="1" max="10" value="2" step="1">
+<p id="t5" style="margin-top:.5em;min-height:3em"></p><p><b>Cộng hưởng</b>: biên độ dao động cưỡng bức đạt <b>cực đại</b> khi tần số ngoại lực bằng <b>tần số riêng f_(0)</b> của hệ.</p><p>Lực cản càng nhỏ, đỉnh càng <b>cao và nhọn</b>.</p></div></div>
+</div></section>
+
+<section class="s k" id="loi-hai" data-t="Cộng hưởng có lợi, có hại" data-n="7 phút. Chia lớp hai phe “có lợi” và “có hại”, mỗi phe nêu thêm ví dụ."><div>
+<h2>Cộng hưởng: bạn hay thù?</h2>
+<div class="two eq top"><div><h3>Sắp vào đúng nhóm</h3><div id="so6"></div></div><div><div class="bx" style="background:#fff"><h3>Cách tránh cộng hưởng có hại</h3><ul><li>Thay đổi khối lượng hoặc độ cứng để f_(0) <b>khác xa</b> tần số ngoại lực.</li><li>Tăng lực cản: lắp bộ giảm chấn.</li><li>Thay đổi tần số ngoại lực: không đi đều bước qua cầu.</li></ul></div><div class="bx" style="background:#fff"><h3>Toà nhà Taipei 101</h3><p>Quả cầu thép khoảng 660 tấn treo ở gần đỉnh, dao động ngược với toà nhà để giảm rung lắc khi có gió bão.</p></div></div></div>
+</div></section>
+
+<section class="s k" id="phan-biet" data-t="Phân biệt ba loại dao động" data-n="5 phút. Che bảng, gọi học sinh điền."><div>
+<h2>Ba loại dao động khác nhau ở đâu?</h2>
+<div class="tw"><table><tr><th></th><th>Tự do</th><th>Tắt dần</th><th>Cưỡng bức (đã ổn định)</th></tr><tr><th>Lực tác dụng</th><td>Chỉ có nội lực</td><td>Nội lực và lực cản</td><td>Có thêm ngoại lực tuần hoàn</td></tr><tr><th>Biên độ</th><td>Không đổi, do cách kích thích</td><td>Giảm dần</td><td>Không đổi, phụ thuộc ngoại lực, lực cản, f − f_(0)</td></tr><tr><th>Tần số</th><td>Tần số riêng f_(0)</td><td>Gần bằng f_(0) nếu cản nhỏ</td><td>Bằng tần số ngoại lực f</td></tr><tr><th>Ví dụ</th><td>Con lắc khi bỏ qua ma sát</td><td>Giảm xóc xe máy</td><td>Thân xe rung khi máy nổ</td></tr></table></div>
+</div></section>
+
+<section class="s k" id="infographic" data-t="Infographic tóm tắt" data-n="5 phút. Bật chế độ che từ khoá, gọi lần lượt từng em mở một ô."><div>
+<div class="r" style="margin:0 0 .7em"><button class="b" id="hd">Che từ khoá để tự nhớ</button><span id="ht" hidden>Chạm vào từng ô đen để mở.</span></div>
+<div class="ig" id="ig"><header><h2>Tắt dần, cưỡng bức, cộng hưởng</h2><p>Lực cản làm biên độ <u>giảm dần</u>; ngoại lực tuần hoàn buộc vật dao động theo <u>nhịp của nó</u>.</p><svg id="traj" viewBox="0 0 1120 270" style="width:100%;display:block" role="img" aria-label="Đồ thị tắt dần và đường cong cộng hưởng"></svg></header>
+<div class="ob three"><div><b class="h">Tắt dần</b><u>Biên độ</u> giảm dần do <u>lực cản</u>, cơ năng thành <u>nhiệt năng</u>.</div><div><b class="h">Cưỡng bức</b>Tần số bằng tần số <u>ngoại lực</u>.</div><div><b class="h">Cộng hưởng</b>Biên độ <u>cực đại</u> khi <u>f = f_(0)</u>.</div></div>
+<div class="bd"><div><h3>Biên độ cưỡng bức</h3><p>Phụ thuộc <u>biên độ ngoại lực</u>, <u>lực cản</u>, độ lệch f và f_(0)</p></div><div><h3>Lực cản nhỏ</h3><p>Đỉnh cộng hưởng <u>cao và nhọn</u></p></div><div><h3>Giảm xóc</h3><p>Ứng dụng của dao động <u>tắt dần</u></p></div>
+<div><h3>Có lợi</h3><p><u>Hộp đàn</u>, dò đài, chụp cộng hưởng từ</p></div><div><h3>Có hại</h3><p>Rung lắc <u>cầu, nhà cao tầng, máy móc</u></p></div><div><h3>Phòng tránh</h3><p>Làm <u>f_(0)</u> khác xa f, tăng <u>lực cản</u></p></div></div>
+<div class="wr"><h3>Dễ nhầm</h3><ul><li>Dao động cưỡng bức ổn định có tần số của ngoại lực, không phải tần số riêng.</li><li>Cộng hưởng chỉ xảy ra với dao động cưỡng bức.</li><li>Tăng lực tác dụng mà sai nhịp thì biên độ vẫn nhỏ.</li><li>Dao động tắt dần không phải dao động điều hoà.</li></ul></div></div>
+</div></section>
+
+<section class="s k" id="bai-mau" data-t="Bài mẫu giải từng bước" data-n="10 đến 15 phút. Cho học sinh làm nháp mỗi bài khoảng 2 phút trước khi mở bước đầu."><div>
+<h2>Bài mẫu: nghĩ trước, rồi mở từng bước</h2><div class="r" id="xt" style="margin:0 0 .8em"></div><p class="qt" id="xq"></p><ol class="sp" id="xs"></ol><button class="b" id="xn">Mở bước tiếp theo</button>
+</div></section>
+
+<section class="s d" id="tro-choi" data-t="Trò chơi: Giữ nhịp cây cầu" data-n="15 phút. Chia lớp 2 đến 4 đội. Trước khi chọn cất hay chơi tiếp, cho đội bàn nhau 10 giây. Phím 1 đến 4 để chọn đáp án."><div>
+<div style="display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;margin-bottom:.5em"><h2 style="margin:0">Giữ nhịp cây cầu</h2><button class="b o" id="gs">Tắt tiếng</button></div><div id="gx"></div>
+</div></section>
+
+<section class="s" id="luyen-tap" data-t="Luyện tập 17 câu" data-n="Câu 1 đến 10 trắc nghiệm, câu 11 và 12 đúng sai, câu 13 đến 17 trả lời ngắn. Câu 17 dành cho học sinh khá giỏi. Kết quả mất khi tải lại trang."><div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between"><h2 style="margin-bottom:.3em">Luyện tập</h2><span><b id="sc"></b> &nbsp;<button class="b o" id="rs">Làm lại từ đầu</button></span></div>
+<div class="qn" id="qn"></div><div id="qb"></div><div class="r"><button class="b o" id="qp">Câu trước</button><button class="b" id="qx">Câu tiếp</button></div>
+</div></section>
+
+<section class="s y" id="ve-nha" data-t="Vận dụng và về nhà" data-n="5 phút giao nhiệm vụ. Câu hỏi cuối dẫn sang bài sau."><div>
+<h2>Vận dụng: chống rung</h2>
+<div class="two eq top"><div><p><b>Dự án nhóm, trình bày ở tiết sau:</b></p><ul><li>Dựng “toà nhà” bằng thanh tre và bìa, lắc bàn ở nhiều nhịp để tìm tần số cộng hưởng.</li><li>Gắn thêm con lắc giảm chấn vào đỉnh, so sánh độ rung trước và sau.</li><li>Treo nhiều con lắc dài ngắn khác nhau trên một sợi dây ngang, cho một con dao động và xem con nào đáp lại mạnh nhất.</li></ul></div><div><p><b>Về nhà</b></p><ul><li>Che từ khoá trên infographic và tự nhớ lại.</li><li>Làm lại các câu luyện tập còn sai.</li></ul><p style="margin-top:1em"><b>Nghĩ trước cho Bài 7:</b> nếu mỗi chu kì biên độ giảm 3% thì mỗi chu kì cơ năng giảm bao nhiêu phần trăm?</p></div></div>
+</div></section>
+
+</main>
+<div id="nt" hidden></div>
+<footer><button id="pv" aria-label="Trang trước">Trước</button><button id="nx">Tiếp</button><select id="sl" aria-label="Chọn trang"></select><span id="pg"></span><button id="nb" aria-pressed="false">Gợi ý giáo viên</button><button id="fs">Toàn màn hình</button></footer>
+<script>{
+"use strict";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const nu=s=>s.replace(/\[\[(.+?)\/\/(.+?)\]\]/g,'<span class="fr"><i>$1</i><i>$2</i></span>').replace(/~([^~<>]{1,3})~/g,'<span class="ve">$1</span>').replace(/\^\(([^)]*)\)/g,'<sup>$1</sup>').replace(/_\(([^)]*)\)/g,'<sub>$1</sub>');
+const m=$('#m');$$('.s>div',m).forEach(d=>d.innerHTML=nu(d.innerHTML));
+const fmt=(v,d=1)=>{const[a,b]=Math.abs(v).toFixed(d).split('.');const z=!/[1-9]/.test(a+(b||''));return(v<0&&!z?'−':'')+a.replace(/\B(?=(\d{3})+$)/g,' ')+(b?','+b:'');};
+const num=(v,d=3)=>{const s=String(+v.toPrecision(d));return /e/.test(s)?sci(v):fmt(v,(s.split('.')[1]||'').length);};
+const sci=(v,d=2)=>{if(!v)return'0';let e=Math.floor(Math.log10(Math.abs(v))),m=+(v/10**e).toPrecision(d+1);if(Math.abs(m)>=10){m/=10;e++;}return fmt(m,(String(m).split('.')[1]||'').length)+'·10^('+String(e).replace('-','−')+')';};
+const sup=n=>String(n).replace(/[-\d]/g,c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={p:'#f0525c',n:'#5b98ea',y:'#ffb44a',w:'#fff',m:'#93cdd3',bg:'#042a32',mid:'#0d6472',a:'#ff9c9c'};
+/* ===== điều khiển trang ===== */
+const S=$$('.s'),TICK={};let cur=0;
+$('#sl').innerHTML=S.map((s,i)=>`<option value="${i}">${i+1}. ${s.dataset.t}</option>`).join('');
+const ui=()=>{$('#sl').value=cur;$('#pg').textContent=`${cur+1} / ${S.length}`;$('#pv').disabled=!cur;$('#nx').disabled=cur===S.length-1;$('#nt').innerHTML=`<p>${nu(S[cur].dataset.n||"")}</p>`;try{history.replaceState(null,'','#'+S[cur].id);}catch{}};
+const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const f=q||calm||Math.abs(i-cur)>1;cur=i;m.scrollTo({left:i*m.clientWidth,behavior:f?'instant':'smooth'});ui();};
+let st;m.addEventListener('scroll',e=>{if(e.target!==m)return;clearTimeout(st);st=setTimeout(()=>{const i=Math.round(m.scrollLeft/m.clientWidth);if(i!==cur){cur=i;ui();}},140);});
+const roM=new ResizeObserver(()=>m.scrollTo({left:cur*m.clientWidth,behavior:'instant'}));roM.observe(m);
+$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);$('#sl').onchange=e=>go(+e.target.value);
+$$('[data-go]').forEach(b=>b.onclick=()=>go(S.findIndex(s=>s.id===b.dataset.go)));
+$('#nb').onclick=()=>{const n=$('#nt');n.hidden=!n.hidden;$('#nb').setAttribute('aria-pressed',!n.hidden);};
+$('#fs').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen())?.catch?.(()=>{});};
+addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d);}});
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)go(i,1);};addEventListener('hashchange',byHash);
+/* ===== hỗ trợ vẽ ===== */
+const mk=(id,w,h,vh)=>{const c=$(id),x=c.getContext('2d');c.style.aspectRatio=w+'/'+h;c.parentElement.style.cssText+=`;max-width:${(vh*w/h).toFixed(1)}vh;width:100%;margin-inline:auto`;x.fit=()=>{const cw=c.clientWidth,k=Math.min(2,devicePixelRatio||1),W=Math.round(cw*k);if(c.width!==W){c.width=W;c.height=Math.round(W*h/w);}x.setTransform(c.width/w,0,0,c.height/h,0,0);x.s=Math.min(1,cw/w);x.fillStyle=C.bg;x.fillRect(0,0,w,h);};x.pos=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*w/r.width,(e.clientY-r.top)*h/r.height];};return x;};
+const T=(x,s,a,b,o={})=>{const z=Math.min((o.z||17)*1.7,(o.z||17)/(x.s||1));x.font=`600 ${z}px "Be Vietnam Pro",Arial,sans-serif`;x.fillStyle=o.c||C.w;x.textAlign=o.al||'left';x.textBaseline='middle';x.fillText(s,a,b);};
+const dot=(x,a,b,r,c)=>{x.beginPath();x.arc(a,b,r,0,7);x.fillStyle=c;x.fill();};
+const ball=(x,a,b,r,c)=>{dot(x,a,b,r,c);if(r>4)dot(x,a-r*.3,b-r*.32,r*.28,'#ffffff90');};
+const ln=(x,p,c,w=2)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.strokeStyle=c;x.lineWidth=w;x.stroke();};
+/* ===== hỗ trợ cho bài học ===== */
+const cap=s=>s[0].toUpperCase()+s.slice(1),PI=Math.PI,K9=9e9;
+const sim=(id,f)=>{const i=S.findIndex(s=>s.id===id);if(i<0)throw Error('thiếu trang '+id);TICK[i]=f;};
+const R=id=>+$('#'+id).value,O=(id,h)=>{const e=$('#'+id);h=nu(String(h));if(e._h!==h){e._h=h;e.innerHTML=h;}};
+/* vẽ bìa: f(x,W,H,t) ở phần trên trang đầu */
+const cover=f=>{const c=$('#c0'),x=c.getContext('2d');let t=0;x.s=1;TICK[0]=dt=>{const k=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight;if(c.width!==Math.round(W*k)||c.height!==Math.round(H*k)){c.width=Math.round(W*k);c.height=Math.round(H*k);}t+=calm?0:dt;x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);x.save();const h=H*(W<821?.36:.43);x.beginPath();x.rect(0,0,W,h);x.clip();f(x,W,h,t);x.restore();};};
+const arr=(x,a,b,c,d,col,w=5)=>{const L=Math.hypot(c-a,d-b);if(L<2)return;const u=(c-a)/L,v=(d-b)/L,h=Math.min(L*.6,w*3.2);ln(x,[[a,b],[c-u*h*.8,d-v*h*.8]],col,w);x.beginPath();x.moveTo(c,d);x.lineTo(c-u*h-v*h*.55,d-v*h+u*h*.55);x.lineTo(c-u*h+v*h*.55,d-v*h-u*h*.55);x.fillStyle=col;x.fill();};
+const chg=(x,a,b,r,s)=>{ball(x,a,b,r,s>0?C.p:s<0?C.n:'#9aa8aa');if(r<5||!s)return;const k=r*.5,w=Math.max(1.5,r*.17);ln(x,[[a-k,b],[a+k,b]],C.w,w);if(s>0)ln(x,[[a,b-k],[a,b+k]],C.w,w);};
+/* kéo thả các điểm P=[{x,y}] trên khung vẽ */
+const drag=(x,id,P,cb,box=[20,20,740,440])=>{const c=$(id);let k=-1;c.style.touchAction='none';c.style.cursor='grab';const mv=e=>{if(k<0)return;const p=x.pos(e);P[k].x=Math.max(box[0],Math.min(box[2],p[0]));if(!P[k].fy)P[k].y=Math.max(box[1],Math.min(box[3],p[1]));cb?.(k);};
+c.addEventListener('pointerdown',e=>{const p=x.pos(e);let b=70;P.forEach((q,i)=>{const d=Math.hypot(q.x-p[0],q.y-p[1]);if(!q.no&&d<b){b=d;k=i;}});if(k>=0){c.setPointerCapture(e.pointerId);mv(e);}});c.addEventListener('pointermove',mv);for(const t of['pointerup','pointercancel'])c.addEventListener(t,()=>{k=-1;});};
+/* mạch điện */
+const box=(x,a,b,w,h,f,s)=>{x.beginPath();x.roundRect(a-w/2,b-h/2,w,h,6);x.fillStyle=f;x.fill();if(s){x.strokeStyle=s;x.lineWidth=3;x.stroke();}};
+const res=(x,a,b,t,v,o={})=>{box(x,a,b,v?26:84,v?84:26,o.f||C.bg,o.c||C.w);if(t)T(x,t,v?a+(o.dx||24):a,v?b:b-(o.dy||30),{al:v?(o.dx<0?'right':'left'):'center',c:o.c});};
+const bulb=(x,a,b,r,k=0)=>{if(k>0){x.globalAlpha=Math.min(.55,k*.55);dot(x,a,b,r*(1.3+k*1.1),C.y);x.globalAlpha=1;}dot(x,a,b,r,k>0?`rgb(255,${Math.round(150+Math.min(1,k)*80)},${Math.round(60+Math.min(1,k)*90)})`:'#27525b');x.beginPath();x.arc(a,b,r,0,7);x.strokeStyle=C.w;x.lineWidth=3;x.stroke();const q=r*.7;ln(x,[[a-q,b-q],[a+q,b+q]],k>0?'#06242b':C.w,2.5);ln(x,[[a-q,b+q],[a+q,b-q]],k>0?'#06242b':C.w,2.5);};
+/* pin nằm ngang, cực dương bên phải nếu s>0 */
+const bat=(x,a,b,t,s=1,o={})=>{x.fillStyle=C.bg;x.fillRect(a-9,b-8,18,16);ln(x,[[a+8*s,b-26],[a+8*s,b+26]],C.p,4);ln(x,[[a-8*s,b-14],[a-8*s,b+14]],C.n,8);T(x,'+',a+26*s,b-20,{al:'center',c:C.a,z:20});T(x,'−',a-26*s,b-20,{al:'center',c:'#9cc6ff',z:20});if(t)T(x,t,a,b+(o.dy||44),{al:'center'});};
+const met=(x,a,b,n,v,c=C.y)=>{dot(x,a,b,27,C.bg);x.beginPath();x.arc(a,b,27,0,7);x.strokeStyle=c;x.lineWidth=3.5;x.stroke();T(x,n,a,b,{al:'center',c,z:22});if(v)T(x,v,a,b-44,{al:'center',c,z:18});};
+/* hạt chạy dọc đường gấp khúc P, pha u (đơn vị hình), cách nhau g */
+const flow=(x,P,u,g,f)=>{const L=[];let s=0;for(let i=1;i<P.length;i++){const d=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);L.push(d);s+=d;}const n=Math.floor(s/g);g=s/n;for(let j=0;j<n;j++){let d=(((j*g+u)%s)+s)%s,i=0;while(d>L[i]&&i<L.length-1)d-=L[i++];const k=d/L[i];f(P[i][0]+(P[i+1][0]-P[i][0])*k,P[i][1]+(P[i+1][1]-P[i][1])*k);}};
+/* đồ thị trên khung vẽ: trục và hàm đổi toạ độ */
+const axes=(x,b,o)=>{const X=v=>b[0]+(v-(o.x0||0))/(o.x1-(o.x0||0))*b[2],Y=v=>b[1]+b[3]-(v-(o.y0||0))/(o.y1-(o.y0||0))*b[3];for(const v of o.ty||[]){ln(x,[[b[0],Y(v)],[b[0]+b[2],Y(v)]],'#ffffff22',1.5);T(x,num(v),b[0]-8,Y(v),{al:'right',c:C.m,z:15});}for(const v of o.tx||[])T(x,num(v),X(v),b[1]+b[3]+18,{al:'center',c:C.m,z:15});ln(x,[[b[0],b[1]-14],[b[0],b[1]+b[3]],[b[0]+b[2]+10,b[1]+b[3]]],C.w,2.5);T(x,o.ly,b[0]+8,b[1]-14,{c:C.m,z:16});T(x,o.lx,b[0]+b[2]+8,b[1]+b[3]+(o.ld||42),{al:'right',c:C.m,z:16});return[X,Y];};
+/* đường sức của các điện tích điểm Q=[{x,y,q}] */
+const fld=(Q,a,b)=>{let X=0,Y=0;for(const c of Q){const dx=a-c.x,dy=b-c.y,r=Math.hypot(dx,dy)||1;X+=c.q*dx/r**3;Y+=c.q*dy/r**3;}return[X,Y];};
+const lines=(Q,n,W,H)=>{const L=[],pos=Q.some(c=>c.q>0);for(const c of Q){if(pos&&c.q<0&&Q.reduce((s,k)=>s+k.q,0)>=0)continue;const s=Math.sign(c.q),m=Math.round(n*Math.abs(c.q));for(let i=0;i<m;i++){const t=(i+.5)/m*2*PI;let a=c.x+20*Math.cos(t),b=c.y+20*Math.sin(t);const P=[[a,b]];for(let k=0;k<420;k++){const[u,v]=fld(Q,a,b),e=Math.hypot(u,v);if(e<1e-9)break;a+=s*u/e*5;b+=s*v/e*5;P.push([a,b]);if(a<-160||b<-160||a>W+160||b>H+160||Q.some(d=>d!==c&&d.q*c.q<0&&Math.hypot(d.x-a,d.y-b)<18))break;}L.push({P,s});}}return L;};
+const draL=(x,L,c='#ffffffb0')=>{for(const{P,s}of L){ln(x,P,c,2.2);const i=Math.min(P.length-2,Math.max(6,Math.min(24,P.length>>1)));if(P.length<12)continue;const a=P[i],b=P[i+1],u=s*(b[0]-a[0]),v=s*(b[1]-a[1]),h=Math.hypot(u,v)||1;arr(x,a[0]-u/h*8,a[1]-v/h*8,a[0]+u/h*9,a[1]+v/h*9,C.y,4);}};
+/* lò xo nằm ngang từ a tới c ở độ cao b; đứng nếu v; đồ thị hàm f trên đoạn [p,q] */
+const spr=(x,a,b,c,v,col=C.m,n=14,r=13)=>{const P=[],L=c-a,g=(u,w)=>v?[b+w,u]:[u,b+w];P.push(g(a,0),g(a+L*.06,0));for(let i=0;i<n;i++)P.push(g(a+L*(.06+.88*(i+.5)/n),i%2?r:-r));P.push(g(a+L*.94,0),g(c,0));ln(x,P,col,3);};
+const plot=(x,f,p,q,X,Y,c,w=5,n=240)=>{const P=[];for(let i=0;i<=n;i++){const u=p+(q-p)*i/n;P.push([X(u),Y(f(u))]);}ln(x,P,c,w);};
+const dash=(x,P,c,w=2)=>{x.setLineDash([7,6]);ln(x,P,c,w);x.setLineDash([]);};
+/* câu hỏi dự đoán, bảng phân loại, thẻ mở */
+const ask=(id,ok,no)=>{const b=$('#'+id),f=b.nextElementSibling;b.onclick=e=>{const c=e.target.closest('button');if(!c)return;const v=c.dataset.v==='1';$$('button',b).forEach(q=>q.className=q===c?(v?'g':'w'):'');f.className='fb '+(v?'g':'w');f.innerHTML=nu(v?'<b>Đúng.</b> '+ok:'<b>Chưa đúng.</b> '+no);};};
+const clas=(id,opt,L)=>{const b=$('#'+id);b.innerHTML=L.map((q,i)=>`<div class="cl"><span>${nu(q[0])}</span><div class="r">${opt.map((o,j)=>`<button data-i="${i}" data-j="${j}">${nu(o)}</button>`).join('')}</div></div>`).join('');b.onclick=e=>{const c=e.target.closest('button');if(!c)return;$$('button',c.parentNode).forEach(q=>q.className='');c.className=L[c.dataset.i][1]===+c.dataset.j?'g':'w';};};
+const pick=(id,L,f,i0=0)=>{const b=$('#'+id);b.classList.add('r');b.innerHTML=L.map((t,i)=>`<button class="b o" data-i="${i}">${nu(t)}</button>`).join('');const s=i=>{$$('button',b).forEach((q,j)=>q.setAttribute('aria-pressed',i===j));f(i);};b.onclick=e=>{const c=e.target.closest('button');if(c)s(+c.dataset.i);};s(i0);};
+$$('.rv').forEach(b=>{b.onclick=()=>b.classList.add('on');b.onkeydown=e=>{if(e.key==='Enter')b.click();};});
+const rn=a=>a[Math.random()*a.length|0],shf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const mk4=(ok,w,fb=i=>['không đổi','không đủ dữ kiện'][i%2])=>{const s=[ok];let i=1;for(const v of w)if(s.length<4&&!s.includes(v))s.push(v);while(s.length<4&&i<40){const v=fb(i++);if(!s.includes(v))s.push(v);}return s;};
+/* câu lí thuyết: [hỏi, đúng, sai, sai, sai, giải thích, trang cần xem lại] */
+const pool=L=>()=>{const q=rn(L);return{q:q[0],c:q.slice(1,5),e:q[5],g:q[6]};};
+/* câu tính toán: v đáp số, w các đáp số sai hay gặp, u đơn vị */
+const cal=(q,v,w,u,e,g)=>{const f=t=>num(t)+(u?' '+u:'');return{q,c:mk4(f(v),shf(w.map(f)),i=>f(v*[1,1.5,.5,3,.25,5,.2][i%7]*(i>6?i:1))),e,g};};
+/* trục có giá trị âm: kẻ thêm đường 0 */
+const axz=(x,b,o)=>{const r=axes(x,b,o);ln(x,[[b[0],r[1](0)],[b[0]+b[2],r[1](0)]],'#ffffff99',2);return r;};
+const V='#8dffc0',AC='#ff9ccb';
+const block=(x,a,b,w=54,h=46,c='#ffb44a')=>{x.beginPath();x.roundRect(a-w/2,b-h/2,w,h,7);x.fillStyle=c;x.fill();x.strokeStyle='#fff';x.lineWidth=2;x.stroke();};
+const wall=(x,a,b,h)=>{x.fillStyle='#5f7f86';x.fillRect(a-12,b-h/2,12,h);};
+/* ===== nội dung bài 6 ===== */
+const f0=1,amp=(f,c)=>1/Math.sqrt((1-f*f)**2+(c*f)**2);
+cover((x,W,h,t)=>{const y=h*.5,P=[];for(let i=0;i<=220;i++){const u=i/220;P.push([W*.36+u*W*.64,y-h*.42*Math.exp(-u*2.6)*Math.cos(u*42-t*3)]);}const E=[],F=[];for(let i=0;i<=60;i++){const u=i/60;E.push([W*.36+u*W*.64,y-h*.42*Math.exp(-u*2.6)]);F.push([W*.36+u*W*.64,y+h*.42*Math.exp(-u*2.6)]);}ln(x,E,'#ffffff44',2);ln(x,F,'#ffffff44',2);ln(x,P,'#ffb44a',5);});
+{const x=mk('#c1',760,470,62);let m=1,t=0,g=0,v=0;const fs=[.45,1,1.9],L=300,w0=1.9;pick('s1',['Đẩy chậm','Đẩy đúng nhịp','Đẩy quá nhanh'],i=>{m=i;g=v=0;t=0;O('t1',['Đẩy chưa đúng lúc, xích đu chỉ nhích nhẹ.','Mỗi lần đẩy đều cùng chiều chuyển động: lên cao dần.','Có lúc đẩy ngược chiều chuyển động, xích đu không lên được.'][i]);},1);sim('khoi-dong',dt=>{x.fit();const n=4;for(let i=0;i<n;i++){const h=dt/n;t+=h;const F=.13*Math.cos(fs[m]*w0*t);v+=(-w0*w0*g-.13*v+F*w0*w0*.55)*h;g+=v*h;}ln(x,[[200,36],[560,36]],'#5f7f86',10);dash(x,[[380,36],[380,420]],'#ffffff44');const X=380+L*Math.sin(g),Y=36+L*Math.cos(g);ln(x,[[380-22,36],[X-22,Y]],C.w,3);ln(x,[[380+22,36],[X+22,Y]],C.w,3);box(x,X,Y+6,70,12,'#8a6a3c');ball(x,X,Y-34,20,'#ffd9b0');box(x,X,Y-8,26,30,C.p);const F=Math.cos(fs[m]*w0*t);if(Math.abs(F)>.1)arr(x,X,Y+44,X+F*80,Y+44,C.y,7);T(x,'lực đẩy',60,60,{c:C.y});});ask('pre','Đẩy đúng nhịp thì lực luôn sinh công dương.','Thử cả ba nhịp và so độ cao.');}
+{const x=mk('#c2',760,470,62);sim('tat-dan',()=>{x.fit();const b=R('b2'),k=b*.09,[X,Y]=axz(x,[74,46,640,350],{x1:10.2,y0:-6,y1:6,tx:[2,4,6,8,10],ty:[-5,0,5],lx:'t (s)',ly:'x (cm)'});O('b2-o',b?b:'(không có)');const e=u=>5*Math.exp(-k*u);if(b){x.setLineDash([7,6]);plot(x,e,0,10,X,Y,'#ffffff77',2);plot(x,u=>-e(u),0,10,X,Y,'#ffffff77',2);x.setLineDash([]);}plot(x,u=>e(u)*Math.cos(2*PI*u),0,10,X,Y,C.y,4,500);const A=e(5);O('t2',`Sau 5 dao động: biên độ còn <b>${fmt(A,2)} cm</b>, cơ năng còn <b>${fmt(A*A/25*100,0)}%</b>.`);});}
+clas('so3',['Muốn tắt nhanh','Muốn duy trì'],[['Thân xe máy nhún sau khi qua ổ gà',0],['Quả lắc đồng hồ treo tường',1],['Kim của cân đồng hồ khi vừa đặt vật',0],['Cửa tự khép ở phòng lạnh',0],['Xích đu đang chơi',1]]);
+{const x=mk('#c4',760,470,62);let t=0,y=0,v=0,H=[];sim('cuong-buc',dt=>{x.fit();const f=R('f4');O('f4-o',fmt(f)+' Hz');const n=6,w0=2*PI;for(let i=0;i<n;i++){const h=dt/n;t+=h;const d=Math.sin(2*PI*f*t)*12;v+=(w0*w0*(d-y)-1.1*v)*h;y+=v*h;}H.unshift(y);if(H.length>300)H.pop();const d=Math.sin(2*PI*f*t)*12;ln(x,[[60,40],[240,40]],'#5f7f86',8);ball(x,150,62+d,10,C.p);const Y=Math.max(150,Math.min(420,270+y*1.5));spr(x,62+d,150,Y-26,1,C.w,13,18);block(x,150,Y,62,50);const m=Math.max(...H.map(Math.abs));ln(x,[[280,240],[740,240]],'#ffffff66',2);ln(x,H.map((q,i)=>[280+i*1.53,240+Math.max(-100,Math.min(100,q*1.3))*1.1]),C.y,4);T(x,'li độ của vật, ghi từ phải sang trái',510,440,{al:'center',c:C.m,z:15});T(x,'ngoại lực',190,70,{c:C.a,z:16});O('t4',`Tần số riêng của con lắc: f_(0) = 1 Hz.<br>Vật dao động với tần số <b>${fmt(f)} Hz</b>.<br>${Math.abs(f-1)<.06?'f bằng f_(0): biên độ <b>rất lớn</b>!':Math.abs(f-1)<.25?'f gần f_(0): biên độ khá lớn.':'f khác xa f_(0): biên độ nhỏ.'}`);});}
+{const x=mk('#c5',760,470,62);sim('cong-huong',()=>{x.fit();const f=R('f5'),d=R('d5'),c=.09+d*.055,[X,Y]=axes(x,[74,46,640,350],{x1:2.05,y1:7.2,tx:[.5,1,1.5,2],ty:[2,4,6],lx:'f (Hz)',ly:'A (cm)'});O('f5-o',fmt(f,2)+' Hz');O('d5-o',d);plot(x,u=>amp(u,.145),0,2,X,Y,'#ffffff33',3);plot(x,u=>amp(u,c),0,2,X,Y,C.y);dash(x,[[X(1),Y(0)],[X(1),46]],C.m);T(x,'f₀',X(1)+8,60,{c:C.m,z:20});dash(x,[[X(f),Y(0)],[X(f),Y(amp(f,c))]],C.a);dot(x,X(f),Y(amp(f,c)),11,C.a);O('t5',`A = <b>${fmt(amp(f,c),1)} cm</b>${Math.abs(f-1)<.03?'. <b>Cộng hưởng!</b>':''}<br>Đường mờ: khi lực cản nhỏ nhất.`);});}
+clas('so6',['Có lợi','Có hại'],[['Hộp đàn guitar làm âm to lên',0],['Cầu rung mạnh khi đoàn người đi đều bước',1],['Dò đài: máy thu chỉ bắt mạnh đúng tần số đã chọn',0],['Máy giặt rung lắc dữ dội ở một tốc độ vắt',1],['Chụp cộng hưởng từ (MRI) trong y học',0]]);
+{let P='',E='',Q='',K='';for(let i=0;i<=200;i++){const u=i/200,e=95*Math.exp(-2.4*u);P+=(i?'L':'M')+(70+u*420).toFixed(1)+' '+(130-e*Math.cos(u*38)).toFixed(1);E+=(i?'L':'M')+(70+u*420).toFixed(1)+' '+(130-e).toFixed(1);const f=u*2;Q+=(i?'L':'M')+(640+u*400).toFixed(1)+' '+(225-Math.min(190,27*amp(f,.15))).toFixed(1);K+=(i?'L':'M')+(640+u*400).toFixed(1)+' '+(225-27*amp(f,.5)).toFixed(1);}$('#traj').innerHTML='<path d="M70 20V235M70 130H510M640 20V225H1060" stroke="#fff" stroke-width="3" fill="none"/><path d="'+E+'" fill="none" stroke="#ffffff77" stroke-width="2" stroke-dasharray="7 6"/><path d="'+P+'" fill="none" stroke="#ffb44a" stroke-width="5"/><path d="'+Q+'" fill="none" stroke="#ffb44a" stroke-width="6"/><path d="'+K+'" fill="none" stroke="#9cc6ff" stroke-width="5"/><path d="M840 225V30" stroke="#ffffff66" stroke-width="2" stroke-dasharray="7 6"/><text x="840" y="256" text-anchor="middle" fill="#fff" style="font-size:25px">f₀</text><text x="1070" y="234" fill="#93cdd3" style="font-size:24px">f</text><text x="656" y="36" fill="#93cdd3" style="font-size:24px">A</text><text x="866" y="60" fill="#ffb44a" style="font-size:23px">cản nhỏ</text><text x="890" y="160" fill="#9cc6ff" style="font-size:23px">cản lớn</text><text x="290" y="256" text-anchor="middle" fill="#fff" style="font-size:25px">tắt dần</text>';}
+const X=[['Cộng hưởng khi đi bộ','Một người xách xô nước, mỗi bước dài 50 cm. Nước trong xô có chu kì dao động riêng 0,8 s. Đi với tốc độ nào thì nước sánh mạnh nhất?',['<b>Điều kiện cộng hưởng:</b> chu kì bước chân bằng chu kì riêng, T = 0,8 s.','<b>Mỗi bước 50 cm</b> ứng với một chu kì.','<b>Tốc độ:</b> v = 0,5 : 0,8 = 0,625 m/s = 2,25 km/h.']],
+['Cơ năng giảm bao nhiêu?','Một con lắc dao động tắt dần, sau mỗi chu kì biên độ giảm 3%. Sau một chu kì cơ năng giảm bao nhiêu phần trăm?',['<b>Biên độ còn:</b> A′ = 0,97A.','<b>Cơ năng tỉ lệ với A^(2):</b> W′ = 0,97^(2)W ≈ 0,94W.','<b>Kết luận:</b> cơ năng giảm khoảng 6%.']],
+['Toa tàu qua chỗ nối','Đường ray cũ dài 12,5 m mỗi thanh, chỗ nối có khe hở. Con lắc treo trong toa có chu kì riêng 1 s. Tàu chạy với tốc độ nào thì con lắc dao động mạnh nhất?',['<b>Ngoại lực:</b> mỗi lần bánh xe qua khe hở là một lần xóc.','<b>Chu kì ngoại lực:</b> T = 12,5 : v.','<b>Cộng hưởng:</b> 12,5 : v = 1 nên v = 12,5 m/s = 45 km/h.']],
+['Chọn tần số','Con lắc lò xo m = 100 g, k = 100 N/m chịu ngoại lực tần số f. Lấy π^(2) = 10. Với f = 4 Hz, 5 Hz và 8 Hz, trường hợp nào biên độ lớn nhất?',['<b>Tần số góc riêng:</b> ω_(0) = √(100 : 0,1) = √1 000 = 10π rad/s.','<b>Tần số riêng:</b> f_(0) = 5 Hz.','<b>Kết luận:</b> f = 5 Hz gây cộng hưởng nên biên độ lớn nhất.']]];
+const GAME={kind:'nap',sym:'≋',verb:'tăng biên độ của cầu',lose:'cộng hưởng quá mức, cầu rung sập',lead:'Mỗi đội làm rung một <b>cây cầu thử nghiệm</b>. Biên độ càng lớn càng nhiều điểm, nhưng quá tay là cầu sập!'};
+const MK=[[pool([['Dao động có biên độ giảm dần theo thời gian gọi là','dao động tắt dần','dao động cưỡng bức','dao động điều hoà','cộng hưởng','Do lực cản.','tat-dan'],['Nguyên nhân làm dao động tắt dần là','lực cản, lực ma sát','trọng lực','lực đàn hồi','khối lượng vật','Cơ năng chuyển thành nhiệt.','tat-dan']]),
+pool([['Dao động cưỡng bức ổn định có tần số bằng','tần số ngoại lực','tần số riêng','hai lần tần số riêng','tổng hai tần số','Vật theo nhịp ngoại lực.','cuong-buc'],['Cộng hưởng xảy ra khi','f = f_(0)','f = 2f_(0)','f rất lớn','f rất nhỏ','Biên độ đạt cực đại.','cong-huong']]),
+pool([['Bộ giảm xóc của xe ứng dụng','dao động tắt dần','hiện tượng cộng hưởng','dao động tự do','dao động điều hoà','Dao động cần tắt nhanh.','ung-dung'],['Hộp đàn làm âm to hơn nhờ','cộng hưởng','tắt dần','ma sát','trọng lực','Không khí trong hộp dao động mạnh.','loi-hai']])],
+[pool([['Lực cản của môi trường tăng thì đỉnh cộng hưởng','thấp và tù hơn','cao và nhọn hơn','không đổi','biến mất hoàn toàn ngay','Năng lượng mất nhiều hơn.','cong-huong'],['Biên độ dao động cưỡng bức không phụ thuộc vào','pha ban đầu của ngoại lực','biên độ ngoại lực','lực cản','tần số ngoại lực','Pha ban đầu chỉ cho biết lúc bắt đầu.','cuong-buc']]),
+()=>{const f=rn([2,2.5,4]);return cal(`Hệ có chu kì riêng ${num(1/f)} s. Cộng hưởng khi tần số ngoại lực là`,f,[1/f,2*f,f/2],'Hz','f = f_(0) = 1 : T_(0).','cong-huong');},
+()=>{const k=rn([2,4,10]);return{q:`Biên độ giảm ${k} lần thì cơ năng`,c:[`giảm ${k*k} lần`,`giảm ${k} lần`,'không đổi',`giảm ${2*k+1} lần`],e:'W tỉ lệ với A^(2).',g:'tat-dan'};}],
+[()=>{const s=rn([40,45,60]),T=rn([.8,1,.5]);return cal(`Bước chân dài ${s} cm, nước trong xô có chu kì riêng ${num(T)} s. Nước sánh mạnh nhất khi tốc độ đi là`,s/100/T,[s/100*T+.01,s/T/10,T/s*100],'m/s','v = s : T.','bai-mau');},
+()=>{const p=rn([1,2,4,5]);return cal(`Mỗi chu kì biên độ giảm ${p}%. Cơ năng mỗi chu kì giảm gần đúng`,2*p,[p,p*p+.5,p/2],'%','Khi p nhỏ, ΔW/W ≈ 2ΔA/A.','bai-mau');},
+()=>{const[m,k,f]=rn([[.1,40,10/PI],[.4,10,2.5/PI],[.25,25,5/PI]]);return cal(`m = ${m*1000} g, k = ${k} N/m. Tần số ngoại lực gây cộng hưởng là`,f,[2*PI*f,f*2,f/2],'Hz','f_(0) = √(k/m) : 2π.','bai-mau');}]];
+const Q=[
+{l:'Nhận biết',q:'Dao động tắt dần là dao động có',o:['tần số giảm dần đều','biên độ giảm dần theo thời gian','li độ luôn giảm','vận tốc không đổi'],a:1,e:'Do lực cản làm cơ năng giảm.'},
+{l:'Nhận biết',q:'Dao động cưỡng bức khi ổn định có tần số',o:['bằng tần số riêng của hệ','lớn hơn tần số ngoại lực','nhỏ hơn tần số ngoại lực','bằng tần số ngoại lực'],a:3,e:'Vật phải theo nhịp ngoại lực.'},
+{l:'Nhận biết',q:'Điều kiện xảy ra cộng hưởng là',o:['tần số ngoại lực bằng tần số riêng của hệ','ngoại lực rất lớn','lực cản rất lớn','biên độ ngoại lực bằng biên độ dao động'],a:0,e:'f = f_(0).'},
+{l:'Thông hiểu',q:'Trong dao động tắt dần, cơ năng của vật chuyển hoá chủ yếu thành',o:['điện năng','hoá năng','nhiệt năng','quang năng'],a:2,e:'Do ma sát và lực cản.'},
+{l:'Thông hiểu',q:'Dao động nào sau đây cần tắt càng nhanh càng tốt?',o:['Quả lắc đồng hồ','Khung xe sau khi qua ổ gà','Dây đàn đang biểu diễn','Xích đu đang chơi'],a:1,e:'Nhờ bộ giảm xóc.'},
+{l:'Thông hiểu',q:'Khi lực cản môi trường giảm, đỉnh của đường cong cộng hưởng',o:['thấp hơn','không đổi','tù hơn','cao và nhọn hơn'],a:3,e:'Ít mất năng lượng nên biên độ lớn.'},
+{l:'Thông hiểu',q:'Đoàn quân không đi đều bước qua cầu để tránh',o:['cộng hưởng','dao động tắt dần','cầu bị quá tải trọng lượng','tiếng ồn'],a:0,e:'Nhịp bước có thể trùng tần số riêng của cầu.'},
+{l:'Vận dụng',q:'Con lắc đơn dài 1 m, g = π^(2) m/s². Ngoại lực tần số nào làm con lắc dao động mạnh nhất?',o:['1 Hz','2 Hz','0,5 Hz','0,25 Hz'],a:2,e:'T_(0) = 2 s nên f_(0) = 0,5 Hz.'},
+{l:'Vận dụng',q:'Sau mỗi chu kì, biên độ giảm 5%. Cơ năng còn lại sau một chu kì so với ban đầu khoảng',o:['90%','95%','75%','97,5%'],a:0,e:'0,95^(2) ≈ 0,90.'},
+{l:'Vận dụng',q:'Xe chạy qua các gờ cách nhau 9 m, khung xe có chu kì riêng 1,5 s. Xe xóc mạnh nhất khi tốc độ là',o:['13,5 m/s','3 m/s','9 m/s','6 m/s'],a:3,e:'9 : 1,5 = 6 m/s.'},
+{l:'Đúng sai',q:'Một con lắc lò xo có tần số riêng 2 Hz chịu ngoại lực tuần hoàn biên độ không đổi, tần số f thay đổi được.',d:[['Khi f = 3 Hz và dao động ổn định, con lắc dao động với tần số 2 Hz.',0,'Bằng tần số ngoại lực, 3 Hz.'],['Biên độ lớn nhất khi f = 2 Hz.',1,'Cộng hưởng.'],['Tăng f từ 2 Hz lên 5 Hz thì biên độ giảm.',1,'f càng xa f_(0).'],['Nhúng con lắc vào nước thì biên độ cộng hưởng tăng.',0,'Lực cản tăng nên đỉnh thấp xuống.']]},
+{l:'Đúng sai',q:'Một con lắc dao động tắt dần trong không khí, biên độ ban đầu 10 cm, sau 20 dao động còn 5 cm.',d:[['Cơ năng còn lại 25% so với ban đầu.',1,'(5 : 10)^(2) = 0,25.'],['Cơ năng đã mất biến thành nhiệt năng.',1,'Do lực cản.'],['Nếu đặt trong dầu, con lắc tắt chậm hơn.',0,'Dầu cản mạnh hơn nên tắt nhanh hơn.'],['Đây là một dao động điều hoà.',0,'Biên độ không đổi mới là dao động điều hoà.']]},
+{l:'Trả lời ngắn',q:'Hệ có tần số góc riêng 31,4 rad/s. Ngoại lực tần số bao nhiêu héc gây cộng hưởng? Lấy π = 3,14.',v:5,t:.03,u:'Hz',e:'31,4 : 6,28 = 5 Hz.'},/*=31.4/6.28*/
+{l:'Trả lời ngắn',q:'Cơ năng ban đầu 0,4 J. Khi biên độ còn một nửa, cơ năng còn bao nhiêu jun?',v:0.1,t:.0006,u:'J',e:'0,4 : 4 = 0,1 J.'},/*=.4/4*/
+{l:'Trả lời ngắn',q:'Người đi bộ mỗi bước 60 cm, xô nước có chu kì riêng 0,75 s. Nước sánh mạnh nhất khi người đi với tốc độ bao nhiêu mét trên giây?',v:0.8,t:.005,u:'m/s',e:'0,6 : 0,75 = 0,8 m/s.'},/*=.6/.75*/
+{l:'Trả lời ngắn',q:'Con lắc lò xo k = 90 N/m, dao động riêng với tần số góc 30 rad/s. Khối lượng vật là bao nhiêu gam?',v:100,t:.5,u:'g',e:'m = 90 : 900 = 0,1 kg.'},/*=90/900*1000*/
+{l:'Trả lời ngắn, vận dụng cao',q:'Con lắc lò xo k = 100 N/m có biên độ ban đầu 6 cm, dao động tắt dần trên mặt ngang. Lực ma sát không đổi 0,1 N. Từ lúc thả đến khi dừng hẳn ở vị trí lò xo không biến dạng, vật đi được quãng đường bao nhiêu mét?',v:1.8,t:.01,u:'m',e:'Toàn bộ cơ năng thành công của lực ma sát: ½·100·0,06^(2) = 0,1·s nên s = 1,8 m.'}];/*=.5*100*.0036/.1*/
+/* ===== infographic: che từ khoá ===== */
+{$('#hd').onclick=()=>{const h=$('#ig').classList.toggle('hide');$$('#ig u').forEach(u=>{u.classList.remove('on');h?u.tabIndex=0:u.removeAttribute('tabindex');h?u.setAttribute('role','button'):u.removeAttribute('role');});$('#hd').textContent=h?'Hiện lại tất cả':'Che từ khoá để tự nhớ';$('#ht').hidden=!h;};
+const op=e=>{const u=e.target.closest('u');if(u&&$('#ig').classList.contains('hide')&&(e.type==='click'||e.key==='Enter'))u.classList.toggle('on');};$('#ig').addEventListener('click',op);$('#ig').addEventListener('keydown',op);}
+/* ===== bài mẫu ===== */
+{let i=0,k=0;$('#xt').innerHTML=X.map((q,j)=>`<button class="b o" data-j="${j}">${q[0]}</button>`).join('');
+const d=()=>{$$('#xt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#xq').innerHTML=nu(X[i][1]);$('#xs').innerHTML=X[i][2].slice(0,k).map(t=>`<li>${nu(t)}</li>`).join('');const e=k>=X[i][2].length;$('#xn').hidden=e&&i===X.length-1;$('#xn').textContent=e?'Sang bài mẫu tiếp theo':k?'Mở bước tiếp theo':'Mở bước đầu tiên';};
+$('#xt').onclick=e=>{const b=e.target.closest('button');if(b){i=+b.dataset.j;k=0;d();}};$('#xn').onclick=()=>{if(k<X[i][2].length)k++;else{i++;k=0;}d();$('#xn').scrollIntoView({block:'nearest'});};d();}
+/* ===== trò chơi ===== */
+let G=null;const GI=S.findIndex(s=>s.id==='tro-choi');
+{const gx=$('#gx'),NM=['Đội Cam','Đội Xanh','Đội Hồng','Đội Ngọc'],LV=['Dễ','Vừa','Khó'],ST=[2,3,5],PT=[1,2,4],GOAL=12;let AC,fx=[],cv=null;
+const beep=(f,d=.13)=>{if(G?.mute)return;try{AC??=new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.value=f;g.gain.value=.13;g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch{}};
+const init=()=>G={on:0,np:GAME.kind==='lat'?2:1,tm:45,mute:G?.mute||false};
+const opt=(v,c,k,t)=>`<button class="b o" data-${k}="${v}" aria-pressed="${v===c}">${t}</button>`;
+const cnt=i=>G.own.filter(v=>v===i).length;
+/* mỗi kiểu chơi: luật, bàn chơi, điểm, xử lí đúng sai, kết thúc */
+const KIND={
+chiem:{rule:[`Chọn mức câu hỏi rồi chạm vào một ${GAME.cell} còn trống. Trả lời đúng thì chiếm được ${GAME.cell} đó.`,`Câu dễ lan thêm sang 1 ${GAME.cell} bên cạnh, câu vừa 2, câu khó 3.`,`Trả lời sai thì ${GAME.cell} đó bị khoá, không đội nào lấy được.`,'Hết chỗ trống là hết trận, ai chiếm nhiều nhất sẽ thắng.'],
+ lv:i=>`${LV[i]}: lan ${i+1}`,start:()=>({own:Array(24).fill(-1),fresh:[],cell:-1}),score:i=>cnt(i)+' '+GAME.cell,val:cnt,over:()=>!cnt(-1),
+ board:()=>`<div class="uv">${G.own.map((v,i)=>`<button data-c="${i}" class="${v>=0?'o'+v:v===-2?'x':''} ${G.fresh.includes(i)?'nw2':''} ${i===G.cell&&G.q&&G.pick===null?'se':''}" ${v!==-1||G.q||G.on===2?'disabled':''} aria-label="Ô ${i+1}${v>=0?', của '+G.T[v].n:v===-2?', bị khoá':''}">${v===-2?'✕':v>=0?GAME.won:GAME.sym}</button>`).join('')}<canvas id="gc" aria-hidden="true"></canvas></div>`,
+ pre:()=>`<p style="font-size:1.15em">Chạm vào một ${GAME.cell} trên bàn. Nên chọn chỗ còn nhiều ${GAME.cell} trống xung quanh.</p><p>Còn ${cnt(-1)} ${GAME.cell}.</p>`,
+ res:ok=>{const c=G.cell;G.fresh=[c];if(!ok){G.own[c]=-2;return`Mất ${GAME.cell} này.`;}G.own[c]=G.k;const nb=shf(G.own.map((v,j)=>j).filter(j=>G.own[j]===-1&&Math.abs(j%6-c%6)<2&&Math.abs((j/6|0)-(c/6|0))<2)).slice(0,G.q.l+1);nb.forEach(j=>{G.own[j]=G.k;G.fresh.push(j);});fx=nb.map(j=>({a:c,b:j,t:0}));G.fresh.forEach((j,n)=>setTimeout(()=>beep(500+n*150,.2),n*110));return`Chiếm ${1+nb.length} ${GAME.cell}.`;},next:()=>{G.fresh=[];G.cell=-1;G.k=(G.k+1)%G.np;}},
+dua:{rule:['Câu dễ tiến 2 ô, câu vừa 3 ô, câu khó 5 ô.','Trả lời sai câu khó thì lùi 2 ô, sai câu dễ và câu vừa thì đứng yên.',`Dừng đúng ô cam được đẩy thêm 2 ô: ${GAME.boost}.`,'Ai về đích ở ô 20 thì thắng. Các đội cùng vòng được chơi nốt lượt của mình.'],
+ lv:i=>`${LV[i]}: ${ST[i]} ô`,start:()=>({pos:Array(G.np).fill(0),turn:0}),score:i=>G.pos[i]>=20?'Về đích':'Ô '+G.pos[i],val:i=>G.pos[i],over:()=>G.k===0&&G.pos.some(p=>p>=20),
+ board:()=>G.pos.map((p,i)=>`<div class="ln" role="img" aria-label="${G.T[i].n} ở ô ${p}">${Array.from({length:21},(_,j)=>`<i class="${[4,9,13,17].includes(j)?'bn':''}"></i>`).join('')}<b class="o${i}" style="left:${(p+.5)/21*100}%">${GAME.sym}</b></div>`).join(''),
+ pre:()=>'',res:ok=>{const l=G.q.l,k=G.k,a=G.pos[k];if(!ok){if(l===2&&a){G.pos[k]=Math.max(0,a-2);return'Lùi 2 ô.';}return'Đứng yên.';}let p=a+ST[l],s=`Tiến ${ST[l]} ô.`;if([4,9,13,17].includes(p)){p+=2;s+=` Vào ô cam, ${GAME.boost}: thêm 2 ô.`;}G.pos[k]=Math.min(20,p);beep(620,.2);setTimeout(()=>beep(880,.25),140);return s;},next:()=>{G.k=(G.k+1)%G.np;}},
+nap:{rule:[`Mỗi lượt, đội trả lời liên tiếp để ${GAME.verb}: câu dễ 1 điểm, câu vừa 2, câu khó 4.`,'Sau mỗi câu đúng, đội chọn <b>cất điểm</b> rồi nhường lượt, hoặc <b>chơi tiếp</b> để lấy thêm.',`Trả lời sai thì mất hết phần chưa cất: ${GAME.lose}.`,`Đội đầu tiên cất đủ ${GOAL} điểm sẽ thắng.`],
+ lv:i=>`${LV[i]}: ${PT[i]} điểm`,start:()=>({bank:Array(G.np).fill(0),pot:0}),score:i=>G.bank[i]+' điểm',val:i=>G.bank[i],over:()=>G.bank.some(b=>b>=GOAL),
+ board:()=>`<div class="tk">${G.bank.map((b,i)=>{const h=v=>Math.min(100,v/GOAL*86);return`<div role="img" aria-label="${G.T[i].n}: ${b} điểm"><i class="o${i}" style="height:${h(b)}%"></i>${i===G.k&&G.pot?`<s style="bottom:${h(b)}%;height:${Math.min(100-h(b),h(G.pot))}%"></s>`:''}<b>${GAME.sym} ${b}${i===G.k&&G.pot?' + '+G.pot:''}</b></div>`;}).join('')}</div><p style="margin:.5em 0 0"><small>Phần sọc là điểm chưa cất. Đích: ${GOAL} điểm.</small></p>`,
+ pre:()=>G.pot?`<p style="font-size:1.15em">Đang giữ <b>${G.pot} điểm</b> chưa cất.</p><button class="b" id="gb">Cất ${G.pot} điểm, nhường lượt</button>`:'',
+ res:ok=>{if(!ok){const p=G.pot;G.pot=0;G.end=1;return p?`Mất ${p} điểm chưa cất: ${GAME.lose}.`:'Chưa có điểm nào để mất.';}G.pot+=PT[G.q.l];G.end=0;beep(520+G.pot*50,.22);return`Đang giữ ${G.pot} điểm.`;},next:()=>{if(G.end){G.end=0;G.k=(G.k+1)%G.np;}}}};
+const KD=KIND[GAME.kind];
+const teams=()=>`<div class="tm">${G.T.map((t,i)=>`<div class="${G.on===1&&i===G.k?'on':''}"><span class="o${i}"></span>${t.n}<b>${GAME.kind==='lat'?G.sc[i]+' cặp':KD.score(i)}</b></div>`).join('')}</div>`;
+const intro=rule=>`<div class="two eq"><div><p style="font-size:1.15em">${GAME.lead}</p><ul>${rule.map(r=>`<li>${r}</li>`).join('')}</ul></div><div><h3>Ai chơi?</h3><div class="r" style="margin:0 0 .8em">${[1,2,3,4].map(n=>opt(n,G.np,'np',n===1?'Một mình':n+' đội')).join('')}</div>${GAME.kind==='lat'?'':`<h3>Thời gian mỗi câu</h3><div class="r" style="margin:0 0 1.2em">${[30,45,90,0].map(n=>opt(n,G.tm,'tm',n?n+' giây':'Không giới hạn')).join('')}</div>`}<button class="b" id="g0" style="font-size:1.2em;padding-inline:1.6em">Vào trận</button></div></div>`;
+const fin=(left,val,sub)=>{const s=G.T.map((t,i)=>val(i)),mx=Math.max(...s),w=G.T.filter((t,i)=>s[i]===mx),ms=[...new Set(G.miss)];return`<div class="two eq"><div>${left}</div><div><p class="big">${G.np===1?'Hoàn thành!':w.length>1?'Đồng hạng nhất: '+w.map(t=>t.n).join(', '):w[0].n+' thắng!'}</p>${teams()}<p>${sub}</p>`+(ms.length?`<h3>Nên xem lại</h3><div class="r" style="margin:0 0 1em">${ms.map(g=>`<button class="b o" data-g="${g}">${S.find(s=>s.id===g).dataset.t}</button>`).join('')}</div>`:'')+`<div class="r"><button class="b" id="g0">Chơi lại</button><button class="b o" id="g1">Đổi cách chơi</button><button class="b o" data-g="luyen-tap">Sang phần luyện tập</button></div></div></div>`;};
+const draw=()=>{cv=null;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';if(GAME.kind==='lat')return drawLat();
+ if(!G.on){gx.innerHTML=intro(KD.rule);return;}
+ if(G.on===2){gx.innerHTML=fin(KD.board(),KD.val,`Đúng ${G.ok}/${G.n} câu.`);return;}
+ const q=G.q,d=G.pick!==null;
+ gx.innerHTML=teams()+`<div class="two eq top"><div>${KD.board()}</div><div id="gp">`+(!q?`<h3>${G.np>1?'Lượt của '+G.T[G.k].n:'Chọn mức câu hỏi'}</h3><div class="r" style="margin:0 0 .8em">${LV.map((t,i)=>opt(i,GAME.kind==='chiem'?G.lv:-1,'lv',KD.lv(i))).join('')}</div>${KD.pre()}`:`<div class="tb" ${G.tm?'':'hidden'}><i id="gt" style="width:${G.tm?G.left/G.tm*100:0}%"></i></div><p class="qt"><small style="color:var(--cop)">Câu ${LV[q.l].toLowerCase()}</small><br>${nu(q.q)}</p><div class="op">${q.o.map((j,i)=>`<button data-i="${i}" ${d?'disabled':''} class="${d?(j===0?'g':G.pick===i?'w':''):''}">${i+1}. ${nu(q.c[j])}</button>`).join('')}</div>`+(d?`<div class="fb ${G.got?'g':'w'}" role="status"><b>${G.got?'Đúng!':G.pick<0?'Hết giờ.':'Chưa đúng.'} ${G.msg}</b> ${nu(q.e)}</div><div class="r"><button class="b" id="gn">${GAME.kind==='nap'&&G.got?'Chọn: cất hay chơi tiếp':'Tiếp tục'}</button></div>`:''))+'</div></div>';cv=$('#gc');};
+const start=()=>{fx=[];G={on:1,np:G.np,tm:G.tm,mute:G.mute,k:0,n:0,ok:0,lv:0,T:Array.from({length:G.np},(_,i)=>({n:G.np===1?'Em':NM[i]})),q:null,pick:null,bag:[[],[],[]],miss:[]};if(GAME.kind==='lat'){const P=shf(GAME.pairs.map((_,i)=>i)).slice(0,8);G.C=shf(P.flatMap(i=>[[i,0],[i,1]]));G.up=[];G.won=Array(16).fill(-1);G.sc=Array(G.np).fill(0);G.say='';}else Object.assign(G,KD.start());draw();};
+const askq=(l,c)=>{if(!G.bag[l].length)G.bag[l]=shf(MK[l].map((_,i)=>i));G.q={...MK[l][G.bag[l].pop()](),l,o:shf([0,1,2,3])};if(c!==undefined)G.cell=c;G.pick=null;G.left=G.tm;if(G.fresh)G.fresh=[];beep(420,.08);draw();if(innerWidth<821)$('#gp').scrollIntoView({block:'start'});};
+const ans2=i=>{if(!G.q||G.pick!==null)return;const ok=i>=0&&G.q.o[i]===0;G.pick=i;G.n++;G.got=ok?1:0;if(ok)G.ok++;else{G.miss.push(G.q.g);beep(160,.35);}G.msg=KD.res(ok);draw();const n=$('#gn');n.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});};
+const end=()=>{if(KD.over()){G.on=2;[523,659,784].forEach((f,i)=>setTimeout(()=>beep(f,.3),i*150));}};
+/* lật thẻ ghép cặp */
+const drawLat=()=>{if(!G.on){gx.innerHTML=intro(['Có 16 thẻ úp, tạo thành 8 cặp. Mỗi lượt lật hai thẻ.','Hai thẻ khớp nhau thì đội ăn cặp đó và được lật tiếp. Không khớp thì úp lại, đến lượt đội sau.','Khi ăn được cặp, đội phải đọc to và giải thích vì sao hai thẻ khớp nhau.','Hết thẻ là hết trận, đội nhiều cặp nhất sẽ thắng.']);return;}
+ const bd=`<div class="cd">${G.C.map(([p,s],i)=>{const o=G.won[i],u=o>=0||G.up.includes(i);return`<button data-f="${i}" class="${o>=0?'o'+o:u?'up':''}" ${u||G.up.length===2||G.on===2?'disabled':''} ${u?'':`aria-label="Thẻ ${i+1}, đang úp"`}>${u?nu(GAME.pairs[p][s]):'<span class="bk">?</span>'}</button>`;}).join('')}</div>`;
+ if(G.on===2){gx.innerHTML=fin(bd,i=>G.sc[i],`Đã ghép đủ 8 cặp sau ${G.n} lượt lật.`);return;}
+ gx.innerHTML=teams()+`<div class="two top"><div>${bd}</div><div><h3>${G.np>1?'Lượt của '+G.T[G.k].n:'Lật hai thẻ'}</h3>${G.say?`<div class="fb ${G.hit?'g':''}" role="status">${nu(G.say)}</div>`:'<p>Chạm vào hai thẻ bất kì để bắt đầu.</p>'}${G.up.length===2?'<div class="r"><button class="b" id="gu">Úp lại, lượt tiếp theo</button></div>':''}</div></div>`;};
+const flip=i=>{if(G.up.length===2)return;G.up.push(i);beep(440,.08);if(G.up.length===2){G.n++;const[a,b]=G.up;if(G.C[a][0]===G.C[b][0]){G.won[a]=G.won[b]=G.k;G.sc[G.k]++;G.hit=1;G.say=`<b>Khớp!</b> ${GAME.pairs[G.C[a][0]][2]}`;G.up=[];beep(660,.2);setTimeout(()=>beep(880,.25),130);if(G.won.every(v=>v>=0))G.on=2;}else{G.hit=0;G.say='<b>Không khớp.</b> Ghi nhớ vị trí hai thẻ này rồi úp lại.';beep(180,.25);}}draw();};
+gx.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const D=b.dataset;if(D.np){G.np=+D.np;draw();}else if(D.tm){G.tm=+D.tm;draw();}else if(D.lv){if(GAME.kind==='chiem'){G.lv=+D.lv;draw();}else askq(+D.lv);}else if(D.g)go(S.findIndex(s=>s.id===D.g));else if(D.c)askq(G.lv,+D.c);else if(D.f)flip(+D.f);else if(D.i)ans2(+D.i);else if(b.id==='g0')start();else if(b.id==='g1'){init();draw();}
+else if(b.id==='gu'){G.up=[];G.say='';G.k=(G.k+1)%G.np;draw();}else if(b.id==='gb'){G.bank[G.k]+=G.pot;G.pot=0;beep(740,.25);end();if(G.on===1)G.k=(G.k+1)%G.np;draw();}else if(b.id==='gn'){KD.next();G.q=null;G.pick=null;if(GAME.kind!=='nap')end();draw();gx.closest('.s').scrollTop=0;}};
+$('#gs').onclick=()=>{G.mute=!G.mute;$('#gs').textContent=G.mute?'Bật tiếng':'Tắt tiếng';};
+addEventListener('keydown',e=>{if(cur===GI&&G.on===1&&G.q&&/^[1-4]$/.test(e.key)&&!/INPUT|SELECT/.test(e.target.tagName))ans2(e.key-1);});
+TICK[GI]=dt=>{if(G.on===1&&G.q&&G.tm&&G.pick===null){G.left=Math.max(0,G.left-dt);$('#gt').style.width=G.left/G.tm*100+'%';if(!G.left)return ans2(-1);}if(!cv)return;
+ const k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight,x=cv.getContext('2d');if(cv.width!==Math.round(W*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k);}x.setTransform(k,0,0,k,0,0);x.clearRect(0,0,W,H);const B=$$('.uv button',gx),P=i=>[B[i].offsetLeft+B[i].offsetWidth/2,B[i].offsetTop+B[i].offsetHeight/2];
+ for(const f of fx){f.t+=dt*1.5;const a=P(f.a),b=P(f.b),u=Math.min(1,f.t);x.globalAlpha=Math.max(0,Math.min(1,2-f.t));const X=a[0]+(b[0]-a[0])*u,Y=a[1]+(b[1]-a[1])*u;ln(x,[a,[X,Y]],C.y,3);ball(x,X,Y,W*.014+3,C.y);x.globalAlpha=1;}fx=fx.filter(f=>f.t<2);};
+window.TCset=g=>{if(g)G=g;else init();draw();};TCset();}
+/* ===== luyện tập ===== */
+let ans=Q.map(q=>q.d?[null,null,null,null]:null),qi=0;
+const okN=i=>{const q=Q[i],a=ans[i];if(q.o)return a===q.a?1:0;if(q.d)return a.filter((v,j)=>v!==null&&v===q.d[j][1]).length;return a!==null&&Math.abs(a-q.v)<=q.t?1:0;},mx=q=>q.d?4:1,done=i=>Q[i].d?ans[i].every(v=>v!==null):ans[i]!==null;
+const nav=()=>{$('#qn').innerHTML=Q.map((q,i)=>{const c=!done(i)?'':okN(i)===mx(q)?'g':okN(i)?'h':'w';return `<button class="${c}" aria-current="${i===qi}" data-i="${i}" aria-label="Câu ${i+1}${c==='g'?', đúng':c==='w'?', sai':c==='h'?', đúng một phần':''}">${i+1}</button>`;}).join('');$('#sc').textContent=`Đúng ${Q.reduce((t,q,i)=>t+okN(i),0)}/${Q.reduce((t,q)=>t+mx(q),0)} ý`;$('#qp').disabled=!qi;$('#qx').disabled=qi===Q.length-1;};
+const show=()=>{const q=Q[qi],a=ans[qi];let h=`<p class="qt"><b style="color:var(--p)">Câu ${qi+1}.</b> ${nu(q.q)} <small style="color:var(--sea2)">(${q.l})</small></p>`;
+ if(q.o)h+=`<div class="op c2">${q.o.map((t,j)=>`<button data-j="${j}" ${a!==null?'disabled':''} class="${a===null?'':j===q.a?'g':j===a?'w':''}">${'ABCD'[j]}. ${nu(t)}</button>`).join('')}</div>`+(a!==null?`<div class="fb" role="status">${a===q.a?'<b>Đúng.</b> ':'<b>Chưa đúng.</b> '}${nu(q.e)}</div>`:'');
+ else if(q.d)h+=q.d.map((t,j)=>`<div class="ds"><span>${'abcd'[j]}) ${nu(t[0])}</span><div class="op">${[1,0].map(v=>`<button data-r="${j}" data-v="${v}" ${a[j]!==null?'disabled':''} class="${a[j]===null?'':v===t[1]?'g':v===a[j]?'w':''}">${v?'Đúng':'Sai'}</button>`).join('')}</div>${a[j]!==null?`<small>${nu(t[2])}</small>`:''}</div>`).join('');
+ else h+=`<form class="r" id="sf"><label for="iv">Đáp số</label><input class="in" id="iv" inputmode="decimal" autocomplete="off" ${a!==null?`disabled value="${String(a).replace('.',',')}"`:''}><span>${q.u}</span><button class="b" ${a!==null?'disabled':''}>Kiểm tra</button></form>`+(a!==null?`<div class="fb ${okN(qi)?'g':'w'}" role="status"><b>${okN(qi)?'Đúng.':'Chưa đúng, đáp số '+String(q.v).replace('.',',')+'.'}</b> ${nu(q.e)}</div>`:'');
+ $('#qb').innerHTML=h;const f=$('#sf');if(f)f.onsubmit=e=>{e.preventDefault();const v=parseFloat($('#iv').value.replace(/\s/g,'').replace(',','.'));if(!isNaN(v)){ans[qi]=v;show();}};nav();};
+$('#qb').onclick=e=>{const b=e.target.closest('.op button');if(!b||b.disabled)return;if(b.dataset.r)ans[qi][b.dataset.r]=+b.dataset.v;else ans[qi]=+b.dataset.j;show();};
+$('#qn').onclick=e=>{const b=e.target.closest('button');if(b){qi=+b.dataset.i;show();}};$('#qp').onclick=()=>{qi--;show();};$('#qx').onclick=()=>{qi++;show();};$('#rs').onclick=()=>{ans=Q.map(q=>q.d?[null,null,null,null]:null);qi=0;show();};show();
+/* ===== chạy ===== */
+let last=performance.now();const loop=t=>{const dt=Math.max(0,Math.min(.05,(t-last)/1000));last=t;TICK[cur]?.(dt);requestAnimationFrame(loop);};
+const hot=window.claude?.hot,boot=d=>{if(d?.ans?.length===Q.length){ans=d.ans;qi=d.qi|0;show();}if(d?.G)TCset(d.G);if(location.hash)byHash();ui();requestAnimationFrame(loop);};
+hot?.snapshot?.(()=>({ans,qi,G}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script></body></html>
