@@ -95,6 +95,7 @@ input[type=range]{display:block}
 @media(max-width:820px){.ig header{grid-template-columns:minmax(0,1fr)}.cl{grid-template-columns:minmax(0,1fr)}.cl .r{flex-wrap:wrap}.uv{gap:5px}.gs{height:190px}}
 .r+label.lb{margin-top:.7em}.r+p{margin-top:.6em}
 .ov{text-decoration:overline}
+.fb+p{margin-top:.6em}
 </style></head><body>
 <main id="m" tabindex="-1">
 
@@ -231,7 +232,7 @@ const lanes=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,h=H/n
 const climb=(f,bg,o={})=>(x,W,H,T_,t,ev)=>{bg?.(x,W,H,t);const n=T_.length,g=H-10,top=H*.2;bx(x,0,g,W,10,o.c||C.mid,0);T_.forEach((q,i)=>{const X=W*(i+.5)/n,Y=g-(g-top)*q.u,w=Math.min(60,W/n*.3),sh=ev.k===i&&!ev.ok&&ev.t<.6?Math.sin(ev.t*50)*4:0;if(q.on)bx(x,X-w*1.5,0,w*3,g,'#ffffff12',8);for(let k=0;k<=12;k++){const y=g-(g-top)*k/12;ln(x,[[X+w,y],[X+w+(k%3?8:16),y]],'#ffffff80',2);}ln(x,[[X+w,g],[X+w,top]],'#ffffff60',2);pl(x,[[X+w,top],[X+w+22,top-9],[X+w,top-18]],q.c);f(x,X+sh,Y,Math.min(H*.2,W/n*.4,60),q,t);});};
 const arc=(x,X,Y,r,a,b,c,w=3)=>{x.beginPath();x.arc(X,Y,r,a,b);x.strokeStyle=c;x.lineWidth=w;x.stroke();};
 /* hệ trục có phần âm */
-const ax=(x,{l,t,w,h,X=[0,10],Y=[0,10],xs=2,ys=2,xl='',yl='',d=0})=>{const P=(a,b)=>[l+(a-X[0])/(X[1]-X[0])*w,t+h-(b-Y[0])/(Y[1]-Y[0])*h],f=v=>fx(+v.toFixed(3));for(let a=X[0];a<=X[1]+1e-9;a+=xs){const[p]=P(a,0);ln(x,[[p,t],[p,t+h]],'#ffffff1e',1.5);if(a>X[0]+1e-9||X[0]===0)T(x,f(a),p,P(0,Math.max(0,Y[0]))[1]+18,{al:'center',z:14,c:C.m});}for(let b=Y[0];b<=Y[1]+1e-9;b+=ys){const q=P(0,b)[1];ln(x,[[l,q],[l+w,q]],'#ffffff1e',1.5);if(Math.abs(b)>1e-9)T(x,f(b),P(Math.max(0,X[0]),0)[0]-8,q,{al:'right',z:14,c:C.m});}const o=P(Math.max(0,X[0]),Math.max(0,Y[0]));arr(x,l-4,o[1],w+28,0,C.w,'',{w:2.5});arr(x,o[0],t+h+(Y[0]<0?6:0),0,-h-26-(Y[0]<0?6:0),C.w,'',{w:2.5});T(x,xl,l+w+22,o[1]-16,{al:'right',z:15});T(x,yl,o[0]+12,t-18,{z:15});return P;};
+const ax=(x,{l,t,w,h,X=[0,10],Y=[0,10],xs=2,ys=2,xl='',yl='',d=0})=>{const P=(a,b)=>[l+(a-X[0])/(X[1]-X[0])*w,t+h-(b-Y[0])/(Y[1]-Y[0])*h],f=v=>fx(+v.toFixed(3));for(let a=X[0];a<=X[1]+1e-9;a+=xs){const[p]=P(a,0);ln(x,[[p,t],[p,t+h]],'#ffffff1e',1.5);if(a>X[0]+1e-9||X[0]===0)T(x,f(a),p,P(0,Math.max(0,Y[0]))[1]+18,{al:'center',z:14,c:C.m});}for(let b=Y[0];b<=Y[1]+1e-9;b+=ys){const q=P(0,b)[1];ln(x,[[l,q],[l+w,q]],'#ffffff1e',1.5);if(Math.abs(b)>1e-9)T(x,f(b),P(Math.max(0,X[0]),0)[0]-8,q,{al:'right',z:14,c:C.m});}const o=P(Math.max(0,X[0]),Math.max(0,Y[0]));arr(x,l-4,o[1],w+28,0,C.w,'',{w:2.5});arr(x,o[0],t+h+(Y[0]<0?6:0),0,-h-26-(Y[0]<0?6:0),C.w,'',{w:2.5});T(x,xl,l+w+22,o[1]+40,{al:'right',z:15});T(x,yl,o[0]+12,t-18,{z:15});return P;};
 
 /* ========== NỘI DUNG RIÊNG CỦA BÀI ========== */
 NOTE={'mo-dau':'Bài thực hành, gợi ý 2 tiết. Nên có thước, đồng hồ bấm giây, con lắc đơn thật.','khoi-dong':'5 phút. Cho 5 học sinh đo cùng một vật, ghi lên bảng trước khi mở mô phỏng.','loai-phep-do':'4 phút.',
